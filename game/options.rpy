@@ -62,7 +62,7 @@ define config.has_voice = True
 ## the player is at the main menu. This file will continue playing into the
 ## game, until it is stopped or another file is played.
 
-define config.main_menu_music = "audio/bgm/BGM52.ogg"
+define config.main_menu_music = "audio/bgm/bgm52_stories_begin_in_the_calm_loop.ogg"
 
 
 ## Transitions #################################################################
@@ -219,6 +219,10 @@ init python:
     build.classify('game/audio/sfx/**.ogg', 'sfx')
     build.classify('game/audio/voice/**.ogg', 'voice')
     build.classify('game/images/bg/**', 'bg')
+    build.classify('game/images/ev/**', 'bg')
+    build.classify('game/images/ending/**', 'bg')
+    build.classify('game/images/logo/**', 'bg')
+    build.classify('game/images/notice/**', 'bg')
     build.classify('game/images/chara/**', 'chara')
     build.classify('game/images/minigame/**', 'minigame')
     build.classify('game/images/texts/**', 'texts')

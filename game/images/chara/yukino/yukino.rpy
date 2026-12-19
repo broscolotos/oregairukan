@@ -14,6 +14,7 @@
 layeredimage yukino:
     xanchor 0.5
     yanchor 1.0
+    at KanFlatten
 
     group outfit:
         attribute school_uniform default null

@@ -27,9 +27,9 @@ init -2:
 ##
 ## Sound file definitions
 
-define gui.hover_sound = "audio/sfx/gui/hover.ogg"
-define gui.sound_confirm = "audio/sfx/gui/confirm.ogg"
-define gui.sound_start = "audio/sfx/gui/start.ogg"
+define gui.hover_sound = "audio/sfx/gui/se_sys_306_hover.ogg"
+define gui.sound_confirm = "audio/sfx/gui/se_sys_301_confirm.ogg"
+define gui.sound_start = "audio/sfx/gui/se_sys_303_start.ogg"
 
 ## Colors ######################################################################
 ##
@@ -67,11 +67,12 @@ define gui.interface_text_color = '#ffffff'
 
 ## Fonts and Font Sizes ########################################################
 
-## The font used for in-game text.
-define gui.text_font = "gui/font/KaoriGel/Bold.ttf"
+## The font used for in-game text. Latin comes from KaoriGel, everything else (the Japanese
+## script) from Noto Sans CJK JP, which KaoriGel does not cover.
+define gui.text_font = FontGroup().add("gui/font/KaoriGel/Bold.ttf", 0x0020, 0x007e).add("gui/font/NotoSansCJKjp/Bold.otf", None, None)
 
 ## The font used for character names.
-define gui.name_text_font = "gui/font/KaoriGel/Bold.ttf"
+define gui.name_text_font = gui.text_font
 
 ## The font used for out-of-game text.
 define gui.interface_text_font = "gui/font/KaoriGel/Bold.ttf"
@@ -80,7 +81,7 @@ define gui.interface_text_font = "gui/font/KaoriGel/Bold.ttf"
 define gui.text_size = 40
 
 ## The size of character names.
-define gui.name_text_size = 40
+define gui.name_text_size = 34
 
 ## The size of text in the game's user interface.
 define gui.interface_text_size = 33
@@ -120,10 +121,25 @@ define gui.textbox_height = 300
 ## center, and 1.0 is the bottom.
 define gui.textbox_yalign = 1.0
 
+## The placement of the textbox horizontally. 0.0 is the left edge, 0.5 is
+## center, and 1.0 is the right edge.
+define gui.textbox_xalign = 1.0
 
-## The placement of the speaking character's name, relative to the textbox.
-## These can be a whole number of pixels from the left or top, or 0.5 to center.
-define gui.name_xpos = 50
+## The width of the textbox, the width of gui/textbox.png.
+define gui.textbox_width = 1674
+
+## The AUTO / SKIP / READ buttons, a column inside the right end of the textbox.
+## Positions are relative to the textbox; each button is 60x65.
+define gui.say_buttons_xcenter = 1587
+define gui.say_buttons_ypos = 63
+define gui.say_buttons_spacing = 10
+
+
+## The placement of the speaking character's name, relative to the left edge of
+## the textbox. These can be a whole number of pixels from the left or top, or
+## 0.5 to center. 84 keeps the plate clear of the speaker's head (side image) at
+## the bottom left, as in the original game.
+define gui.name_xpos = 84
 define gui.name_ypos = -60
 
 ## The horizontal alignment of the character's name. This can be 0.0 for left-
@@ -146,7 +162,7 @@ define gui.namebox_tile = False
 ## The placement of dialogue relative to the textbox. These can be a whole
 ## number of pixels relative to the left or top side of the textbox, or 0.5 to
 ## center.
-define gui.dialogue_xpos = 175
+define gui.dialogue_xpos = 72
 define gui.dialogue_ypos = 75
 
 ## The maximum width of dialogue text, in pixels.
@@ -369,7 +385,7 @@ define gui.history_height = 210
 ## speaking character.
 define gui.history_name_xpos = 0
 define gui.history_name_ypos = 0
-define gui.history_name_width = 233
+define gui.history_name_width = 450
 define gui.history_name_xalign = 0.0
 
 ## The position, width, and alignment of the dialogue text.

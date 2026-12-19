@@ -619,6 +619,8 @@ def make_named_rpy(table, rigs, results, prefix):
     L.append(f"layeredimage {tag}:")
     L.append("    xanchor 0.5")
     L.append("    yanchor 1.0")
+    # Composite the layers into one picture before scaling (KanFlatten in game/kan_sprites.rpy).
+    L.append("    at KanFlatten")
     L.append("")
     layers = 0
 

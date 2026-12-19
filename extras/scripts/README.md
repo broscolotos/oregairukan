@@ -144,3 +144,6 @@ show yukino near_center        # only size and facing change
 - `contact_sheet.py <input_dir> <code> <out.png> [--size l] [--facing c] [--height 360]` draws
   outfits (rows) against expression indices (columns) with the rip letters as labels, for filling
   `names/<tag>.toml`. `<input_dir>` is the rip folder, `<code>` a three letter code such as `yuk`.
+- `kan_rpy.py <scene>` drafts `game/story/<chapter>/<scene>.rpy` from the decoded script (Japanese
+  dialogue, speakers, background changes) and never overwrites an existing scene. See
+  `docs/story-structure.md`.

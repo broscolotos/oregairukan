@@ -48,6 +48,25 @@ The mouth moves while a voice line plays, for the character whose `Character(...
 define yukino = Character("Yukino", image="yukino")
 ```
 
+## The head next to the textbox
+
+The head at the bottom left of the textbox is shown and hidden by the script, like a sprite. It
+stays until it is hidden or replaced, whoever speaks:
+
+```renpy
+show head komachi home vhappy               # Komachi's head, home outfit, vhappy
+komachi "「お兄ちゃん、入るよー？」"
+show head pout                              # only the expression changes
+komachi "「何が？」"
+show head yui                               # another character's head replaces it
+hide head
+```
+
+`head <character>` takes the same outfit and expression names as the sprite. The size is always
+`face`; a size and facing such as `mid_left` keeps only its facing (`face_left`). It is drawn
+inside the say screen, so it goes away with the textbox. Hachiman and Taishi have no sprite set,
+so they have no head. The code is in `game/kan_sprites.rpy`.
+
 ## All values
 
 Sizes: `face` (head crop), `far`, `mid`, `near` (largest).

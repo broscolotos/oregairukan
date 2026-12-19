@@ -13,6 +13,7 @@
 layeredimage saika:
     xanchor 0.5
     yanchor 1.0
+    at KanFlatten
 
     group outfit:
         attribute athletic default null

@@ -1,0 +1,18 @@
+tag = "haruno"
+codes = ["hal"]
+
+[outfit]
+a = "sweater"
+b = "home"
+c = "coat"
+e = "heavy_coat"
+
+[expression]
+"01" = "happy"
+"02" = "vhappy"
+"03" = "angry"
+"04" = "sad"
+"05" = "worried"
+"06" = "surprised"
+"07" = "annoyed"
+"08" = "sly"

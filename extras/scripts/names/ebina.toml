@@ -1,0 +1,18 @@
+tag = "ebina"
+codes = ["ebi"]
+
+[outfit]
+a = "school_uniform"
+b = "home"
+c = "coat"
+
+[expression]
+"01" = "happy"
+"02" = "vhappy"
+"03" = "annoyed"
+"04" = "surprised"
+"05" = "pout"
+"06" = "relieved"
+"07" = "angry"
+"08" = "worried"
+"09" = "frown"

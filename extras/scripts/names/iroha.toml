@@ -1,0 +1,21 @@
+tag = "iroha"
+codes = ["iro"]
+
+[outfit]
+a = "school_uniform"
+b = "home"
+c = "coat"
+d = "dress"
+
+[expression]
+"01" = "happy"
+"02" = "vhappy"
+"03" = "annoyed"
+"04" = "pout"
+"05" = "unimpressed"
+"06" = "worried"
+"07" = "surprised"
+"08" = "sad"
+"09" = "frown"
+"10" = "blush"
+"11" = "angry"

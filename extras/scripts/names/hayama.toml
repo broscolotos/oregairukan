@@ -1,0 +1,18 @@
+tag = "hayama"
+codes = ["hay"]
+
+[outfit]
+a = "school_uniform"
+b = "coat"
+c = "winter_coat"
+
+[expression]
+"01" = "happy"
+"02" = "vhappy"
+"03" = "frown"
+"04" = "annoyed"
+"05" = "worried"
+"06" = "relieved"
+"07" = "surprised"
+"08" = "sad"
+"09" = "pout"

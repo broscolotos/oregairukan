@@ -1,0 +1,14 @@
+tag = "kaori"
+codes = ["ori"]
+
+[outfit]
+a = "school_uniform"
+
+[expression]
+"01" = "happy"
+"02" = "vhappy"
+"03" = "angry"
+"04" = "worried"
+"05" = "sad"
+"06" = "closed"
+"07" = "annoyed"

@@ -1,0 +1,20 @@
+tag = "komachi"
+codes = ["kom"]
+
+[outfit]
+a = "school_uniform"
+b = "home"
+c = "coat"
+d = "sobu_uniform"
+
+[expression]
+"01" = "happy"
+"02" = "vhappy"
+"03" = "frown"
+"04" = "annoyed"
+"05" = "pout"
+"06" = "sad"
+"07" = "surprised"
+"08" = "unimpressed"
+"09" = "angry"
+"10" = "blush"

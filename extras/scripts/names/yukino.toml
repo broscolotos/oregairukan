@@ -1,0 +1,25 @@
+tag = "yukino"
+codes = ["yuk"]
+
+[outfit]
+a = "school_uniform"
+b = "home"
+c = "coat"
+d = "wedding_dress"
+e = "night"
+
+[expression]
+"01" = "pout"
+"02" = "vhappy"
+"03" = "happy"
+"04" = "angry"
+"05" = "annoyed"
+"06" = "frown"
+"07" = "surprised"
+"08" = "unimpressed"
+"09" = "stare"
+"10" = "blush"
+"11" = "avoid"
+"12" = "sly"
+"13" = "concerned"
+"14" = "sad"

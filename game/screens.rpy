@@ -103,56 +103,46 @@ screen say(who, what):
         id "window"
 
         if who is not None:
-
-            if who in ["Hachiman", "Taishi", "Tobe", "Hayato", "Totsuka"]:
-                window:
-                    id "namebox"
-                    style "namebox_blue"
-                    text who id "who" xalign 0.5
-
-            elif who in ["Komachi", "Magomachi", "Saki", "Yukino", "Yui", "Iroha", "Keika", "Hiratsuka", "Girl A", "Girl B", "Girl C", "Yumiko", "Ebina", "Kaori", "Meguri", "Haruno"]:
-                window:
-                    id "namebox"
-                    style "namebox_pink"
-                    text who id "who" xalign 0.5
-
-            #else:
-            #    window:
-            #        id "namebox"
-            #        style "namebox_grey"
-            #        text who id "who" xalign 0.5
+            window:
+                id "namebox"
+                style "namebox"
+                text who id "who" xalign 0.5
 
         # Might want to clean fancytext up and strip it down
         # The only effect we're going to use is slow_fade
         fancytext what id "what" slow_effect slow_fade slow_effect_delay 0.1
 
-    fixed:
-        imagebutton auto "gui/icons/play_%s.png":
-            focus_mask "gui/icons/play_idle.png"
-            yoffset 835
-            xoffset 1775
-            selected_idle "gui/icons/circle_idle.png"
-            selected_hover "gui/icons/circle_hover.png"
-            activate_sound gui.sound_confirm
-            hover_sound gui.hover_sound
-            action Preference("auto-forward", "toggle")
+        ## AUTO, SKIP and READ, stacked inside the right end of the textbox. Art is cut
+        ## from the original mes_chip sheet: <name>.png is the usable state,
+        ## <name>_off.png the greyed one (SKIP is grey while there is nothing to skip).
+        vbox:
+            style "say_buttons"
+            use say_button("auto", Preference("auto-forward", "toggle"))
+            use say_button("skip", Skip())
+            use say_button("read", ShowMenu("history"))
 
-        if Skip().get_sensitive():
-            imagebutton auto "gui/icons/skip_%s.png":
-                focus_mask "gui/icons/skip_idle.png"
-                yoffset 950
-                xoffset 1775
-                selected_idle "gui/icons/pause_idle.png"
-                selected_hover "gui/icons/pause_hover.png"
-                activate_sound gui.sound_confirm
-                hover_sound gui.hover_sound
-                action Skip()
+    ## The speaker's head (show head <tag> ..., see game/kan_sprites.rpy), over the textbox.
+    add Layer("head")
 
+screen say_button(name, action):
+    imagebutton:
+        idle "gui/mes/%s.png" % name
+        hover say_button_lit("gui/mes/%s.png" % name)
+        selected_idle say_button_lit("gui/mes/%s.png" % name)
+        insensitive "gui/mes/%s_off.png" % name
+        focus_mask True
+        activate_sound gui.sound_confirm
+        hover_sound gui.hover_sound
+        action action
 
-    ## If there's a side image, display it above the text. Do not display on the
-    ## phone variant - there's no room.
-    if not renpy.variant("small"):
-        add SideImage() xalign 0.0 yalign 1.0
+## Hover, and the AUTO/SKIP look while auto-forward or skipping is on.
+transform say_button_lit:
+    matrixcolor BrightnessMatrix(0.15)
+
+style say_buttons is vbox:
+    xcenter gui.say_buttons_xcenter
+    ypos gui.say_buttons_ypos
+    spacing gui.say_buttons_spacing
 
 
 ## Make the namebox available for styling through the Character object.
@@ -164,37 +154,31 @@ style say_label is default
 style say_dialogue is default
 style say_thought is say_dialogue
 
-style namebox is default
+style namebox:
+    xpos gui.name_xpos
+    xanchor gui.name_xalign
+    xsize gui.namebox_width
+    ypos gui.name_ypos
+    ysize gui.namebox_height
+    padding gui.namebox_borders.padding
+
 style namebox_label is say_label
 
 
 style window:
-    xalign 0.5
-    xfill True
+    xalign gui.textbox_xalign
+    xsize gui.textbox_width
     yalign gui.textbox_yalign
     ysize gui.textbox_height
 
     background Image("gui/textbox.png", xalign=0.5, yalign=1.0)
 
-style namebox_blue:
-    xpos gui.name_xpos
-    xanchor gui.name_xalign
-    xsize gui.namebox_width
-    ypos gui.name_ypos
-    ysize gui.namebox_height
-
+## The name plate colour comes from the character: namebox_style= in game/characters.rpy.
+style namebox_blue is namebox:
     background Fixed("gui/namebox_blue.png")
-    padding gui.namebox_borders.padding
 
-style namebox_pink:
-    xpos gui.name_xpos
-    xanchor gui.name_xalign
-    xsize gui.namebox_width
-    ypos gui.name_ypos
-    ysize gui.namebox_height
-
+style namebox_pink is namebox:
     background Fixed("gui/namebox_pink.png")
-    padding gui.namebox_borders.padding
 
 style say_label:
     properties gui.text_properties("name", accent=True)
@@ -1193,10 +1177,13 @@ style history_name:
     xsize gui.history_name_width
 
 style history_name_text:
+    font gui.name_text_font
     min_width gui.history_name_width
     text_align gui.history_name_xalign
 
+## Dialogue font, not the interface font: the history shows the Japanese script.
 style history_text:
+    font gui.text_font
     xpos gui.history_text_xpos
     ypos gui.history_text_ypos
     xanchor gui.history_text_xalign

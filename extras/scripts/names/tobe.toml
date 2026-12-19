@@ -1,0 +1,17 @@
+tag = "tobe"
+codes = ["tob"]
+
+[outfit]
+a = "school_uniform"
+b = "coat"
+
+[expression]
+"01" = "happy"
+"02" = "vhappy"
+"03" = "angry"
+"04" = "worried"
+"05" = "sad"
+"06" = "surprised"
+"07" = "sly"
+"08" = "frown"
+"09" = "blush"

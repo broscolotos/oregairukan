@@ -1,0 +1,17 @@
+tag = "meguri"
+codes = ["meg"]
+
+[outfit]
+a = "school_uniform"
+b = "home"
+c = "coat"
+
+[expression]
+"01" = "happy"
+"02" = "vhappy"
+"03" = "frown"
+"04" = "sad"
+"05" = "unimpressed"
+"06" = "surprised"
+"07" = "worried"
+"08" = "angry"

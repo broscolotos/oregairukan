@@ -1,0 +1,20 @@
+tag = "yui"
+codes = ["yui"]
+
+[outfit]
+a = "school_uniform"
+b = "home"
+c = "coat"
+e = "party"
+
+[expression]
+"01" = "happy"
+"02" = "vhappy"
+"03" = "frown"
+"04" = "annoyed"
+"05" = "sad"
+"06" = "pout"
+"07" = "surprised"
+"08" = "unimpressed"
+"09" = "angry"
+"10" = "blush"

@@ -11,3 +11,4 @@ project.json
 
 .omp/
 .vscode/
+save_dump.txt

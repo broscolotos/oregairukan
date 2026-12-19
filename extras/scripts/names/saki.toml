@@ -1,0 +1,20 @@
+tag = "saki"
+codes = ["sak"]
+
+[outfit]
+a = "school_uniform"
+b = "home"
+c = "coat"
+d = "suit"
+
+[expression]
+"01" = "pout"
+"02" = "happy"
+"03" = "frown"
+"04" = "angry"
+"05" = "sad"
+"06" = "worried"
+"07" = "surprised"
+"08" = "annoyed"
+"09" = "unimpressed"
+"10" = "blush"

@@ -1,0 +1,20 @@
+tag = "saika"
+codes = ["sai"]
+
+[outfit]
+a = "athletic"
+b = "home"
+c = "coat"
+d = "hoodie"
+
+[expression]
+"01" = "happy"
+"02" = "vhappy"
+"03" = "sad"
+"04" = "frown"
+"05" = "angry"
+"06" = "pout"
+"07" = "surprised"
+"08" = "unimpressed"
+"09" = "annoyed"
+"10" = "blush"

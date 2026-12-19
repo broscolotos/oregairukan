@@ -1,0 +1,13 @@
+tag = "tamanawa"
+codes = ["tam"]
+
+[outfit]
+a = "school_uniform"
+
+[expression]
+"01" = "happy"
+"02" = "vhappy"
+"03" = "unimpressed"
+"04" = "angry"
+"05" = "annoyed"
+"06" = "neutral"

@@ -1,0 +1,57 @@
+# Readable names for the BGM tracks. The key is the track number of bgmNN.ogg; the name is an
+# English rendering of the track's title in the game's own music room (sys_system strings 173-262),
+# which also lists each track's play time. Every title matched its track's length to the second.
+#
+#   bgmNN.ogg    -> bgmNN_<name>_loop.ogg   the looping version, for `play music`
+#   bgmNNnl.ogg  -> bgmNN_<name>_end.ogg    the same track with an ending (the music-room version)
+#
+# Edit a name here, then run
+#   python3 extras/scripts/kan_audio.py apply
+# and the files and every "audio/bgm/..." path in game/*.rpy are renamed to match.
+
+[bgm]
+"08" = "morning_comes_over_them"                 # 彼らの頭上に朝はやってくる。
+"09" = "their_everyday_never_changes"            # やっぱり彼らの日常は変わらない。
+"10" = "see_you_tomorrow_at_dusk"                # また明日と夕暮れの中、彼らはいった。
+"15" = "zaimokuza_raises_a_death_flag"           # 今日も材木座義輝は死亡フラグを立てる。
+"17" = "unusually_lively"                        # いつになく、彼らは盛り上がる。
+"18" = "thinking_it_over"                        # なんだかんだで彼らは思案する。
+"19" = "drifting_apart_helplessly"               # 唐突にどうすることも出来ないまま、彼らはすれ違う。
+"20" = "hachiman_gives_up"                       # めんどくさいので比企谷八幡は、諦める。
+"21" = "stopping_for_a_moment"                   # ふと、彼らは立ち止まる。
+"22" = "youth_comes_with_quarrels"               # いわく、学生の青春に諍いはつきものである。
+"29" = "service_club_awaits_requests"            # 奉仕部では依頼をいつも待っている。
+"32" = "things_already_in_motion"                # 既に物事は動き始めている。
+"33" = "the_end_always_comes"                    # 終わりというものはいつか来るものと思っていた。
+"34" = "celebrate_this_success"                  # 今はこの成功を祝おう。
+"35" = "haruno_watches_over_them"                # いつも雪ノ下陽乃は彼らを気にかけている。
+"37" = "hayama_the_capable"                      # やはり葉山隼人はできる男である。
+"38" = "yumiko_in_the_spotlight"                 # いつも三浦優美子は輝きの中心にいる。
+"39" = "ebina_the_fujoshi"                       # 割り引いて見ても海老名姫菜は腐女子である。
+"40" = "tobe_in_top_form"                        # 今日も戸部翔は絶好調である。
+"41" = "peaceful_days_are_precious"              # 平和な日常というものは貴重でなくてはならない。
+"42" = "miracles_are_rare"                       # 奇跡は稀であるからキセキなのである。
+"43" = "understanding_by_crossing_paths"         # 彼らはすれ違うことで分かり合おうする。
+"44" = "everyone_fails_but_this_is_too_much"     # 誰にでも失敗はあるがこれはやりすぎである。
+"45" = "sometimes_running_wild_helps"            # ときには暴走することも、必要かもしれない。
+"46" = "the_road_ahead_unseen"                   # 先は未だ見えてこない。
+"47" = "bonds_snap_without_warning"              # 繋がりはいつも不意に切れてしまう。
+"52" = "stories_begin_in_the_calm"               # 物語はいつも凪から始まる。  (main menu)
+"53" = "memories_warm_in_hindsight"              # やはり思い出はあとになってからこそ暖かい。
+"54" = "keika_sakis_beloved_sister"              # いつでも京華は川崎沙希の愛する妹である。
+"55" = "yukino_the_ice_queen"                    # 絶対的に雪ノ下雪乃は氷の女王様である。完
+"56" = "yui_reads_the_room"                      # 常に由比ヶ浜結衣は空気を読んでいる。完
+"57" = "iroha_incalculably_cute"                 # 一色いろはのかわいさは計算できない。完
+"58" = "saika_simply_cute"                       # 結局、戸塚彩加はとにかくかわいい。完
+"59" = "saki_unapproachable"                     # いつでも川崎沙希は近寄りがたい。完
+"60" = "hiratsuka_wreathed_in_smoke"             # いつも彼女の周りには煙が漂っている。完
+"61" = "whoever_has_fun_wins"                    # やはり何事も楽しんだもん勝ちである。
+"62" = "savoring_this_joy"                       # しみじみと、今この喜びを噛みしめている。
+"63" = "the_distance_quietly_grows"              # 静かに、彼と彼女の距離は広がり始める。
+"64" = "escaping_reality"                        # どうしようもなく、現実逃避したくなる。
+"65" = "giving_up_is_key"                        # だから、諦めが肝心である。
+"66" = "all_i_can_do_is_wish"                    # ただただ願うことしかできない。
+"67" = "sudden_yet_inevitable_clash"             # 突然に、されどこの衝突は必然のこと。
+"68" = "and_so_they_decide"                      # そして、彼らは決断する。
+"69" = "our_tomorrow"                            # 俺たちの明日。
+"70" = "their_future_is_bright"                  # きっと、彼らの未来は明るい。  (only the ending version exists)

@@ -1,0 +1,19 @@
+tag = "yumiko"
+codes = ["yum"]
+
+[outfit]
+a = "school_uniform"
+b = "home"
+c = "coat"
+
+[expression]
+"01" = "happy"
+"02" = "vhappy"
+"03" = "frown"
+"04" = "angry"
+"05" = "sad"
+"06" = "pout"
+"07" = "surprised"
+"08" = "unimpressed"
+"09" = "annoyed"
+"10" = "blush"

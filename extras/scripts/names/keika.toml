@@ -1,0 +1,16 @@
+tag = "keika"
+codes = ["kei"]
+
+[outfit]
+a = "hoodie"
+b = "hoodie_coat"
+d = "dress"
+
+[expression]
+"01" = "happy"
+"02" = "vhappy"
+"03" = "pout"
+"04" = "annoyed"
+"05" = "frown"
+"06" = "sad"
+"07" = "surprised"

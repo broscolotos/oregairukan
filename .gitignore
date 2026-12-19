@@ -8,3 +8,6 @@ notes.txt
 *.sh
 game/tl/
 project.json
+
+.omp/
+.vscode/

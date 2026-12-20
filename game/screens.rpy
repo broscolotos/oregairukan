@@ -538,13 +538,13 @@ style main_menu_version:
 ## this screen is intended to be used with one or more children, which are
 ## transcluded (placed) inside it.
 
-screen game_menu(title, scroll=None, yinitial=0.0):
+screen game_menu(title, scroll=None, yinitial=0.0, back=None):
 
     style_prefix "game_menu"
 
     ## The Option page has no room for the navigation column: it shows only the return button,
     ## like the main menu does.
-    $ compact = main_menu or title == _("preferences")
+    $ compact = main_menu or title in (_("preferences"), _("Key Config"))
 
     ## An opaque page behind every menu, in game and from the main menu. Save, Load and History
     ## use their notebook page from the original system sheets (the page is the top left
@@ -622,7 +622,7 @@ screen game_menu(title, scroll=None, yinitial=0.0):
             yoffset -45
 
             if compact:
-                use add_button(_("Return"), Return())
+                use add_button(_("Return"), back or Return())
             else:
                 use add_button(_("Continue"), Return())
 
@@ -631,6 +631,15 @@ screen game_menu(title, scroll=None, yinitial=0.0):
 
                 if renpy.variant("pc"):
                     use add_button(_("Quit"), Quit(confirm=not main_menu))
+
+        if title == _("preferences"):
+            vbox:
+                xalign 1.0
+                xoffset -80
+                yalign 1.0
+                yoffset -45
+
+                use add_button(_("Key Config"), ShowMenu("keybinds"))
 
         if title in ["Options", "Help", "About"]:
             hbox:

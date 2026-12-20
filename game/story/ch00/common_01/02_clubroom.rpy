@@ -2,8 +2,8 @@
 label ch00_common_01_clubroom:
     stop music fadeout 1.5
     scene bg clubroom day with Fade(1.0, 2.3, 1.7)
-    "寒空の下で行われたマラソン大会から、数日が経った。"
-    "「葉山の文理選択を確かめる」という依頼も片付いて、奉仕部の部室には穏やかな空気が流れている。"
+    "A few days have passed since the marathon event happened under the unforgiving wintry sky."
+    "With the \"Find out what path Hayama is taking\" request done, a peaceful atmosphere enveloped the service club."
 
     window auto hide dissolve
     play music "audio/bgm/bgm61_whoever_has_fun_wins_loop.ogg"
@@ -11,15 +11,15 @@ label ch00_common_01_clubroom:
     show yukino school_uniform mid_right pout with dissolve
     show head yukino school_uniform face_right pout
     voice "audio/voice/00/CMM/01/YUK/yuk000.ogg"
-    yukino "「比企谷くん、紅茶のおかわりは？」"
+    yukino "Hikigaya-kun, would you like some more tea?"
 
     hide head
     voice "audio/voice/00/CMM/01/HA/ha012.ogg"
-    hachiman "「ん、ああ、悪い。もらえるか」"
+    hachiman "Mhm, yeah, thanks. Can you do that?"
 
     show head yukino school_uniform face_right pout
     voice "audio/voice/00/CMM/01/YUK/yuk001.ogg"
-    yukino "「ええ」"
+    yukino "Yes."
 
     window auto hide dissolve
     hide yukino with dissolve
@@ -31,268 +31,268 @@ label ch00_common_01_clubroom:
     pause 0.8
     show head yukino school_uniform face_center pout
     voice "audio/voice/00/CMM/01/YUK/yuk002.ogg"
-    yukino "「はい、どうぞ」"
+    yukino "Here you are."
 
     hide head
     voice "audio/voice/00/CMM/01/HA/ha013.ogg"
-    hachiman "「サンキュ」"
+    hachiman "Thank you."
 
-    scene ev clubroom_tea a with dissolve
+    scene ev clubroom_tea a with Dissolve(time=1) 
     voice "audio/voice/00/CMM/01/YUI/yui000.ogg"
-    yui "「でさー、駅前に新しいカフェができててー」"
+    yui "So they opened a new cafe at the station, right?"
     voice "audio/voice/00/CMM/01/IR/ir000.ogg"
-    iroha "「あっ、そこ知ってます。内装とかすっごいお洒落ですよねー！」"
+    iroha "Ah, I know about that one! The interior is sooo fancy!"
     voice "audio/voice/00/CMM/01/YUI/yui001.ogg"
-    yui "「そうそう！ メニューもめっちゃあってさ、ティーカップとかお茶っ葉？ みたいなのとかも買えたりするの。いろはちゃん、今度一緒に行こうよ！」"
+    yui "I know, right? I looked at the menu and it had like, tea cups and tea leaves? You can buy that sort of thing. Iroha-chan, let's go check it out together!"
     voice "audio/voice/00/CMM/01/IR/ir001.ogg"
-    iroha "「いいですねー！」"
+    iroha "Sure!"
     voice "audio/voice/00/CMM/01/YUI/yui002.ogg"
-    yui "「ゆきのんも！」"
+    yui "You too, Yukinon!"
     voice "audio/voice/00/CMM/01/YUK/yuk003.ogg"
-    yukino "「そうね。部室の茶葉も補充しようと思っていたところだし」"
+    yukino "Right. I wanted to buy some tea leaves for the club room too."
 
     scene bg clubroom day at kan_cam(1.5, 13, 114)
     show yui school_uniform mid_center vhappy
     with dissolve
     show head yui school_uniform face_center vhappy
     voice "audio/voice/00/CMM/01/YUI/yui003.ogg"
-    yui "「ヒッキーもね！」"
+    yui "And you too, Hikki!"
 
     hide head
     voice "audio/voice/00/CMM/01/HA/ha014.ogg"
-    hachiman "「行けたら行くわ。前向きに検討しておく」"
+    hachiman "I'll consider it and go if I can."
 
     show head yui school_uniform face_center frown
     show yui mid_center frown with dissolve
     voice "audio/voice/00/CMM/01/YUI/yui004.ogg"
-    yui "「それ絶対に行かないやつだし！」"
+    yui "That's what somebody who definitely won't go would say!"
 
     show head iroha school_uniform face_center annoyed
     voice "audio/voice/00/CMM/01/IR/ir002.ogg"
-    iroha "「めんどくさっ。え、この人めんどくさっ。そこ、行く行くから〜でよくないですか？ 社交辞令でいいですよ。別にこっちもマジで誘ってないんですし」"
+    iroha "This guy's such a drag. Couldn't you have just said \"Alright, I'll go~\"? You could've just been politically correct. It's not like we were actually inviting you anyway."
 
     show head yui school_uniform face_right pout
     show yui mid_right pout with dissolve
     voice "audio/voice/00/CMM/01/YUI/yui005.ogg"
-    yui "「マジで誘ってるよ！？」"
+    yui "But I am actually inviting him!?"
 
     scene ev clubroom_tea a with dissolve
     hide head
     voice "audio/voice/00/CMM/01/IR/ir003.ogg"
-    iroha "「空気読んでくださいって話です」"
+    iroha "I'm just asking him to please read the room.\n\n{i}T/N: It's \"reading the air\" in japanese.{/i}"
     voice "audio/voice/00/CMM/01/YUK/yuk004.ogg"
-    yukino "「比企谷くんにその手のことを期待しても無駄よ。空気なんて吐いて吸うだけのものだと思っているのだから。最近のエアコンの方がまだ空気が読めるわ」"
+    yukino "Expecting that of Hikigaya-kun is pointless. He thinks of air as just something to breath in and out. Recent air conditioners have a better grasp of the atmosphere."
     voice "audio/voice/00/CMM/01/YUI/yui006.ogg"
-    yui "「辛辣すぎる！！」"
+    yui "That's too harsh!"
     voice "audio/voice/00/CMM/01/HA/ha015.ogg"
-    hachiman "「最近のエアコン、AI搭載で勝手に温度調節とかするもんな。実際、俺より空気読めるかもしれん」"
+    hachiman "Recent A.C.s have AI that regulate air temperature. They might actually be better than me at reading the air."
     voice "audio/voice/00/CMM/01/YUI/yui007.ogg"
-    yui "「こっちはノーダメすぎる！！」"
+    yui "And he's so unfazed!!"
 
     scene ev clubroom_tea b with dissolve
     voice "audio/voice/00/CMM/01/IR/ir004.ogg"
-    iroha "「でも、実際エアコンより空気読めない人いますよね。夏場、こっちがストール羽織って冷房寒いアピールしてるのに、限界まで温度下げようとする男子」"
+    iroha "There's actually people who can't read the room as much as an A.C. can. It's guys who turn down the A.C. as low as it goes during summer while girls wear scarfs and go for the \"It's cold, turn the A.C. up\" appeal."
     voice "audio/voice/00/CMM/01/HA/ha016.ogg"
-    hachiman "「それな。や、俺も小町とめっちゃ言い争いになる」"
+    hachiman "I know, right? I mean me and Komachi get in a lot of fights because of that."
     voice "audio/voice/00/CMM/01/IR/ir005.ogg"
-    iroha "「小町？ 誰ですか？ お米？」"
+    iroha "Komachi? What's that? Some sort of rice?"
     voice "audio/voice/00/CMM/01/HA/ha017.ogg"
-    hachiman "「お米じゃねぇよ」"
+    hachiman "It's not rice."
     voice "audio/voice/00/CMM/01/YUI/yui008.ogg"
-    yui "「あ、小町ちゃんはね、ヒッキーの妹」"
+    yui "Ah, Komachi-chan's Hikki's little sister."
 
     scene ev clubroom_tea a with dissolve
     voice "audio/voice/00/CMM/01/YUK/yuk005.ogg"
-    yukino "「順調にいけば、来年には私たちの後輩になるわね」"
+    yukino "If all goes right, she should be our kouhai next year."
     voice "audio/voice/00/CMM/01/IR/ir006.ogg"
-    iroha "「はぁ、そうですか。先輩の妹かぁ〜。……大変そうですね」"
+    iroha "Huh, is that so? Senpai's little sister, huh... Sounds rough."
     voice "audio/voice/00/CMM/01/HA/ha018.ogg"
-    hachiman "「そうなんだよ、ちょうど受験生だし、難しい年ごろだし……」"
+    hachiman "Yeah, true. She's taking exams and she's at a difficult age..."
     voice "audio/voice/00/CMM/01/IR/ir007.ogg"
-    iroha "「いえ、先輩と暮らすとかちょっと大変そうだなと……」"
+    iroha "No, I was referring to having to live with you, senpai..."
     voice "audio/voice/00/CMM/01/HA/ha019.ogg"
-    hachiman "「おっと、予想外の角度から放り込んできたねぇ……。こいつ、いいスライダーもってんなぁ……」"
+    hachiman "Woah, you came at me from an angle I wasn't expecting. You made it sound natural, too."
     voice "audio/voice/00/CMM/01/YUK/yuk006.ogg"
-    yukino "「そうね……。確かに、一緒に暮らすとなると……」"
+    yukino "I see... Right, when it comes to living together..."
     voice "audio/voice/00/CMM/01/YUI/yui009.ogg"
-    yui "「あー、うん……」"
+    yui "Ah... Yeah..."
     voice "audio/voice/00/CMM/01/IR/ir008.ogg"
-    iroha "「ですよね！ こんなだいぶアレでかなりアレな、ついでに空気読めない人……」"
+    iroha "Right!? With someone who's so like that and can't read the room, too..."
     voice "audio/voice/00/CMM/01/HA/ha020.ogg"
-    hachiman "「待て待て。違うぞ、俺はちゃんと空気読んでる。さっきもそうだ」"
+    hachiman "Hold on, hold on. You're wrong, I can read the room. I did just now too."
 
     scene ev clubroom_tea b with dissolve
     voice "audio/voice/00/CMM/01/IR/ir009.ogg"
-    iroha "「え〜？ ほんとにござるか〜？」"
+    iroha "Eh~? Did you now~?"
     voice "audio/voice/00/CMM/01/HA/ha021.ogg"
-    hachiman "「え、だってそのカフェ、すごくお洒落なんでしょ？ 俺はいかないほうが良くない？ 雰囲気って大事じゃない？」"
+    hachiman "Isn't that café super fancy? Isn't it better if I didn't go? The atmosphere there is important, no?"
     voice "audio/voice/00/CMM/01/IR/ir010.ogg"
-    iroha "「あ、すごい。ちゃんと空気読めてるじゃないですか」"
+    iroha "Oh, wow. He actually can get a hint."
     voice "audio/voice/00/CMM/01/HA/ha022.ogg"
-    hachiman "「だろ？」"
+    hachiman "Told you."
     voice "audio/voice/00/CMM/01/YUI/yui010.ogg"
-    yui "「得意げなのおかしいから！ 別にヒッキーがいても店の雰囲気おかしくならないし……」"
+    yui "How do you sound proud when you say that!? I don't really think it would ruin the vibe if Hikki comes..."
 
     scene ev clubroom_tea a with dissolve
     voice "audio/voice/00/CMM/01/YUK/yuk007.ogg"
-    yukino "「そうよ。誰もあなたのことなんて気にしないわ」"
+    yukino "She's right. Nobody cares about you."
     voice "audio/voice/00/CMM/01/HA/ha023.ogg"
-    hachiman "「言い方棘あるぅ〜……。けどまぁそうか。気にしないか」"
+    hachiman "There was some grudge in that... But I see. I guess nobody would be bothered if I'm there."
     voice "audio/voice/00/CMM/01/YUK/yuk008.ogg"
-    yukino "「ええ。きっとあなたをそっとしておいてくれるし、『いらっしゃいませ』だって言われないし、注文も聞きに来ないわ」"
+    yukino "Yes. I'm sure you'll be left alone, nobody will tell you \"Welcome\" and nobody would take your order."
     voice "audio/voice/00/CMM/01/HA/ha024.ogg"
-    hachiman "「それはもう店側から拒否られちゃってんだよなぁ……」"
+    hachiman "Even the café's denying my existence now..."
     voice "audio/voice/00/CMM/01/HA/ha025.ogg"
-    hachiman "「いやまぁ別にいいけど。俺みたいなのは家のコタツで出涸らしの緑茶でも啜ってるほうが性に合う。ていうか、オサレ喫茶よりそっちのほうが断然いい」"
+    hachiman "I mean I don't mind. I'm more the stay at home under the kotatsu and sip washed tea type of guy. You're by far more suited to be in a fancy café."
 
     scene ev clubroom_tea a at kan_cam(1.5, 547, 47) with dissolve
     voice "audio/voice/00/CMM/01/YUI/yui011.ogg"
-    yui "「あはは……でも気持ちはわからなくないかも……。コタツって一度入ったら、なかなか抜け出せないよね。ぬくぬくで」"
+    yui "Ahaha... I can't say I don't get that though. Once you get under the kotatsu, there's almost no getting out. It's so cozy."
     voice "audio/voice/00/CMM/01/IR/ir011.ogg"
-    iroha "「確かに。ゴロゴロしながらスマホいじるのもいいですしね〜」"
+    iroha "True. Chilling and playing with my phone sounds good to me~"
     voice "audio/voice/00/CMM/01/HA/ha026.ogg"
-    hachiman "「だろ？ コタツは最強だ。冬場に限って言えば、コタツ喫茶を出店すればオサレ喫茶を駆逐できるぞ」"
+    hachiman "Right? Kotatsu is the best. If we're talking the winter season, as soon as they open kotatsu cafés, the fancy ones will go out of business."
     voice "audio/voice/00/CMM/01/YUK/yuk009.ogg"
-    yukino "「また馬鹿げたことを……」"
+    yukino "Again with the absurdities..."
     voice "audio/voice/00/CMM/01/HA/ha027.ogg"
-    hachiman "「あながち馬鹿にもできないと思うがな。コタツ最強説の根拠は他にもあるし」"
+    hachiman "I don't think you can definitively call it absurd. There's other points to support the kotatsu's greatness."
     voice "audio/voice/00/CMM/01/YUI/yui012.ogg"
-    yui "「たとえば？」"
+    yui "Like what?"
     voice "audio/voice/00/CMM/01/HA/ha028.ogg"
-    hachiman "「コタツには猫も寄ってくる」"
+    hachiman "Cats also like kotatsus."
 
     scene ev clubroom_tea a with dissolve
     voice "audio/voice/00/CMM/01/YUK/yuk010.ogg"
-    yukino "「最強だわ」"
+    yukino "It's the best."
     voice "audio/voice/00/CMM/01/YUI/yui013.ogg"
-    yui "「あっさり説得された！？」"
+    yui "She's completely won over!?"
     voice "audio/voice/00/CMM/01/YUK/yuk011.ogg"
-    yukino "「コタツの中の猫を足裏でこねるもよし、膝の上で愛でるもよし……ふふ」"
-    hachiman "（雪ノ下は猫大好きフリスキーだからなぁ）"
+    yukino "You could pet them with your feet and you could also give them the appreciation they deserve on your lap... Fufu."
+    hachiman "(Yukinoshita loves cats. It's her only weakness.)"
     voice "audio/voice/00/CMM/01/IR/ir012.ogg"
-    iroha "「コタツもいいですけどー、お洒落な店も押さえておかないと、いざって時に困りますよ？」"
+    iroha "A kotatsu's fine too, but you have to get the fancy cafés down. We'd be lost when push comes to shove otherwise."
     voice "audio/voice/00/CMM/01/YUI/yui014.ogg"
-    yui "「確かに！ 困るよー？」"
+    yui "Right! That'd suck."
 
     scene ev clubroom_tea b with dissolve
     voice "audio/voice/00/CMM/01/HA/ha030.ogg"
-    hachiman "「別に困らねぇだろ。災害時に押さえとくべきなのは避難場所と連絡手段と——」"
+    hachiman "I don't think it would. I think when it comes to natural disaster, the only thing the cafés need to get down is somewhere to evacuate and a means to contact--"
     voice "audio/voice/00/CMM/01/YUI/yui015.ogg"
-    yui "「いや、今言ってる《いざって時》ってそうじゃないし……」"
+    yui "Yeah, I don't think that's the \"push comes to shove\" she was talking about."
     voice "audio/voice/00/CMM/01/IR/ir013.ogg"
-    iroha "「ハァ……。でた、クソみたいなすっとぼけ。先輩ってほんとアレですよね。なんていうか、甲斐性なし？」"
+    iroha "Hah... there you go. The fucking pretending like you're oblivious. You're really {i}that{/i}, senpai. How do I say this? A good-for-nothing?"
     voice "audio/voice/00/CMM/01/HA/ha031.ogg"
-    hachiman "「甲斐性なしか。満更でもないな。俺、養われたい側の人間だし。むしろ褒め言葉まである」"
+    hachiman "A good-for-nothing? I can't entirely deny that. I'm the type of person that wants to be cared for anyway. I actually take that as a compliment."
 
     scene ev clubroom_tea a with dissolve
     voice "audio/voice/00/CMM/01/YUK/yuk012.ogg"
-    yukino "「だそうよ、一色さん？ もっとクズだのゴミだのヒキガヤクンだの褒めてあげて」"
+    yukino "Did you hear that, Isshiki-san? Do go ahead and praise garbage, trash and Hikigaya-kun some more."
     voice "audio/voice/00/CMM/01/HA/ha032.ogg"
-    hachiman "「人の名前を悪口扱いしないでくれる？」"
+    hachiman "Can you not treat people's names as bad words?"
 
     scene bg clubroom day
     show iroha school_uniform mid_left sad
     with dissolve
     show head iroha school_uniform face_left sad
     voice "audio/voice/00/CMM/01/IR/ir014.ogg"
-    iroha "「まぁ、先輩ですしね……」"
+    iroha "Well, it's senpai we're talking about..."
     hide head
-    hachiman "（先輩DEATH死ね！ に聞こえる……。二回死んじゃうよぉ〜）"
+    hachiman "(That sounded like \"Senpai DEATH shine(die)! She has me dying two times over?)"
 
     show head iroha school_uniform face_center sad
     show iroha mid_center sad with dissolve
     voice "audio/voice/00/CMM/01/IR/ir015.ogg"
-    iroha "「この前のマラソン大会でも、ほぼビリでしたし、なんかボロボロで汚かったですし……」"
+    iroha "At the marathon event earlier, you were almost in last place, came back tattered and dirty..."
 
     hide head
     voice "audio/voice/00/CMM/01/HA/ha034.ogg"
-    hachiman "「いやそれは葉山の件があってだな……」"
+    hachiman "I mean, I had the Hayama thing to take care of."
 
     show head iroha school_uniform face_center happy
     show iroha mid_center happy with dissolve
     voice "audio/voice/00/CMM/01/IR/ir016.ogg"
-    iroha "「わたし、応援してたんですよ？」"
+    iroha "I was rooting for you, you know?"
 
     hide head
     voice "audio/voice/00/CMM/01/HA/ha035.ogg"
-    hachiman "「そうね、葉山のついでにね……」"
+    hachiman "Yeah, just because Hayama happened to be there..."
 
     show head iroha school_uniform face_left worried
     show iroha mid_left worried with dissolve
     voice "audio/voice/00/CMM/01/IR/ir017.ogg"
-    iroha "「まぁ、そうですけど……。でも、ちゃんと応援はしてました。だから、……もうちょっと格好つけようとしてほしかったです」"
+    iroha "Well, that's true, but... I was actually rooting for you. So... I wanted you to look a bit cooler than that."
 
     hide head
     voice "audio/voice/00/CMM/01/HA/ha036.ogg"
-    hachiman "「お、おう……なんか、ごめんね……？」"
+    hachiman "R-Right... Sorry, I guess?"
 
     scene ev clubroom_tea b with dissolve
     voice "audio/voice/00/CMM/01/YUI/yui016.ogg"
-    yui "「結構、かっこよかったと思うけどな……」"
+    yui "I thought he looked pretty cool..."
     voice "audio/voice/00/CMM/01/HA/ha037.ogg"
-    hachiman "「え」"
+    hachiman "Eh?"
     voice "audio/voice/00/CMM/01/YUI/yui017.ogg"
-    yui "「あ！ あれは、あれでね！ その、頑張ってる感がね！ ボロボロで汚くて……ヒッキーらしいっていうか！」"
+    yui "Ah! Like... you know!? Looking like you gave it your all type of cool! Tattered and battered... That's so like Hikki, right!?"
     voice "audio/voice/00/CMM/01/HA/ha038.ogg"
-    hachiman "「俺らしさとは……」"
+    hachiman "That's news to me..."
 
     scene ev clubroom_tea a with dissolve
     voice "audio/voice/00/CMM/01/YUK/yuk013.ogg"
-    yukino "「あれだけボロボロだと、あなた自身の澱んだ目やそこはかとないみすぼらしさも目立たなくなるものね」"
+    yukino "With him being that much in shambles it overshadowed his dead eyes and that tinge of shabbiness he usually has."
     voice "audio/voice/00/CMM/01/HA/ha039.ogg"
-    hachiman "「ふたりしてフォローになってないんだよなぁ……」"
+    hachiman "You two really didn't give Isshiki the follow-up..."
     voice "audio/voice/00/CMM/01/YUK/yuk014.ogg"
-    yukino "「……けれど、どんなに泥臭くても、汚くても、最後には何とかしてしまうんだから、……一応、格好はついているのよね」"
+    yukino "But no matter how dirty or uncouth, he somehow made it work in the end... I suppose I'd say he looked cool."
     voice "audio/voice/00/CMM/01/HA/ha040.ogg"
-    hachiman "「お、おう……」"
+    hachiman "R-Right..."
     voice "audio/voice/00/CMM/01/YUK/yuk015.ogg"
-    yukino "「だから、その……、とりあえず、ご苦労さま」"
+    yukino "So, um... Good work."
     voice "audio/voice/00/CMM/01/HA/ha041.ogg"
-    hachiman "「……どうも」"
+    hachiman "...Thanks."
     voice "audio/voice/00/CMM/01/IR/ir018.ogg"
-    iroha "「……え、なんですかこの流れ。これだと、わたしがつまんないイチャモンつけたみたいになってません？」"
+    iroha "Eh? What's with this flow? Now I look petty."
     voice "audio/voice/00/CMM/01/YUK/yuk016.ogg"
-    yukino "「あら、そんなことないでしょう。比企谷くんはボロボロで汚い……とてもいい指摘だったわ」"
+    yukino "Oh, not at all. You said Hikigaya-kun was tattered and dirty... I think that was a superb observation."
     voice "audio/voice/00/CMM/01/HA/ha042.ogg"
-    hachiman "「全然よくねぇよ……。まぁでも、ついでとはいえ、あの時応援してくれたのは素直にありがたかったわ」"
+    hachiman "It wasn't superb at all... Well, even though it was an afterthought, I was thankful you were cheering for me."
 
     scene bg clubroom day
     show iroha school_uniform mid_right surprised
     with dissolve
     show head iroha school_uniform face_right surprised
     voice "audio/voice/00/CMM/01/IR/ir019.ogg"
-    iroha "「へ？」"
+    iroha "Eh?"
 
     hide head
     voice "audio/voice/00/CMM/01/HA/ha043.ogg"
-    hachiman "「次また応援されるようなことがあったら、格好つけられるように善処する」"
+    hachiman "If you ever cheer for me again, I'll try my best to look cool."
 
     show head iroha school_uniform face_right annoyed
     show iroha mid_right annoyed with dissolve
     voice "audio/voice/00/CMM/01/IR/ir020.ogg"
-    iroha "「……な、ならいいんです！ まぁ、先輩が善処するっていう時はだいたいしないと思いますけど！」"
+    iroha "T-That's good! I don't think you'll do it either way though, senpai!"
 
     hide head
     voice "audio/voice/00/CMM/01/HA/ha044.ogg"
-    hachiman "「よくわかってるな」"
+    hachiman "You know me too well."
 
     show head iroha school_uniform face_right happy
     show iroha mid_right happy with dissolve
     voice "audio/voice/00/CMM/01/IR/ir021.ogg"
-    iroha "「けど、それでいいかもですね。先輩、下手に格好つけると、気持ち悪くなりますもんね」"
+    iroha "That might be for the best though. If you tried to look cool, you'd probably fail miserably and it'd be super awkward, senpai."
 
     hide head
     voice "audio/voice/00/CMM/01/HA/ha045.ogg"
-    hachiman "「よくわかってるな……」"
+    hachiman "You know me too well..."
 
     show head iroha school_uniform face_center happy
     show iroha mid_center happy with dissolve
     voice "audio/voice/00/CMM/01/IR/ir022.ogg"
-    iroha "「次からは期待しないで応援することにします」"
+    iroha "I'll be cheering with zero expectations for next time."
 
     hide head
     voice "audio/voice/00/CMM/01/HA/ha046.ogg"
-    hachiman "「あぁ、そうしてくれ」"
+    hachiman "Yeah, you do that."
 
     stop music fadeout 1.0
     pause 2.0
@@ -300,22 +300,22 @@ label ch00_common_01_clubroom:
     show iroha school_uniform near_center happy
     with Dissolve(1.0)
     voice "audio/voice/00/CMM/01/HA/ha047.ogg"
-    hachiman "「そういや一色さぁ……、君、なんでいるの？」"
+    hachiman "By the way, Isshiki-san... Why are you here?"
 
     play music "audio/bgm/bgm41_peaceful_days_are_precious_loop.ogg"
     show iroha near_center surprised with dissolve
     show head iroha school_uniform face_center surprised
     voice "audio/voice/00/CMM/01/IR/ir023.ogg"
-    iroha "「え、今更ですか？」"
+    iroha "Eh, you just noticed?"
 
     hide head
     voice "audio/voice/00/CMM/01/HA/ha048.ogg"
-    hachiman "「まぁ、生徒会が暇すぎてこっちに来たんだろうけど」"
+    hachiman "Well, I'm guessing the student council is bored out of their minds and that's why."
 
     show head iroha school_uniform face_center worried
     show iroha near_center worried with dissolve
     voice "audio/voice/00/CMM/01/IR/ir024.ogg"
-    iroha "「それもありますけど……それだけじゃなくてですね。実はみなさんにお話が……」"
+    iroha "There's that too, but... It's not just that. I actually have something I wanted to talk to all of you about..."
 
     scene bg clubroom day
     show iroha school_uniform mid_center worried at kan_left3
@@ -324,37 +324,37 @@ label ch00_common_01_clubroom:
     with dissolve
     show head yukino school_uniform face_left pout
     voice "audio/voice/00/CMM/01/YUK/yuk017.ogg"
-    yukino "「また依頼かしら？」"
+    yukino "Another request?"
 
     show head iroha school_uniform face_left sad
     show iroha mid_left sad at kan_left3 with dissolve
     voice "audio/voice/00/CMM/01/IR/ir025.ogg"
-    iroha "「いえ、依頼っていうわけじゃ……」"
+    iroha "No, it's not a request per say..."
 
     show head yui school_uniform face_center vhappy
     show yui mid_center vhappy with dissolve
     voice "audio/voice/00/CMM/01/YUI/yui018.ogg"
-    yui "「あ、女子だけのほうが話しやすいことだったりする？ ちょっとヒッキーにいなくなってもらう？」"
+    yui "Oh, is it something that you'd be more comfortable talking about if it was just us girls? Hikki, can you disappear for a bit?"
 
     hide head
     voice "audio/voice/00/CMM/01/HA/ha049.ogg"
-    hachiman "「言い方。言い方が怖ぇよ……」"
+    hachiman "The way you said that... Terrifying..."
 
     show head iroha school_uniform face_left worried
     show iroha mid_left worried at kan_left3 with dissolve
     voice "audio/voice/00/CMM/01/IR/ir026.ogg"
-    iroha "「あ、いえ、先輩にも聞いてもらわなくちゃいけないことです。……ただちょっと……」"
+    iroha "Oh, no, it's something senpai has to hear as well. It's just a bit..."
 
     hide head
     voice "audio/voice/00/CMM/01/HA/ha050.ogg"
-    hachiman "「……一色」"
+    hachiman "Isshiki."
     voice "audio/voice/00/CMM/01/HA/ha051.ogg"
-    hachiman "「面倒事は嫌だが、ほんっとうに嫌だが。……もったいぶらずに言ってくれ。ちゃんと聞くから」"
+    hachiman "I hate troublesome things. I really do. Stop putting on airs and tell us. We'll listen."
 
     show head iroha school_uniform face_center sad
     show iroha mid_center sad at kan_left3 with dissolve
     voice "audio/voice/00/CMM/01/IR/ir027.ogg"
-    iroha "「……はい、わかりました。じゃあ言いますね」"
+    iroha "Okay, I understand. I'll tell you."
 
     stop music fadeout 1.0
     pause 1.3
@@ -363,12 +363,12 @@ label ch00_common_01_clubroom:
     with Dissolve(1.0)
     show head iroha school_uniform face_center worried
     voice "audio/voice/00/CMM/01/IR/ir028.ogg"
-    iroha "「奉仕部、なくなるそうです」"
+    iroha "It seems like the service club will disappear."
 
     play music "audio/bgm/bgm64_escaping_reality_loop.ogg"
     hide head
     voice "audio/voice/00/CMM/01/HA/ha052.ogg"
-    hachiman "「…………は？」"
+    hachiman "...Huh?"
 
     scene bg clubroom day at kan_cam(1.5, 13, 115)
     show yui school_uniform mid_right pout at kan_left2
@@ -376,10 +376,17 @@ label ch00_common_01_clubroom:
     with dissolve
     show head yukino school_uniform face_left frown
     voice "audio/voice/00/CMM/01/YUK/yuk018.ogg"
-    yukino "「え……？」"
+    yukino "Eh?"
 
     show head yui school_uniform face_right surprised
     show yui mid_right surprised at kan_left2 with dissolve
     voice "audio/voice/00/CMM/01/YUI/yui019.ogg"
-    yui "「ええええええええっ！？」"
+    yui "Eh!?"
+
+    window auto hide dissolve
+    scene bg sky day with dissolve
+    pause 1
+    scene black with fade
+    $renpy.movie_cutscene("movies/movie_op.webm")
+
     return

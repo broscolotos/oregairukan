@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Emit 50 ms mouth cues for the voice files used by a Ren'Py scene.
 
-    python3 extras/scripts/kan_lip_cues.py game/story/ch00/ch00_common_01.rpy \
+    python3 extras/scripts/kan_lip_cues.py game/story/ch00/common_01 \
         > game/lip_cues/ch00_common_01.json
 
-Requires ffmpeg. Audio files are only read; output is JSON on stdout. Mouth levels:
+The argument is a scene file or a scene folder (every .rpy inside). Requires ffmpeg. Audio files are only read; output is JSON on stdout. Mouth levels:
 0 closed, 1 half-open, 2 open. This is amplitude-based speech gating, not phoneme alignment.
 """
 
@@ -65,7 +65,8 @@ def mouth_cues(path):
 
 
 def scene_cues(scene):
-    names = sorted(set(VOICE.findall(scene.read_text(encoding='utf-8'))))
+    files = sorted(scene.glob('*.rpy')) if scene.is_dir() else [scene]
+    names = sorted({n for f in files for n in VOICE.findall(f.read_text(encoding='utf-8'))})
     if not names:
         raise ValueError(f'no voice statements in {scene}')
     result = {}

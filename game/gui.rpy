@@ -109,6 +109,13 @@ define gui.game_menu = "gui/menu_chip.png"
 define gui.game_menu_clearlist = "gui/clearlist.png"
 define gui.game_menu_options = "gui/config_chip.png"
 
+## Notebook page behind each game menu, keyed by the menu title.
+define gui.game_menu_pages = {
+    "Save": gui.game_menu_save,
+    "Load": "gui/load_chip.png",
+    "History": "images/system/backlog_chip.webp",
+}
+
 ## Dialogue ####################################################################
 ##
 ## These variables control how dialogue is displayed on the screen one line at a

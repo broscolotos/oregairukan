@@ -39,4 +39,6 @@ hand: `names/audio/audio_files.json` records where each original file is now.
 
 `SEplay` in the original bytecode gives a sound by number: its index in the sorted list of the
 original `seNN_MM` names (264 files). `kan_audio.py name` takes that original name, so
-`SEplay ... 165` is the 166th name, `se04_13`. `BGMplay` track ids are not matched to files yet.
+`SEplay ... 165` is the 166th name, `se04_13`. `BGMplay` track ids are mostly not matched to files
+yet. Four were matched by comparing the original footage of `ch00_common_01` with the files:
+track 70 is `bgm61`, 72 is `bgm62`, 76 is `bgm64` and 38 is `bgm41`.

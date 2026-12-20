@@ -91,8 +91,9 @@ if __name__ == '__main__':
         sys.exit(__doc__)
     scene = sys.argv[1]
     out = ROOT / 'game/story' / scene[:4] / f'{scene}.rpy'
-    if out.exists():
-        sys.exit(f'{out.relative_to(ROOT)} exists; delete it to draft it again')
+    split = out.with_suffix('')
+    if out.exists() or split.is_dir():
+        sys.exit(f'{(split if split.is_dir() else out).relative_to(ROOT)} exists; delete it to draft it again')
     text = draft(scene)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(text, encoding='utf-8')

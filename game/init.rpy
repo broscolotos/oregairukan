@@ -6,7 +6,7 @@ init:
     $renpy.music.register_channel(name="ambient", mixer="sfx", loop=True)
     $renpy.music.set_volume(1,channel=u'footsteps')
     $renpy.music.set_volume(1,channel=u'ambient')
-    define config.mouse = { 'default' : [ ('gui/cursor.png', 0, 49)] }
+    define config.mouse = { 'default' : [ ('gui/cursor.png', 4, 39)] }
 
     #!#flag variables, skiflag as example, were put here in zoku; they'd probaby go here for kan.
     python:

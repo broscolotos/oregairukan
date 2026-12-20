@@ -542,10 +542,18 @@ screen game_menu(title, scroll=None, yinitial=0.0):
 
     style_prefix "game_menu"
 
-    if main_menu:
-        add gui.main_menu_background
-    else:
-        add "gui/overlay/background_transparent.png"
+    ## The Option page has no room for the navigation column: it shows only the return button,
+    ## like the main menu does.
+    $ compact = main_menu or title == _("preferences")
+
+    ## An opaque page behind every menu, in game and from the main menu. Save, Load and History
+    ## use their notebook page from the original system sheets (the page is the top left
+    ## 1920x1080 of the sheet, and its tab already says the title). Other menus draw their own.
+    add Solid("#fff")
+
+    $ page = gui.game_menu_pages.get(title)
+    if page:
+        add Crop((0, 0, 1920, 1080), page)
 
     if not main_menu:
         fixed:
@@ -555,9 +563,10 @@ screen game_menu(title, scroll=None, yinitial=0.0):
 
             text _("Paused") at text_rotate_center(-7) ypos 16 xpos 16
 
-    text title xpos 532 yalign 0.18:
-        color "#bfd970"
-        outlines [ (3, "#6d7070", 0, 0) ]
+    if not page:
+        text title xpos 532 yalign 0.18:
+            color "#bfd970"
+            outlines [ (3, "#6d7070", 0, 0) ]
 
     frame:
         style "game_menu_outer_frame"
@@ -604,7 +613,7 @@ screen game_menu(title, scroll=None, yinitial=0.0):
 
                     transclude
 
-        if not main_menu:
+        if not compact:
             use navigation
 
         vbox:
@@ -612,12 +621,12 @@ screen game_menu(title, scroll=None, yinitial=0.0):
             yalign 1.0
             yoffset -45
 
-            if main_menu:
+            if compact:
                 use add_button(_("Return"), Return())
             else:
                 use add_button(_("Continue"), Return())
 
-            if not main_menu:
+            if not compact:
                 use add_button(_("Main Menu"), MainMenu())
 
                 if renpy.variant("pc"):

@@ -161,6 +161,7 @@ style namebox:
     ypos gui.name_ypos
     ysize gui.namebox_height
     padding gui.namebox_borders.padding
+    background Fixed("gui/namebox_blue.png")
 
 style namebox_label is say_label
 
@@ -173,10 +174,7 @@ style window:
 
     background Image("gui/textbox.png", xalign=0.5, yalign=1.0)
 
-## The name plate colour comes from the character: namebox_style= in game/characters.rpy.
-style namebox_blue is namebox:
-    background Fixed("gui/namebox_blue.png")
-
+## Characters can override the default plate using namebox_style.
 style namebox_pink is namebox:
     background Fixed("gui/namebox_pink.png")
 

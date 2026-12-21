@@ -11,15 +11,14 @@ init -10 python:
     import bisect
     import json
 
-    # Trial for ch00_common_01: cue times are 50 ms bins measured from the voice files.
+    # Cue times are 50 ms bins measured from the voice files, one json per scene.
     # Keep all other scenes on their existing lip cycle until they have cue data too.
-    with renpy.file("lip_cues/ch00_common_01.json") as _lip_file:
-        _lip_data = json.load(_lip_file)
-    KAN_VOICE_CUES = {
-        name: ([point[0] for point in cues], [point[1] for point in cues])
-        for name, cues in _lip_data.items()
-    }
-    del _lip_data
+    KAN_VOICE_CUES = {}
+    for _lip_scene in ("ch00_common_01", "ch01_common_01"):
+        with renpy.file("lip_cues/%s.json" % _lip_scene) as _lip_file:
+            for name, cues in json.load(_lip_file).items():
+                KAN_VOICE_CUES[name] = ([point[0] for point in cues], [point[1] for point in cues])
+    del _lip_scene
     KAN_LIP_HOLD = 0.1
     KAN_LIP_CYCLE = (0, 1, 2, 1)
 

@@ -4,10 +4,9 @@
 #
 # image= is the sprite tag, so the mouth moves while that character's voice line plays
 # (game/kan_sprites.rpy). Hachiman and Taishi have no sprite set yet, so they have none.
-# kind= picks the name plate: blue for male characters, pink for female ones. Speakers not defined
-# here (ふたり, ？？？, extras) get their name with no plate.
+# Named speakers use the blue plate by default; kind=female selects the pink plate.
 
-define male = Character(None, namebox_style="namebox_blue")
+define male = Character(None)
 define female = Character(None, namebox_style="namebox_pink")
 
 define hachiman = Character("Hachiman Hikigaya", kind=male)

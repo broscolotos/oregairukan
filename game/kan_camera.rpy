@@ -48,6 +48,14 @@ transform kan_stand:
     yanchor 1.0
     yoffset 93
 
+transform kan_ch01_stand(x):
+    xpos x
+    ypos 1170
+    xanchor 0.5
+    yanchor 1.0
+    xoffset 0
+    yoffset 0
+
 # A character that speaks is shown again by the say statement, without an `at` clause. Without this
 # line that resets her to the default placement, so a sprite at a slot jumps to the centre.
 define config.sticky_positions = True

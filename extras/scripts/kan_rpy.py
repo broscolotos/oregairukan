@@ -25,6 +25,8 @@ ROOT = Path(__file__).resolve().parents[2]
 MES = ROOT / '.omp/scratch/script/mes'
 SCX = ROOT / '.omp/scratch/script/scx'
 CHARACTERS = ROOT / 'game/characters.rpy'
+DISSOLVE = {'bg_commit'}  # a load followed by a commit cross-fades; bg_set is a cut
+CODE = re.compile(r'\{[0-9a-f]{2}\}')
 
 
 def quote(s):

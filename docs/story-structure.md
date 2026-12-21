@@ -1,9 +1,10 @@
 # How the story script is laid out
 
 ```
-game/story/flow.rpy                      label start: the order of the scenes
-game/story/<chapter>/<scene>.rpy          one scene per file, one label per scene
-game/story/<chapter>/<scene>/*.rpy        a long scene split into parts (see Long scenes)
+game/story/flow.rpy                      label start: the order of the chapters
+game/story/<chapter>/flow.rpy            calls the scenes in that chapter
+game/story/<chapter>/<scene>/flow.rpy    scene label and, if split, the order of its parts
+game/story/<chapter>/<scene>/*.rpy       numbered parts of a split scene
 game/characters.rpy                      who can speak
 ```
 
@@ -30,9 +31,9 @@ label ch00_common_01_bedroom:
 
 ## Scenes
 
-A scene is one script of the original game. Its label, its file name and the name of its decoded
-script are the same, for example `ch00_common_01` (the original `og3_00com01`, see
-`.omp/docs/script-format.md`). The chapter folder is the first four letters of the name.
+A scene is one script of the original game. Its label matches its decoded script, for example
+`ch01_common_03` (original `og3_01com03`). Put it in `ch01/common_03/flow.rpy`. A split
+scene calls numbered parts from that file. A single-file scene puts its dialogue there directly.
 
 A scene ends with `return` and never says what comes after it. It is entered with `call`.
 
@@ -46,9 +47,8 @@ play order. Split on a change of place, not on every beat; a part is allowed to 
 
 ## Flow
 
-`label start` in `game/story/flow.rpy` calls the scenes in order. This is the job of `main00.scx` in
-the original game, which also launches each scene and waits for it to return. Choices that pick a
-route, flags, and the order of scenes all go here. To move, add or drop a scene, edit this file only.
+`label start` in `game/story/flow.rpy` calls the chapter flows in order. Scene order and routing
+within a chapter go in that chapter's `flow.rpy`.
 
 ## Characters
 
@@ -59,6 +59,7 @@ name, `image=<tag>` so the sprite's mouth moves while that character's voice pla
 A line spoken under the character's main Japanese name (比企谷八幡) uses the character
 (`hachiman "「…」"`). Speakers with no tag (ふたり, ？？？, 保育士A（女）, ...) and name variants
 (いろは, ☆★ゆい★☆) are written as a plain string, so that name shows: `"ふたり" "「…」"`.
+Plain-string speakers use the default blue nameplate. Narration has no plate.
 
 ## Drafting a scene
 
@@ -79,6 +80,30 @@ Not in the draft yet, because the mapping from the original is not known:
   `docs/audio-naming.md`),
 - sprites (`CHAload` ids are not matched to sprite names; `ch00_common_01` was matched by hand),
 - voice lines.
+
+## Choice cards
+
+A "where do I go?" prompt (chapter 1) shows one face-down card per choice. The backs fade in, flip
+over to the faces, and wait for a click. The picked card lights up and holds, the others flip
+edge-on and vanish, then the picked card fades and the menu returns. Any number of choices fits;
+past five or so the row shrinks.
+
+```renpy
+menu (screen="kan_cards"):
+    "Now, where do I go..."
+    "Hallway||廊下":
+        jump ch01_hallway
+    "Entrance||昇降口":
+        jump ch01_entrance
+    "Roof||屋上":
+        jump ch01_roof
+```
+
+A caption is `Top label||vertical text`. Without `||` the caption is wrapped across the card. For a
+list built at run time, call `renpy.display_menu([(caption, value), ...], screen="kan_cards")`.
+The screen and timings are in `game/kan_cards.rpy`; the textures are drawn by
+`python3 extras/scripts/kan_cards.py` into `game/gui/cards/`. Plain `menu:` still uses the bar
+choices from `screen choice`.
 
 ## Camera and sprite slots
 

@@ -1,4 +1,6 @@
 label ch01_common_02_station:
+    hachiman "(...1 guess I'll go wander around the station.)"
+
     scene bg station_plaza day
     with dissolve
     hachiman "(I'll just window shop for now and...)"
@@ -13,7 +15,7 @@ label ch01_common_02_station:
     hachiman "Eh? What's going on?"
 
     play music "audio/bgm/bgm54_keika_sakis_beloved_sister_loop.ogg"
-    show keika hoodie_coat mid_center vhappy at kan_ch01_stand(960) zorder 0
+    show keika hoodie_coat mid_center vhappy at kan_ch01_stand(960)
     with dissolve
     show head keika hoodie_coat face_center vhappy
     voice "audio/voice/01/CMM/02/KYO/kyo001.ogg"
@@ -23,8 +25,8 @@ label ch01_common_02_station:
     voice "audio/voice/01/CMM/02/HA/ha046.ogg"
     hachiman "Oh."
 
-    show keika hoodie_coat mid_center vhappy at kan_ch01_stand(1200)
-    show saki coat mid_center annoyed at kan_ch01_stand(720) zorder 1
+    show keika hoodie_coat mid_center vhappy at kan_ch01_stand(1200) zorder 1
+    show saki coat mid_center annoyed at kan_ch01_stand(720) zorder 0
     with dissolve
     show head saki coat face_center annoyed
     voice "audio/voice/01/CMM/02/SAK/sak000.ogg"
@@ -205,7 +207,7 @@ label ch01_common_02_station:
     keika "Sure! Ehehe..."
 
     scene bg station_plaza day at kan_cam(1.5, 400, 180)
-    show keika hoodie_coat near_center vhappy at kan_ch01_stand(960) zorder 0
+    show keika hoodie_coat near_center vhappy at kan_ch01_stand(960)
     with dissolve
     hide head
     hachiman "(Jesus, this little girl is terrifying. She's already learned power phrases that are liable capture any man's heart.)"
@@ -213,8 +215,8 @@ label ch01_common_02_station:
     hachiman "(She has the potential to become both an angel and a wicked woman. I hope she gets raised soundly and grows up to be the former.)"
 
     scene bg station_plaza day
-    show keika hoodie_coat mid_center vhappy at kan_ch01_stand(1200) zorder 0
-    show saki coat mid_center pout at kan_ch01_stand(720) zorder 1
+    show keika hoodie_coat mid_center vhappy at kan_ch01_stand(1200)
+    show saki coat mid_center pout at kan_ch01_stand(720)
     with dissolve
     voice "audio/voice/01/CMM/02/HA/ha063.ogg"
     hachiman "Well, I'll try thinking about it some more. Thanks."

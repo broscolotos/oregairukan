@@ -591,16 +591,16 @@ label ch01_common_08_clubroom:
     hachiman "Alright... Well, if I had to pick..."
 
     window hide
-    $ renpy.display_menu([
-        ("Destiny Land||ディスティニーランド", None),
-        ("Destiny Sea||ディスティニーシー", True),
-        ("Chiba Ocean Side Harbor||千葉港デイズハーバー", None),
-        ("Climbing Gym||ボルダリングジム", None),
-        ("Zoo||動物園", None),
-        ("Gourmet Spot||グルメスポット", None),
-    ], screen="kan_cards", _kwargs={"replay": True})
+    python:
+        kan_story_choices[KanPrompt.OUTING.value] = kan_story_cards(KAN_OUTING_CARDS, {
+            outing for outing in KAN_OUTING_CARDS
+            if kan_outing_unlocked(outing, kan_story_choices, persistent.kan_cleared_endings)
+        })
     window auto
+    return
 
+
+label ch01_common_08_destiny_sea:
     scene bg clubroom day at kan_cam(1.5, 13.33, 113.3)
     show yui school_uniform mid_center pout at kan_ch01_stand(960) zorder 0
     with dissolve

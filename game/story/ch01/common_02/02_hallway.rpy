@@ -90,14 +90,9 @@ label ch01_common_02_hallway:
     hide head
     hachiman "(There's still a bit before the conference. I guess I'll go and kill some time.)" (interact=False)
 
-    $ renpy.display_menu([
-        ("In the hallway||廊下", None),
-        ("At the entrance||昇降口", None),
-        ("At the station||駅前", True),
-    ], screen="kan_cards", _kwargs={"replay": True})
+    $ kan_story_choices[KanPrompt.COMMON_02.value] = kan_story_cards(KAN_COMMON_02_CARDS)
 
     stop sound
     stop music fadeout 0.4
-    hachiman "(...1 guess I'll go wander around the station.)"
 
     return

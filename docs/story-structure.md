@@ -50,6 +50,18 @@ play order. Split on a change of place, not on every beat; a part is allowed to 
 `label start` in `game/story/flow.rpy` calls the chapter flows in order. Scene order and routing
 within a chapter go in that chapter's `flow.rpy`.
 
+## Route choices and endings
+
+The [Kan route guide](https://docs.google.com/document/d/1Te0fjcjrqvCDPOGIUhgGJtGjmDRyzyt84c745mfw91k/edit) defines the port's route rules. `game/kan_routes.rpy` applies them without affection points.
+
+- `KanPrompt`, `KanChoice` and `KanRoute` name the IDs in code. Keep their string values stable: saves store those values, not enum members or displayed captions. When writing a prompt and choice directly, use `kan_story_choices[KanPrompt.FESTIVAL.value] = KanChoice.CONCERT.value`.
+- `"Pick all three"` scenes add each completed stop's string ID to `kan_story_visits` after its scene returns. Build the next prompt from `kan_unvisited_route_stops`. Order does not count, and a stop cannot count twice.
+- After the chosen festival event plays, `kan_story_route` matches its ID with the outing. Side outings require two distinct main-route clears. The guide's earlier location choices also gate Shizuka's and Saki's outings.
+- `kan_bad_end_path` identifies the Zoo, Red Panda, A cappella detour before the Classroom choice. `kan_story_ending` checks the final choice and required stops. Café leads to Yui's ending. Window Shopping and Souvenir Corner are separate unlock scenes and do not clear Yui.
+- `game/story/flow.rpy` records a clear in `persistent.kan_cleared_endings` only after its ending label returns. Ending labels are `ending_<route>` and `ending_bad_00`. Choices and visits belong to the current save and roll back with it.
+
+A card stays disabled until its target label exists. To add an outing, implement its dispatcher in `game/story/ch01/flow.rpy`. Put the festival and finale dispatch in `ch02` when those scenes are available.
+
 ## Characters
 
 `game/characters.rpy` defines one character per tag in `docs/character-naming.md`, with its English
@@ -91,19 +103,19 @@ past five or so the row shrinks.
 ```renpy
 menu (screen="kan_cards"):
     "Now, where do I go..."
-    "Hallway||廊下":
+    "Hallway":
         jump ch01_hallway
-    "Entrance||昇降口":
+    "Entrance":
         jump ch01_entrance
-    "Roof||屋上":
+    "Roof":
         jump ch01_roof
 ```
 
-A caption is `Top label||vertical text`. Without `||` the caption is wrapped across the card. For a
-list built at run time, call `renpy.display_menu([(caption, value), ...], screen="kan_cards")`.
-The screen and timings are in `game/kan_cards.rpy`; the textures are drawn by
-`python3 extras/scripts/kan_cards.py` into `game/gui/cards/`. Plain `menu:` still uses the bar
-choices from `screen choice`.
+English captions wrap near the top of each card. For a list built at run time, call
+`renpy.display_menu([(caption, value), ...], screen="kan_cards")`.
+The screen and timings are in `game/kan_cards.rpy`. It crops the original blue back, idle
+face, and highlighted face from `game/images/system/data01.webp`. Unavailable cards use
+the same idle artwork but cannot be selected. Plain `menu:` uses `screen choice`.
 
 ## Camera and sprite slots
 
@@ -119,27 +131,29 @@ choices from `screen choice`.
   feet are cut off. Sprites with an `at` slot get the same offset.
 - `config.sticky_positions` is on: a sprite you show again, or that speaks, stays where it stands.
 
-## Trying the scene-sprite lip cues
+## Scene-sprite lip cues
 
-`ch00_common_01` has a trial lip track for its 130 voiced lines in
-`game/lip_cues/ch00_common_01.json`. Start New Game and advance to Komachi's second
-line, after `show komachi home mid_left`. Her full sprite uses the voice recording's
-50 ms mouth cues. Face-size heads do not have animated mouth frames. The cues mark
-silence as closed, speech as mostly half-open, and strong starts as briefly open;
-they do not identify phonemes.
+Every scene with voiced lines has a lip track in `game/lip_cues/<scene>.json`. A full
+sprite uses the voice recording's 50 ms mouth cues. Face-size heads do not have animated
+mouth frames. The cues mark silence as closed, speech as mostly half-open, and strong
+starts as briefly open; they do not identify phonemes.
 
-To compare against the old fixed loop, open the Ren'Py developer console with
-Shift+O and enter `kan_use_voice_cues = False`; set it back to `True` to use the
-new cues. Replay a voiced line after toggling. Outside this scene, the old loop
-remains in use. If the console is unavailable, change `default kan_use_voice_cues`
-in `game/kan_sprites.rpy` and reload the scripts with Shift+R.
+`game/kan_sprites.rpy` loads every json in `game/lip_cues/`. A scene without one falls
+back to the fixed four-frame loop.
 
-To regenerate the cue data after changing scene voice lines, run:
+To regenerate cue data after adding or changing scene voice lines, run:
 
 ```
 python3 extras/scripts/kan_lip_cues.py game/story/ch00/common_01 > game/lip_cues/ch00_common_01.json
 ```
 
-The generator reads the voice OGGs through ffmpeg but never changes them. Adjust
-the `quiet` and `loud` thresholds in `extras/scripts/kan_lip_cues.py` if the mouth
-opens too often or not enough, then regenerate and reload.
+For a split scene pass its folder, as shown. The generator reads the voice OGGs through
+ffmpeg but never changes them. Adjust the `quiet` and `loud` thresholds in
+`extras/scripts/kan_lip_cues.py` if the mouth opens too often or not enough, then
+regenerate and reload.
+
+To compare against the fixed loop, open the Ren'Py developer console with Shift+O and
+enter `kan_use_voice_cues = False`; set it back to `True` to use the cues. Replay a
+voiced line after toggling. If the console is unavailable, change
+`default kan_use_voice_cues` in `game/kan_sprites.rpy` and reload the scripts with
+Shift+R.

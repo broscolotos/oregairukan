@@ -12,13 +12,16 @@ init -10 python:
     import json
 
     # Cue times are 50 ms bins measured from the voice files, one json per scene.
-    # Keep all other scenes on their existing lip cycle until they have cue data too.
+    # Every `lip_cues/*.json` file is loaded, so new scenes use cues as soon as their
+    # json exists. Scenes without one keep the fixed lip cycle as a fallback.
     KAN_VOICE_CUES = {}
-    for _lip_scene in ("ch00_common_01", "ch01_common_01"):
-        with renpy.file("lip_cues/%s.json" % _lip_scene) as _lip_file:
+    for _lip_path in sorted(renpy.list_files()):
+        if not (_lip_path.startswith("lip_cues/") and _lip_path.endswith(".json")):
+            continue
+        with renpy.file(_lip_path) as _lip_file:
             for name, cues in json.load(_lip_file).items():
                 KAN_VOICE_CUES[name] = ([point[0] for point in cues], [point[1] for point in cues])
-    del _lip_scene
+    del _lip_path
     KAN_LIP_HOLD = 0.1
     KAN_LIP_CYCLE = (0, 1, 2, 1)
 
@@ -36,7 +39,7 @@ init -10 python:
             index = bisect.bisect_right(times, int(max(0.0, pos) * 20)) - 1
             return frames[levels[max(0, index)]], 0.05
 
-        # Voices outside this trial retain the previous animation.
+        # Voices without a cue track keep the fixed loop.
         n = int(st / KAN_LIP_HOLD)
         return frames[KAN_LIP_CYCLE[n % len(KAN_LIP_CYCLE)]], (n + 1) * KAN_LIP_HOLD - st + 0.001
 
@@ -81,8 +84,8 @@ init -10 python:
             return super(KanHeadImage, self)._choose_attributes(
                 tag, kan_without_view(attributes) + face, optional and list(kan_without_view(optional)))
 
-# Heads live on their own layer, which screen say draws over the textbox. The layer is not drawn on
-# its own, so a head disappears with the textbox (window hide, game menu).
+# The say screen draws this detached layer between the textbox art and dialogue.
+# Drawing it only there keeps the portrait hidden when the textbox is hidden.
 define config.detached_layers += [ "head" ]
 define config.tag_layer["head"] = "head"
 

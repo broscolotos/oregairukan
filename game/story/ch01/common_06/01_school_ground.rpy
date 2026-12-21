@@ -28,10 +28,6 @@ label ch01_common_06_school_ground:
 
     hachiman "(Now, where do I go...)" (interact=False)
 
-    $ renpy.display_menu([
-        ("Hallway||廊下", True),
-        ("Entrance||昇降口", None),
-        ("Roof||屋上", None),
-    ], screen="kan_cards", _kwargs={"replay": True})
+    $ kan_story_choices[KanPrompt.COMMON_06.value] = kan_story_cards(KAN_COMMON_06_CARDS)
 
     return

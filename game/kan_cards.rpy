@@ -3,18 +3,21 @@
 #
 #     menu (screen="kan_cards"):
 #         "Now, where do I go..."
-#         "Hallway||廊下":
+#         "Hallway":
 #             jump ...
-#         "Entrance||昇降口":
+#         "Entrance":
 #             jump ...
 #
-# A caption is "Top label||vertical text". A caption with no "||" is wrapped across the card.
-# Textures come from extras/scripts/kan_cards.py (game/gui/cards/).
+# English captions sit near the top, above the artwork on the original card faces.
 #
 # Timeline (seconds from the screen showing): the backs fade in, hold, flip over to the faces,
 # then wait for a click. The picked card turns lit, the others flip edge-on and vanish, the picked
 # card holds and fades, and the menu returns. Every animation is a function of the clock in
 # KanCards, so the layout holds for any card count and nothing depends on ATL events.
+
+define kan_card_back = Crop((1930, 0, 324, 466), "images/system/data01.webp")
+define kan_card_highlight = Crop((2254, 0, 324, 466), "images/system/data01.webp")
+define kan_card_idle = Crop((2578, 0, 324, 466), "images/system/data01.webp")
 
 init python:
     import time
@@ -22,7 +25,8 @@ init python:
     class KanCards(object):
         """Clock and layout of the one card prompt on screen. Class attributes, so it is never saved."""
 
-        WIDTH, HEIGHT = 310, 454  # texture size: a 286x430 card plus its shadow margin
+        WIDTH, HEIGHT = 324, 466
+        BODY_WIDTH = 286
         CENTER_Y = 425
         PITCH = 510  # distance between card centers when there is room
         MARGIN = 40  # smallest gap between neighbours before the cards shrink
@@ -71,7 +75,7 @@ init python:
             """(zoom, pitch) that fit `count` cards in the row."""
             if count <= 1:
                 return 1.0, 0
-            body = cls.WIDTH - 24
+            body = cls.BODY_WIDTH
             if (count - 1) * cls.PITCH + body <= cls.FIELD:
                 return 1.0, cls.PITCH
             pitch = (cls.FIELD - body) / (count - 1)
@@ -118,67 +122,41 @@ init python:
             return 0 if KanCards.animating() else None
         return Transform(function=fx, align=(0.5, 0.5))
 
-    def kan_card_cover(st, at):
-        """The card back, drawn over the face until the flip passes edge-on."""
-        if KanCards.now() >= KanCards.FLIP_AT + KanCards.FLIP:
-            return Null(), None
-        return Image("gui/cards/back.png"), 0.02
+    def kan_card_side(st, at, back, face):
+        until_flip = KanCards.FLIP_AT + KanCards.FLIP - KanCards.now()
+        if until_flip > 0:
+            return back, until_flip
+        return face, None
 
 
-style kan_card_label:
-    font gui.interface_text_font
-    size 40
-    color "#000"
-    xalign 0.5
+define kan_card_idle_side = DynamicDisplayable(kan_card_side, kan_card_back, kan_card_idle)
+define kan_card_highlight_side = DynamicDisplayable(kan_card_side, kan_card_back, kan_card_highlight)
 
-style kan_card_vertical:
-    font gui.text_font
-    size 46
-    color "#000"
-    xalign 0.5
 
 style kan_card_text:
-    font gui.text_font
+    font gui.interface_text_font
     size 40
     color "#000"
     text_align 0.5
     xalign 0.5
-    yalign 0.5
-    xmaximum 230
+    ypos 34
+    xmaximum 254
 
 
-screen kan_card(index, caption, zoom, enabled=True, staggered=False):
-    $ label, divider, vertical = caption.partition("||")
-
+screen kan_card(index, caption, zoom, enabled=True):
     button:
         xysize (KanCards.WIDTH, KanCards.HEIGHT)
-        idle_background "gui/cards/idle.png"
-        insensitive_background Transform("gui/cards/idle.png", alpha=0.65)
-        hover_background "gui/cards/hover.png"
-        selected_background "gui/cards/hover.png"
+        idle_background kan_card_idle_side
+        insensitive_background kan_card_idle_side
+        hover_background kan_card_highlight_side
+        selected_background kan_card_highlight_side
         selected KanCards.picked(index)
         hover_sound gui.hover_sound
         activate_sound gui.sound_start
         action (Function(KanCards.choose, index) if enabled else None)
         at kan_card_fx(index, zoom)
 
-        if divider:
-            text label style "kan_card_label" size (32 if staggered else 40) ypos (28 if staggered else 82) xmaximum 254 text_align 0.5
-            if staggered and vertical:
-                $ row_height = min(42, 244 // len(vertical))
-                for row, letter in enumerate(vertical):
-                    text letter style "kan_card_vertical" size (row_height - 1) ycenter (172 + row * row_height + row_height // 2)
-            else:
-                vbox:
-                    xalign 0.5
-                    ypos 174
-                    spacing -6
-                    for letter in vertical:
-                        text letter style "kan_card_vertical"
-        else:
-            text caption style "kan_card_text"
-
-        add DynamicDisplayable(kan_card_cover)
+        add DynamicDisplayable(kan_card_side, Null(), Text(caption, style="kan_card_text"))
 
 
 screen kan_cards(items, replay=False):
@@ -198,4 +176,4 @@ screen kan_cards(items, replay=False):
             else:
                 xcenter int(config.screen_width / 2 + (index - (len(choices) - 1) / 2.0) * pitch)
                 ycenter KanCards.CENTER_Y
-            use kan_card(index, item.caption, zoom, item.action is not None, staggered)
+            use kan_card(index, item.caption, zoom, item.action is not None)

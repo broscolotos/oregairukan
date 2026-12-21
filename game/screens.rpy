@@ -99,8 +99,16 @@ style frame:
 screen say(who, what):
     style_prefix "say"
 
+    # Separate the textbox art from its contents so the portrait can sit between them.
+    window:
+        style "window"
+        null
+
+    add Layer("head")
+
     window:
         id "window"
+        background None
 
         if who is not None:
             window:
@@ -120,9 +128,6 @@ screen say(who, what):
             use say_button("auto", Preference("auto-forward", "toggle"))
             use say_button("skip", Skip())
             use say_button("read", ShowMenu("history"))
-
-    ## The speaker's head (show head <tag> ..., see game/kan_sprites.rpy), over the textbox.
-    add Layer("head")
 
 screen say_button(name, action):
     imagebutton:

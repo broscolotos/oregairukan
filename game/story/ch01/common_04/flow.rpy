@@ -329,7 +329,7 @@ label ch01_common_04:
     with dissolve
     show head iroha school_uniform face_center sad
     voice "audio/voice/01/CMM/04/IR/ir011.ogg"
-    iroha "Or so said the people from the CC, but this is just completely leaving the dirty work to us, isn't it?"
+    iroha "Or so said the people from the Chamber of Commerce, but this is just completely leaving the dirty work to us, isn't it?"
 
     hide head
     voice "audio/voice/01/CMM/04/HA/ha020.ogg"

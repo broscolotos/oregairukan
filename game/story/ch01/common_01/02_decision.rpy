@@ -55,7 +55,7 @@ label ch01_common_01_decision:
     with dissolve
     show head iroha school_uniform face_center happy
     voice "audio/voice/01/CMM/01/IR/ir005.ogg"
-    iroha "Oh, by the way, if the service club can't take the request of the CC, what happens then?"
+    iroha "Oh, by the way, if the service club can't take the request of the Chamber of Commerce, what happens then?"
 
     show iroha school_uniform mid_center happy at kan_ch01_stand(552)
     show hiratsuka home mid_left annoyed at kan_ch01_stand(1368) zorder 1

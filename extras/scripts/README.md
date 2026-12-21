@@ -134,7 +134,8 @@ show yukino near_center        # only size and facing change
 - The `Character(image=...)` tag must be the same tag. While that character speaks, Ren'Py adds
   the `speaking` attribute and the mouth flaps closed, half, open, half, each frame held for
   `KAN_LIP_HOLD` seconds (0.1, in `game/kan_sprites.rpy`), only while the `voice` channel plays.
-  The mouth is closed otherwise.
+  With a `game/lip_cues/<scene>.json` track (made by `kan_lip_cues.py`) the mouth follows the
+  voice recording's 50 ms cues instead. The mouth is closed otherwise.
 - Every combination is only available where the rip has it: the `.rpy` header lists the views per
   outfit. An unavailable combination shows nothing for the missing layers.
 - Generated files are overwritten on every run. Fix the script or the name tables, not the output.

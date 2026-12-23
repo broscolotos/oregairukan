@@ -228,9 +228,9 @@ label ch01_common_07:
     voice "audio/voice/01/CMM/07/MIU/mxu005.ogg"
     yumiko "Ebina, you're cute if you just act normal, so put your social mask back on."
 
-    scene bg sky day
+    scene bg sky day with Dissolve(1)
     show saika athletic near_center vhappy at kan_ch01_stand(960) zorder 0
-    with dissolve
+    with Dissolve(1)
     hide head
     hachiman "(If I had to, I'd want to go for a match with Totsuka. Forget about that, I want to do it anyway. At any cost!)"
 

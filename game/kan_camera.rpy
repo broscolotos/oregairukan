@@ -8,6 +8,13 @@ transform kan_cam(z, x, y):
     xpos (-int(x * z))
     ypos (-int(y * z))
 
+# The camera moving from one kan_cam view (z0, x0, y0) to another (z1, x1, y1) in t seconds.
+transform kan_cam_pan(z0, x0, y0, z1, x1, y1, t):
+    zoom z0
+    xpos (-int(x0 * z0))
+    ypos (-int(y0 * z0))
+    ease t zoom z1 xpos (-int(x1 * z1)) ypos (-int(y1 * z1))
+
 # Where a sprite stands when two or three characters share the screen. The centre of the sprite
 # goes at 0.2221 / 0.5 / 0.7783 of the screen width for three, 0.2877 / 0.7127 for two.
 #     show iroha school_uniform mid_center worried at kan_left3

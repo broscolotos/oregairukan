@@ -1,8 +1,8 @@
 label ch01_common_06_school_ground:
-    window auto hide
-    play music "audio/bgm/bgm09_their_everyday_never_changes_loop.ogg"
     scene bg school_ground day at kan_cam(1.8, 26.67, 217.8)
-    with dissolve
+    play music "audio/bgm/bgm09_their_everyday_never_changes_loop.ogg"
+    with Fade(0.0, 0.25, 1.5)
+    window auto show Dissolve(1.0)
     "It's noon the next day. I'm at the special use building, next to the nurse's office and across from the cafeteria. The best place to be to eat your food."
 
     "I've been thinking about what we're going to do for the pamphlet and the Valentine's festival, but..."

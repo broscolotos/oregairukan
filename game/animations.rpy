@@ -5,3 +5,6 @@ define moveinright_dissolve = ComposeTransition(dissolve, after=moveinright)
 define eye_mask = Transform("images/mask/eye.webp", xysize=(config.screen_width, config.screen_height))
 define eye_close = ImageDissolve(eye_mask, 1.2, 64, reverse=True)
 define eye_open = ImageDissolve(eye_mask, 1.2, 64)
+
+# A soft-edged wipe that travels from the right edge to the left one.
+define wipe_left_soft = ImageDissolve(im.Scale("images/mask/gradient_horizontal.webp", config.screen_width, config.screen_height), 0.4, 32, reverse=True)

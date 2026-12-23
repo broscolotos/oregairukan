@@ -37,6 +37,10 @@ scene calls numbered parts from that file. A single-file scene puts its dialogue
 
 A scene ends with `return` and never says what comes after it. It is entered with `call`.
 
+Time fades for each scene. Fade out the textbox and background at the end of the outgoing scene,
+then reveal the new background and textbox at the start of the incoming scene. Keep quick
+dissolves for continuous action, camera changes, and cutaways within a conversation.
+
 ## Long scenes
 
 A scene that changes place moves into a folder named after it, `game/story/<chapter>/<scene>/`,

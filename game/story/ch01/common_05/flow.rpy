@@ -551,4 +551,6 @@ label ch01_common_05:
     hachiman "(Alright, I'll try thinking of something in the bath.)"
 
     play sound "audio/sfx/steps/se00_02_walking_away_1.ogg"
+    window auto hide Dissolve(1)
+    scene black with Fade(2, 0, 2)
     return

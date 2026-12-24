@@ -6,8 +6,8 @@ label ch01_common_02_clubroom:
     "It's been a couple of days since we accepted the CC's request."
 
     scene bg clubroom day at kan_cam(1.5, 13.33, 113.3)
-    show yukino school_uniform mid_center pout at kan_ch01_stand(552) zorder 0
-    show yui school_uniform mid_left happy at kan_ch01_stand(1368) zorder 1
+    show yukino school_uniform mid_center pout at kan_ch01_stand(552) zorder 3
+    show yui school_uniform mid_left happy at kan_ch01_stand(1368) zorder 2
     with dissolve
     show head yukino school_uniform face_center pout
     voice "audio/voice/01/CMM/02/YUK/yuk000.ogg"
@@ -114,8 +114,8 @@ label ch01_common_02_clubroom:
 
     play sound "audio/sfx/interactions/se01_00_message_ping.ogg"
     scene bg clubroom day at kan_cam(1.5, 13.33, 113.3)
-    show yukino school_uniform mid_right pout at kan_ch01_stand(552) zorder 0
-    show yui school_uniform mid_center happy at kan_ch01_stand(1368) zorder 1
+    show yukino school_uniform mid_right pout at kan_ch01_stand(552) zorder 3
+    show yui school_uniform mid_center happy at kan_ch01_stand(1368) zorder 2
     with dissolve
     voice "audio/voice/01/CMM/02/HA/ha005.ogg"
     hachiman "I should get going then."

@@ -4,7 +4,7 @@ label ch01_common_08_hallway:
     play sound "audio/sfx/interactions/se01_13_chair_sit.ogg"
     play music "audio/bgm/bgm56_yui_reads_the_room_loop.ogg"
     scene bg school_hallway day
-    show yui school_uniform mid_right frown at kan_ch01_stand(960) zorder 0
+    show yui school_uniform mid_right frown at kan_ch01_stand(960) zorder 3
     with dissolve
     show head yui school_uniform face_right frown
     voice "audio/voice/01/CMM/08/YUI/yui002.ogg"

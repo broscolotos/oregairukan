@@ -11,7 +11,7 @@ label ch01_yui_02:
     hachiman "Destiny sea, date, recommended spots... search."
 
     scene bg hikigaya_kitchen night at kan_cam(1.5, 306.7, 153.3)
-    show komachi home near_center surprised at kan_ch01_stand(960) zorder 0
+    show komachi home near_center surprised at kan_ch01_stand(960) zorder 3
     with dissolve
     show head komachi home face_center surprised
     voice "audio/voice/01/YUI/02/KO/ko000.ogg"
@@ -22,7 +22,7 @@ label ch01_yui_02:
     hachiman "That's harsh... I get it though. But it's not what you're anticipating, Komachi. It's work."
 
     scene bg hikigaya_kitchen night
-    show komachi home mid_center happy at kan_ch01_stand(960) zorder 0
+    show komachi home mid_center happy at kan_ch01_stand(960) zorder 3
     with dissolve
     show head komachi home face_center happy
     voice "audio/voice/01/YUI/02/KO/ko001.ogg"
@@ -294,7 +294,7 @@ label ch01_yui_02:
     hachiman "Hm?"
 
     scene bg school_road evening
-    show yui school_uniform mid_center happy at kan_ch01_stand(960) zorder 0
+    show yui school_uniform mid_center happy at kan_ch01_stand(960) zorder 3
     with dissolve
     show head yui school_uniform face_center happy
     voice "audio/voice/01/YUI/02/YUI/yui001.ogg"

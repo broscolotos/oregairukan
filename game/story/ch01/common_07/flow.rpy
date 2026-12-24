@@ -1,7 +1,7 @@
 define ch01_common_07_chat = (
-    "Gotcha! I'll ask about Valentine's all nonchalant! ☆ゞ(o*・ω・)ﾉ",
-    "ty",
-    "Did you get that? Σd(≧▽≦*)",
+    ("yui", 34, 119, 934, 148, "Gotcha! I'll ask about Valentine's all nonchalant! ☆ゞ(o*・ω・)ﾉ"),
+    ("hachiman", 273, 357, 182, 112, "ty"),
+    ("yui", 475, 560, 526, 110, "Did you get that? Σd(≧▽≦*)"),
 )
 
 
@@ -15,15 +15,15 @@ label ch01_common_07:
     "I didn't have anything to do, so I was looking at my phone absent-mindedly when I heard Hayama's group talking."
 
     scene bg classroom day at kan_cam(1.5, 626.7, 246.7)
-    show tobe school_uniform mid_center sad at kan_ch01_stand(960) zorder 0
+    show tobe school_uniform mid_center sad at kan_ch01_stand(960) zorder 3
     with dissolve
     show head tobe school_uniform face_center sad
     voice "audio/voice/01/CMM/07/TO/to000.ogg"
     tobe "Man, isn't it getting pretty cold recently? Wasn't there like, global warming? I feel dead. I wanted eternal summer this year."
 
     hide tobe
-    show ebina school_uniform mid_center relieved at kan_ch01_stand(552) zorder 0
-    show yumiko school_uniform mid_left unimpressed at kan_ch01_stand(1368) zorder 1
+    show ebina school_uniform mid_center relieved at kan_ch01_stand(552) zorder 3
+    show yumiko school_uniform mid_left unimpressed at kan_ch01_stand(1368) zorder 2
     with dissolve
     show head yumiko school_uniform face_left unimpressed
     voice "audio/voice/01/CMM/07/MIU/mxu000.ogg"
@@ -50,7 +50,7 @@ label ch01_common_07:
     yumiko "Ebina, calm down. Put the mask back on."
 
     scene bg classroom day
-    show hayama school_uniform mid_right happy at kan_ch01_stand(960) zorder 0
+    show hayama school_uniform mid_right happy at kan_ch01_stand(960) zorder 3
     with dissolve
     show head hayama school_uniform face_right happy
     voice "audio/voice/01/CMM/07/HY/hy000.ogg"
@@ -61,8 +61,8 @@ label ch01_common_07:
     yumiko "Yeah, sure, but..."
 
     scene bg classroom day at kan_cam(1.5, 626.7, 246.7)
-    show yui school_uniform mid_right happy at kan_ch01_stand(552) zorder 0
-    show yumiko school_uniform mid_center sad at kan_ch01_stand(1368) zorder 1
+    show yui school_uniform mid_right happy at kan_ch01_stand(552) zorder 3
+    show yumiko school_uniform mid_center sad at kan_ch01_stand(1368) zorder 2
     with dissolve
     show head yui school_uniform face_right happy
     voice "audio/voice/01/CMM/07/YUI/yui000.ogg"
@@ -79,8 +79,8 @@ label ch01_common_07:
     tobe "Ah, me too!"
 
     scene bg classroom day
-    show tobe school_uniform mid_center happy at kan_ch01_stand(552) zorder 0
-    show yui school_uniform mid_left vhappy at kan_ch01_stand(1368) zorder 1
+    show tobe school_uniform mid_center happy at kan_ch01_stand(552) zorder 3
+    show yui school_uniform mid_left vhappy at kan_ch01_stand(1368) zorder 2
     with dissolve
     show head yui school_uniform face_left vhappy
     voice "audio/voice/01/CMM/07/YUI/yui001.ogg"
@@ -114,8 +114,8 @@ label ch01_common_07:
     yui "(What about you two, Hayato-kun, Hina? Want a pocket heater?)"
 
     scene bg classroom day at kan_cam(1.5, 626.7, 246.7)
-    show hayama school_uniform mid_center happy at kan_ch01_stand(552) zorder 0
-    show ebina school_uniform mid_center happy at kan_ch01_stand(1368) zorder 1
+    show hayama school_uniform mid_center happy at kan_ch01_stand(552) zorder 3
+    show ebina school_uniform mid_center happy at kan_ch01_stand(1368) zorder 2
     with dissolve
     show head ebina school_uniform face_center happy
     voice "audio/voice/01/CMM/07/EB/eb002.ogg"
@@ -126,14 +126,14 @@ label ch01_common_07:
     hayama "Me too. Thanks for being considerate, Yui."
 
     scene bg classroom day
-    show tobe school_uniform mid_center sly at kan_ch01_stand(960) zorder 0
+    show tobe school_uniform mid_center sly at kan_ch01_stand(960) zorder 3
     with dissolve
     show head tobe school_uniform face_center sly
     voice "audio/voice/01/CMM/07/TO/to004.ogg"
     tobe "Ah... I guess I'm on the already used up vibe. Yeah... No, it's totally fine. I guess it's kind of heart-warming instead..."
 
     show tobe school_uniform mid_center sly at kan_ch01_stand(552)
-    show ebina school_uniform mid_left happy at kan_ch01_stand(1368) zorder 1
+    show ebina school_uniform mid_left happy at kan_ch01_stand(1368) zorder 2
     with dissolve
     show head ebina school_uniform face_left happy
     voice "audio/voice/01/CMM/07/EB/eb003.ogg"
@@ -164,7 +164,7 @@ label ch01_common_07:
     tobe "O-Oh?"
 
     scene bg classroom day at kan_cam(2, 890, 210)
-    show ebina school_uniform near_center vhappy at kan_ch01_stand(960) zorder 0
+    show ebina school_uniform near_center vhappy at kan_ch01_stand(960) zorder 3
     with dissolve
     show head ebina school_uniform face_center vhappy
     voice "audio/voice/01/CMM/07/EB/eb005.ogg"
@@ -188,8 +188,8 @@ label ch01_common_07:
     show ebina -speaking
 
     scene bg classroom day at kan_cam(1.5, 626.7, 246.7)
-    show ebina school_uniform mid_left worried at kan_ch01_stand(552) zorder 0
-    show yumiko school_uniform mid_center pout at kan_ch01_stand(1368) zorder 1
+    show ebina school_uniform mid_left worried at kan_ch01_stand(552) zorder 3
+    show yumiko school_uniform mid_center pout at kan_ch01_stand(1368) zorder 2
     with dissolve
     show head yumiko school_uniform face_center pout
     voice "audio/voice/01/CMM/07/MIU/mxu004.ogg"
@@ -202,7 +202,7 @@ label ch01_common_07:
     ebina "How about it, Hayato-kun!? What about a oshikuramanju match with Hikitani-kun!?"
 
     scene bg classroom day
-    show hayama school_uniform mid_right relieved at kan_ch01_stand(960) zorder 0
+    show hayama school_uniform mid_right relieved at kan_ch01_stand(960) zorder 3
     with dissolve
     show head hayama school_uniform face_right relieved
     voice "audio/voice/01/CMM/07/HY/hy002.ogg"
@@ -215,8 +215,8 @@ label ch01_common_07:
     hayama "Besides, if we're gonna do it, it'd be better to do it with the soccer club. It'll contribute to our physical training."
 
     scene bg classroom day at kan_cam(1.5, 626.7, 246.7)
-    show ebina school_uniform mid_center pout at kan_ch01_stand(552) zorder 0
-    show yumiko school_uniform mid_center vhappy at kan_ch01_stand(1368) zorder 1
+    show ebina school_uniform mid_center pout at kan_ch01_stand(552) zorder 3
+    show yumiko school_uniform mid_center vhappy at kan_ch01_stand(1368) zorder 2
     with dissolve
     show head ebina school_uniform face_center pout
     voice "audio/voice/01/CMM/07/EB/eb009.ogg"
@@ -229,7 +229,7 @@ label ch01_common_07:
     yumiko "Ebina, you're cute if you just act normal, so put your social mask back on."
 
     scene bg sky day with Dissolve(1)
-    show saika athletic near_center vhappy at kan_ch01_stand(960) zorder 0
+    show saika athletic near_center vhappy at kan_ch01_stand(960) zorder 3
     with Dissolve(1)
     hide head
     hachiman "(If I had to, I'd want to go for a match with Totsuka. Forget about that, I want to do it anyway. At any cost!)"
@@ -247,7 +247,7 @@ label ch01_common_07:
     play sound "audio/sfx/tech/se03_01_message_send.ogg"
     play sound "audio/sfx/tech/se03_308_phone_notification.ogg"
     scene bg classroom day at kan_cam(1.5, 626.7, 246.7)
-    show yui school_uniform mid_center happy at kan_ch01_stand(960) zorder 0
+    show yui school_uniform mid_center happy at kan_ch01_stand(960) zorder 3
     with dissolve
     show head yui school_uniform face_center happy
     voice "audio/voice/01/CMM/07/YUI/yui004.ogg"
@@ -282,8 +282,8 @@ label ch01_common_07:
     hachiman "(Yuigahama-san? Do you know what nonchalant means? Well, whatever.)"
 
     scene bg classroom day
-    show hayama school_uniform mid_right happy at kan_ch01_stand(552) zorder 0
-    show tobe school_uniform mid_center happy at kan_ch01_stand(1368) zorder 1
+    show hayama school_uniform mid_right happy at kan_ch01_stand(552) zorder 3
+    show tobe school_uniform mid_center happy at kan_ch01_stand(1368) zorder 2
     with dissolve
     show head hayama school_uniform face_right happy
     voice "audio/voice/01/CMM/07/HY/hy004.ogg"
@@ -317,8 +317,8 @@ label ch01_common_07:
     "But I don't think the girls that have feelings for him can get behind that."
 
     scene bg classroom day at kan_cam(1.5, 626.7, 246.7)
-    show ebina school_uniform mid_center worried at kan_ch01_stand(552) zorder 0
-    show yumiko school_uniform mid_left frown at kan_ch01_stand(1368) zorder 1
+    show ebina school_uniform mid_center worried at kan_ch01_stand(552) zorder 3
+    show yumiko school_uniform mid_left frown at kan_ch01_stand(1368) zorder 2
     with dissolve
     show head yumiko school_uniform face_left frown
     voice "audio/voice/01/CMM/07/MIU/mxu007.ogg"
@@ -354,8 +354,8 @@ label ch01_common_07:
     hachiman "(How can she say stuff like that with a straight face...?)"
 
     scene bg classroom day
-    show hayama school_uniform mid_center happy at kan_ch01_stand(552) zorder 0
-    show tobe school_uniform mid_center happy at kan_ch01_stand(1368) zorder 1
+    show hayama school_uniform mid_center happy at kan_ch01_stand(552) zorder 3
+    show tobe school_uniform mid_center happy at kan_ch01_stand(1368) zorder 2
     with dissolve
     show head tobe school_uniform face_center happy
     voice "audio/voice/01/CMM/07/TO/to009.ogg"
@@ -419,8 +419,8 @@ label ch01_common_07:
     hayama "That was a quick change of tone..."
 
     scene bg classroom day at kan_cam(1.5, 626.7, 246.7)
-    show yui school_uniform mid_right happy at kan_ch01_stand(552) zorder 0
-    show yumiko school_uniform mid_left happy at kan_ch01_stand(1368) zorder 1
+    show yui school_uniform mid_right happy at kan_ch01_stand(552) zorder 3
+    show yumiko school_uniform mid_left happy at kan_ch01_stand(1368) zorder 2
     with dissolve
     show head yui school_uniform face_right happy
     voice "audio/voice/01/CMM/07/YUI/yui009.ogg"
@@ -446,7 +446,7 @@ label ch01_common_07:
     hachiman "(It's from Yuigahama...)"
 
     scene bg classroom day at kan_cam(2, 890, 210)
-    show yui school_uniform near_right vhappy at kan_ch01_stand(960) zorder 0
+    show yui school_uniform near_right vhappy at kan_ch01_stand(960) zorder 3
     with dissolve
     window hide
     call screen kan_chapter_chat(ch01_common_07_chat, 3)

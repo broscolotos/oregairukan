@@ -2,7 +2,7 @@ label ch01_common_01_clubroom:
     window auto hide
     play music "audio/bgm/bgm67_sudden_yet_inevitable_clash_loop.ogg"
     scene bg clubroom evening at kan_cam(1.5, 13.33, 113.3)
-    show yui school_uniform near_center sad at center zorder 0
+    show yui school_uniform near_center sad at center zorder 3
     with dissolve
     show head yui school_uniform face_center sad
     voice "audio/voice/01/CMM/01/YUI/yui000.ogg"
@@ -13,9 +13,9 @@ label ch01_common_01_clubroom:
     hachiman "「…………」"
 
     scene bg clubroom evening
-    show iroha school_uniform mid_center sad at kan_ch01_stand(426) zorder 0
-    show yui school_uniform mid_center sad at kan_ch01_stand(960) zorder 1
-    show yukino school_uniform mid_left stare at kan_ch01_stand(1494) zorder 2
+    show iroha school_uniform mid_center sad at kan_ch01_stand(426) zorder 3
+    show yui school_uniform mid_center sad at kan_ch01_stand(960) zorder 2
+    show yukino school_uniform mid_left stare at kan_ch01_stand(1494) zorder 1
     with dissolve
     show head yukino school_uniform face_left stare
     voice "audio/voice/01/CMM/01/YUK/yuk000.ogg"
@@ -53,7 +53,7 @@ label ch01_common_01_clubroom:
 
     play sound "audio/sfx/doors/se04_307_club_door_open.ogg"
     scene bg clubroom evening at kan_cam(1.5, 13.33, 113.3)
-    show hiratsuka home mid_left happy at kan_ch01_stand(960) zorder 0
+    show hiratsuka home mid_left happy at kan_ch01_stand(960) zorder 3
     with dissolve
     show head hiratsuka home face_left happy
     voice "audio/voice/01/CMM/01/SIZ/siz000.ogg"
@@ -120,8 +120,8 @@ label ch01_common_01_clubroom:
     hiratsuka "I asked you three to participate in making the community magazine, right?"
 
     scene bg clubroom evening
-    show yui school_uniform mid_right pout at kan_ch01_stand(552) zorder 0
-    show yukino school_uniform mid_left annoyed at kan_ch01_stand(1368) zorder 1
+    show yui school_uniform mid_right pout at kan_ch01_stand(552) zorder 3
+    show yukino school_uniform mid_left annoyed at kan_ch01_stand(1368) zorder 2
     with dissolve
     show head yui school_uniform face_right pout
     voice "audio/voice/01/CMM/01/YUI/yui004.ogg"
@@ -192,7 +192,7 @@ label ch01_common_01_clubroom:
     yukino "It was originally Hiratsuka-sensei's responsibility, but it ended up becoming our job."
 
     scene bg clubroom evening at kan_cam(1.5, 13.33, 113.3)
-    show hiratsuka home mid_center unimpressed at kan_ch01_stand(960) zorder 0
+    show hiratsuka home mid_center unimpressed at kan_ch01_stand(960) zorder 3
     with dissolve
     show head hiratsuka home face_center unimpressed
     voice "audio/voice/01/CMM/01/SIZ/siz006.ogg"
@@ -212,8 +212,8 @@ label ch01_common_01_clubroom:
     hachiman "I see... That is a nuisance."
 
     scene bg clubroom evening
-    show yui school_uniform mid_right pout at kan_ch01_stand(552) zorder 0
-    show yukino school_uniform mid_right pout at kan_ch01_stand(1368) zorder 1
+    show yui school_uniform mid_right pout at kan_ch01_stand(552) zorder 3
+    show yukino school_uniform mid_right pout at kan_ch01_stand(1368) zorder 2
     with dissolve
     show head yui school_uniform face_right pout
     voice "audio/voice/01/CMM/01/YUI/yui007.ogg"
@@ -239,7 +239,7 @@ label ch01_common_01_clubroom:
     "And our existence is just now coming to light thanks to that e-mail."
 
     scene bg clubroom evening at kan_cam(1.5, 13.33, 113.3)
-    show hiratsuka home mid_left pout at kan_ch01_stand(960) zorder 0
+    show hiratsuka home mid_left pout at kan_ch01_stand(960) zorder 3
     with dissolve
     show head hiratsuka home face_left pout
     voice "audio/voice/01/CMM/01/SIZ/siz009.ogg"
@@ -258,9 +258,9 @@ label ch01_common_01_clubroom:
     hachiman "(We intimidated a bunch of little girls on an outdoor school trip, we openly criticized the president of the executive committee, we rigged the student council election...)"
 
     scene bg clubroom evening
-    show iroha school_uniform mid_center sad at kan_ch01_stand(426) zorder 0
-    show yui school_uniform mid_center sad at kan_ch01_stand(960) zorder 1
-    show yukino school_uniform mid_left unimpressed at kan_ch01_stand(1494) zorder 2
+    show iroha school_uniform mid_center sad at kan_ch01_stand(426) zorder 3
+    show yui school_uniform mid_center sad at kan_ch01_stand(960) zorder 2
+    show yukino school_uniform mid_left unimpressed at kan_ch01_stand(1494) zorder 1
     with dissolve
     voice "audio/voice/01/CMM/01/HA/ha007.ogg"
     hachiman "...We've done nothing but bad things."
@@ -314,7 +314,7 @@ label ch01_common_01_clubroom:
     hachiman "(With that said, what Isshiki said isn't necessarily off the mark either. It's still a fact that a part of the teaching staff want our club gone.)"
 
     scene bg clubroom evening at kan_cam(1.5, 13.33, 113.3)
-    show hiratsuka home mid_center happy at kan_ch01_stand(960) zorder 0
+    show hiratsuka home mid_center happy at kan_ch01_stand(960) zorder 3
     with dissolve
     voice "audio/voice/01/CMM/01/HA/ha008.ogg"
     hachiman "Even if we don't get disbanded, won't there be a penalty issued?"
@@ -326,8 +326,8 @@ label ch01_common_01_clubroom:
     hiratsuka "Good question. Even if your activities themselves aren't banned, there's a chance that use of this classroom will be. Scrap that, it's almost certain."
 
     scene bg clubroom evening
-    show yui school_uniform mid_right surprised at kan_ch01_stand(552) zorder 0
-    show yukino school_uniform mid_left unimpressed at kan_ch01_stand(1368) zorder 1
+    show yui school_uniform mid_right surprised at kan_ch01_stand(552) zorder 3
+    show yukino school_uniform mid_left unimpressed at kan_ch01_stand(1368) zorder 2
     with dissolve
     show head yui school_uniform face_right surprised
     voice "audio/voice/01/CMM/01/YUI/yui012.ogg"
@@ -356,7 +356,7 @@ label ch01_common_01_clubroom:
     yui "「うぅ〜……」"
 
     scene bg clubroom evening at kan_cam(1.5, 13.33, 113.3)
-    show hiratsuka home mid_center happy at kan_ch01_stand(960) zorder 0
+    show hiratsuka home mid_center happy at kan_ch01_stand(960) zorder 3
     with dissolve
     show head hiratsuka home face_center happy
     voice "audio/voice/01/CMM/01/SIZ/siz014.ogg"

@@ -2,7 +2,7 @@ label ch01_common_08_classroom:
     window auto hide
     play sound "audio/sfx/atmospheric/se02_302_school_chime.ogg"
     scene bg classroom day
-    show yui school_uniform mid_left happy at kan_ch01_stand(960) zorder 0
+    show yui school_uniform mid_left happy at kan_ch01_stand(960) zorder 3
     with dissolve
     show head yui school_uniform face_left happy
     voice "audio/voice/01/CMM/08/YUI/yui000.ogg"

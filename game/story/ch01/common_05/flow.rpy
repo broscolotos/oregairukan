@@ -200,7 +200,7 @@ label ch01_common_05:
     stop music fadeout 0.4
     play sound "audio/sfx/tech/se03_02_phone_tap.ogg"
     scene bg hikigaya_kitchen night
-    show komachi home mid_left happy at kan_ch01_stand(960) zorder 0
+    show komachi home mid_left happy at kan_ch01_stand(960) zorder 3
     with dissolve
     show head komachi home face_left happy
     voice "audio/voice/01/CMM/05/KO/ko000.ogg"
@@ -328,14 +328,14 @@ label ch01_common_05:
     hachiman "Isn't that a bit too harsh? But I didn't think you'd go with the mom perspective..."
 
     scene bg sky night
-    show komachi home near_center vhappy at kan_ch01_stand(960) zorder 0
+    show komachi home near_center vhappy at kan_ch01_stand(960) zorder 3
     with dissolve
     hachiman "(Komachimama, huh? She actually does seem exactly the type that'd talk to you a lot just to hide the fact she's nosy. She's cute wearing an apron and her cooking is great to boot.)"
 
     hachiman "(But Onii-chan won't approve of marriage! I won't give the cutest little sister in the world to just anyone! Ever!)"
 
     scene bg hikigaya_kitchen night
-    show komachi home mid_left surprised at kan_ch01_stand(960) zorder 0
+    show komachi home mid_left surprised at kan_ch01_stand(960) zorder 3
     with dissolve
     show head komachi home face_left surprised
     voice "audio/voice/01/CMM/05/KO/ko014.ogg"

@@ -3,7 +3,7 @@ label ch01_common_03:
     play sound "audio/sfx/steps/se00_07_walking_toward_2_ringing.ogg"
     stop sound
     scene bg chamber_of_commerce day
-    show kaori school_uniform mid_center happy at kan_ch01_stand(960) zorder 0
+    show kaori school_uniform mid_center happy at kan_ch01_stand(960) zorder 3
     with dissolve
     "I heard a voice I recognized and when I turned around, I was greeted with Orimoto Kaori. A classmate of mine from middle school."
 
@@ -23,7 +23,7 @@ label ch01_common_03:
     kaori "Hi to you too, Isshiki-chan."
 
     show kaori school_uniform mid_center vhappy at kan_ch01_stand(552)
-    show iroha school_uniform mid_left happy at kan_ch01_stand(1368) zorder 1
+    show iroha school_uniform mid_left happy at kan_ch01_stand(1368) zorder 2
     with dissolve
     show head iroha school_uniform face_left happy
     voice "audio/voice/01/CMM/03/IR/ir000.ogg"
@@ -140,7 +140,7 @@ label ch01_common_03:
     stop sound
     hide kaori
     hide iroha
-    show tamanawa school_uniform mid_center vhappy at kan_ch01_stand(960) zorder 0
+    show tamanawa school_uniform mid_center vhappy at kan_ch01_stand(960) zorder 3
     with dissolve
     show head tamanawa school_uniform face_center vhappy
     voice "audio/voice/01/CMM/03/TA/ta000.ogg"
@@ -157,7 +157,7 @@ label ch01_common_03:
     hachiman "(Irohasu? You said that out loud. I mean, I get it. I really do.)"
 
     show tamanawa school_uniform mid_center happy at kan_ch01_stand(552)
-    show kaori school_uniform mid_center happy at kan_ch01_stand(1368) zorder 1
+    show kaori school_uniform mid_center happy at kan_ch01_stand(1368) zorder 2
     with dissolve
     show head tamanawa school_uniform face_center happy
     voice "audio/voice/01/CMM/03/TA/ta001.ogg"
@@ -234,7 +234,7 @@ label ch01_common_03:
 
     hide tamanawa
     hide kaori
-    show iroha school_uniform mid_left happy at kan_ch01_stand(960) zorder 0
+    show iroha school_uniform mid_left happy at kan_ch01_stand(960) zorder 3
     with dissolve
     hide head
     voice "audio/voice/01/CMM/03/HA/ha007.ogg"
@@ -274,7 +274,7 @@ label ch01_common_03:
     "???" "Eh, that's Isshiki-chan for sure."
 
     hide iroha
-    show haruno coat mid_center vhappy at kan_ch01_stand(960) zorder 0
+    show haruno coat mid_center vhappy at kan_ch01_stand(960) zorder 3
     with dissolve
     hide head
     voice "audio/voice/01/CMM/03/HA/ha011.ogg"

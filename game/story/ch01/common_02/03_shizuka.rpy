@@ -5,7 +5,7 @@ label ch01_common_02_shizuka:
     window auto hide Dissolve(0.5)
     play music "audio/bgm/bgm60_hiratsuka_wreathed_in_smoke_loop.ogg"
     pause 0.7
-    show hiratsuka school_uniform mid_center happy at kan_ch01_stand(960) zorder 0
+    show hiratsuka school_uniform mid_center happy at kan_ch01_stand(960) zorder 3
     with Dissolve(0.3)
     pause 0.4
     window auto show Dissolve(0.5)
@@ -90,7 +90,7 @@ label ch01_common_02_shizuka:
     hide hiratsuka
     with Dissolve(0.25)
     pause 0.9
-    show hiratsuka school_uniform near_center frown at kan_ch01_stand(960) zorder 0
+    show hiratsuka school_uniform near_center frown at kan_ch01_stand(960) zorder 3
     with Dissolve(0.25)
     pause 0.3
     window auto show Dissolve(0.5)
@@ -112,7 +112,7 @@ label ch01_common_02_shizuka:
     hide hiratsuka
     with Dissolve(0.25)
     pause 0.9
-    show hiratsuka school_uniform mid_left happy at kan_ch01_stand(960) zorder 0
+    show hiratsuka school_uniform mid_left happy at kan_ch01_stand(960) zorder 3
     with Dissolve(0.25)
     pause 0.3
     window auto show Dissolve(0.5)
@@ -160,7 +160,7 @@ label ch01_common_02_shizuka:
     window auto hide Dissolve(0.5)
     pause 1.3
     scene bg school_hallway day at kan_cam(2.0, 570, 130)
-    show hiratsuka school_uniform near_left happy at kan_ch01_stand(960) zorder 0
+    show hiratsuka school_uniform near_left happy at kan_ch01_stand(960) zorder 3
     with Dissolve(0.3)
     pause 0.3
     window auto show Dissolve(0.5)
@@ -183,7 +183,7 @@ label ch01_common_02_shizuka:
     with wipe_left_soft
     pause 1.3
     scene bg school_hallway day
-    show hiratsuka school_uniform far_left vhappy at kan_ch01_stand(960) zorder 0
+    show hiratsuka school_uniform far_left vhappy at kan_ch01_stand(960) zorder 3
     with wipe_left_soft
     window auto show Dissolve(0.4)
     "As I look back, Hiratsuka-sensei has her usual smile on, beckoning with her hand as if to tell me to get going already."
@@ -196,7 +196,7 @@ label ch01_common_02_shizuka:
     with Dissolve(1.0)
     pause 2.0
     scene bg school_hallway day at kan_cam(1.5, 440, 0)
-    show hiratsuka school_uniform near_left annoyed at kan_ch01_stand(960) zorder 0
+    show hiratsuka school_uniform near_left annoyed at kan_ch01_stand(960) zorder 3
     with Dissolve(0.7)
     window auto show Dissolve(0.4)
     show head hiratsuka school_uniform face_left annoyed

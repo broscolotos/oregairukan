@@ -23,20 +23,20 @@ label ch01_common_01_decision:
 
     hachiman "(No.)"
 
-    show yui school_uniform mid_center vhappy at kan_ch01_stand(426) zorder 0
-    show yukino school_uniform mid_center pout at kan_ch01_stand(960) zorder 1
-    show iroha school_uniform mid_left vhappy at kan_ch01_stand(1494) zorder 2
+    show yui school_uniform mid_center vhappy at kan_ch01_stand(426) zorder 3
+    show yukino school_uniform mid_center pout at kan_ch01_stand(960) zorder 2
+    show iroha school_uniform mid_left vhappy at kan_ch01_stand(1494) zorder 1
     with dissolve
     hachiman "(It's because we have an excuse in the form of this classroom we can call our club that we can share this time together.)"
 
     hide yui
     hide iroha
-    show yukino school_uniform mid_left vhappy zorder 0
+    show yukino school_uniform mid_left vhappy zorder 3
     with dissolve
     hachiman "(If we lose that excuse, we'll only drift apart from each other. Especially me and Yukinoshita...)"
 
     hide yukino
-    show hiratsuka home mid_center vhappy at kan_ch01_stand(960) zorder 0
+    show hiratsuka home mid_center vhappy at kan_ch01_stand(960) zorder 3
     with dissolve
     hachiman "(And judging by our exchange earlier, it seems clear that the de facto counselor of this club, Hiratsuka-sensei, will be put in a worse position.)"
 
@@ -51,14 +51,14 @@ label ch01_common_01_decision:
     hachiman "(So. The way I should approach this is...)"
 
     scene bg clubroom evening at kan_cam(1.5, 13.33, 113.3)
-    show iroha school_uniform mid_center happy at kan_ch01_stand(960) zorder 0
+    show iroha school_uniform mid_center happy at kan_ch01_stand(960) zorder 3
     with dissolve
     show head iroha school_uniform face_center happy
     voice "audio/voice/01/CMM/01/IR/ir005.ogg"
     iroha "Oh, by the way, if the service club can't take the request of the Chamber of Commerce, what happens then?"
 
     show iroha school_uniform mid_center happy at kan_ch01_stand(552)
-    show hiratsuka home mid_left annoyed at kan_ch01_stand(1368) zorder 1
+    show hiratsuka home mid_left annoyed at kan_ch01_stand(1368) zorder 2
     with dissolve
     show head hiratsuka home face_left annoyed
     voice "audio/voice/01/CMM/01/SIZ/siz023.ogg"
@@ -80,7 +80,7 @@ label ch01_common_01_decision:
     hachiman "(God! Seriously, Irohasu... But thanks to you, I've come to a decision.)"
 
     hide iroha
-    show hiratsuka home mid_center annoyed at kan_ch01_stand(960) zorder 0
+    show hiratsuka home mid_center annoyed at kan_ch01_stand(960) zorder 3
     with dissolve
     show head hiratsuka home face_center annoyed
     voice "audio/voice/01/CMM/01/SIZ/siz024.ogg"
@@ -102,8 +102,8 @@ label ch01_common_01_decision:
     hachiman "In order to keep operating like we are, I don't see any other choice."
 
     scene bg clubroom evening
-    show yui school_uniform mid_center surprised at kan_ch01_stand(552) zorder 0
-    show yukino school_uniform mid_left vhappy at kan_ch01_stand(1368) zorder 1
+    show yui school_uniform mid_center surprised at kan_ch01_stand(552) zorder 3
+    show yukino school_uniform mid_left vhappy at kan_ch01_stand(1368) zorder 2
     with dissolve
     show head yui school_uniform face_center surprised
     voice "audio/voice/01/CMM/01/YUI/yui017.ogg"
@@ -155,7 +155,7 @@ label ch01_common_01_decision:
     hachiman "...Thanks."
 
     scene bg clubroom evening at kan_cam(2, 350, 180)
-    show iroha school_uniform near_center vhappy at kan_ch01_stand(960) zorder 0
+    show iroha school_uniform near_center vhappy at kan_ch01_stand(960) zorder 3
     with dissolve
     show head iroha school_uniform face_center vhappy
     voice "audio/voice/01/CMM/01/IR/ir008.ogg"
@@ -172,8 +172,8 @@ label ch01_common_01_decision:
     iroha "What I was reluctant about was having all the work thrown to the student council. But if we're in this together with the Service Club, the student council will give it's all and support the service club."
 
     scene bg clubroom evening
-    show yui school_uniform mid_center vhappy at kan_ch01_stand(552) zorder 0
-    show yukino school_uniform mid_left frown at kan_ch01_stand(1368) zorder 1
+    show yui school_uniform mid_center vhappy at kan_ch01_stand(552) zorder 3
+    show yukino school_uniform mid_left frown at kan_ch01_stand(1368) zorder 2
     with dissolve
     show head yukino school_uniform face_left frown
     voice "audio/voice/01/CMM/01/YUK/yuk021.ogg"
@@ -191,7 +191,7 @@ label ch01_common_01_decision:
 
     stop music fadeout 0.4
     scene bg clubroom evening at kan_cam(1.5, 13.33, 113.3)
-    show hiratsuka home mid_left happy at kan_ch01_stand(960) zorder 0
+    show hiratsuka home mid_left happy at kan_ch01_stand(960) zorder 3
     with dissolve
     show head hiratsuka home face_left happy
     voice "audio/voice/01/CMM/01/SIZ/siz025.ogg"
@@ -214,9 +214,9 @@ label ch01_common_01_decision:
     "Everybody" "Okay. Okay!"
 
     scene bg clubroom evening
-    show iroha school_uniform mid_center happy at kan_ch01_stand(426) zorder 0
-    show yui school_uniform mid_center happy at kan_ch01_stand(960) zorder 1
-    show yukino school_uniform mid_left vhappy at kan_ch01_stand(1494) zorder 2
+    show iroha school_uniform mid_center happy at kan_ch01_stand(426) zorder 3
+    show yui school_uniform mid_center happy at kan_ch01_stand(960) zorder 2
+    show yukino school_uniform mid_left vhappy at kan_ch01_stand(1494) zorder 1
     with dissolve
     voice "audio/voice/01/CMM/01/HA/ha025.ogg"
     hachiman "Alright, we should get busy right away. First of all, we should get a grasp on what the Chamber of Commerce wants and what the agenda looks like. They said they wanted our help for the event, so we need to find out what they want us to do exactly."
@@ -243,7 +243,7 @@ label ch01_common_01_decision:
     yui "Ah, Iroha-chan, I'll go with you! We're having them help us so I should at least go and greet everyone!"
 
     scene bg clubroom evening at kan_cam(1.5, 13.33, 113.3)
-    show hiratsuka home mid_left happy at kan_ch01_stand(960) zorder 0
+    show hiratsuka home mid_left happy at kan_ch01_stand(960) zorder 3
     with dissolve
     show head hiratsuka home face_left happy
     voice "audio/voice/01/CMM/01/SIZ/siz028.ogg"
@@ -288,7 +288,7 @@ label ch01_common_01_decision:
 
     play sound "audio/sfx/steps/se00_02_walking_away_1.ogg"
     scene bg clubroom evening
-    show yukino school_uniform mid_left pout at kan_ch01_stand(960) zorder 0
+    show yukino school_uniform mid_left pout at kan_ch01_stand(960) zorder 3
     with dissolve
     show head yukino school_uniform face_left pout
     voice "audio/voice/01/CMM/01/YUK/yuk026.ogg"

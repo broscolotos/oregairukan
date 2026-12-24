@@ -7,7 +7,7 @@ label ch01_yui_01:
     "We finished talking it over and decided to call it a day."
 
     stop sound
-    show yui school_uniform mid_center vhappy at kan_ch01_stand(960) zorder 0
+    show yui school_uniform mid_center vhappy at kan_ch01_stand(960) zorder 3
     with dissolve
     show head yui school_uniform face_center vhappy
     voice "audio/voice/01/YUI/01/YUI/yui000.ogg"
@@ -24,8 +24,8 @@ label ch01_yui_01:
     yui "Of course I am! I mean, we get to go to Destiny Sea! I'm sooo excited~!"
 
     hide yui
-    show yukino school_uniform mid_center pout at kan_ch01_stand(552) zorder 0
-    show iroha school_uniform mid_left happy at kan_ch01_stand(1368) zorder 1
+    show yukino school_uniform mid_center pout at kan_ch01_stand(552) zorder 3
+    show iroha school_uniform mid_left happy at kan_ch01_stand(1368) zorder 2
     with dissolve
     show head yukino school_uniform face_center pout
     voice "audio/voice/01/YUI/01/YUK/yuk000.ogg"
@@ -120,7 +120,7 @@ label ch01_yui_01:
 
     hide yukino
     hide iroha
-    show yui school_uniform mid_right pout at kan_ch01_stand(960) zorder 0
+    show yui school_uniform mid_right pout at kan_ch01_stand(960) zorder 3
     with dissolve
     show head yui school_uniform face_right pout
     voice "audio/voice/01/YUI/01/YUI/yui005.ogg"
@@ -146,7 +146,7 @@ label ch01_yui_01:
     yui "And Yukinon, don't you want to get limited Pan-san merch?"
 
     scene bg school_road evening at kan_cam(1.5, 13.33, 113.3)
-    show yukino school_uniform mid_center avoid at kan_ch01_stand(960) zorder 0
+    show yukino school_uniform mid_center avoid at kan_ch01_stand(960) zorder 3
     with dissolve
     show head yukino school_uniform face_center avoid
     voice "audio/voice/01/YUI/01/YUK/yuk005.ogg"
@@ -156,7 +156,7 @@ label ch01_yui_01:
     hachiman "(She's not denying she wants to buy Pan-san merch...)"
 
     scene bg school_road evening at kan_cam(1.5, 586.7, 113.3)
-    show iroha school_uniform mid_left happy at kan_ch01_stand(960) zorder 0
+    show iroha school_uniform mid_left happy at kan_ch01_stand(960) zorder 3
     with dissolve
     show head iroha school_uniform face_left happy
     voice "audio/voice/01/YUI/01/IR/ir005.ogg"
@@ -173,12 +173,12 @@ label ch01_yui_01:
     hachiman "And, well..."
 
     scene bg theme_park_shop day
-    show yui coat mid_center happy at kan_ch01_stand(960) zorder 0
+    show yui coat mid_center happy at kan_ch01_stand(960) zorder 3
     with dissolve
     "(That day we went to Destiny Land on Christmas. I remember the conversation that you wouldn't really call a promise. Or even a memorable conversation for that matter.)"
 
     scene bg school_road evening at kan_cam(1.5, 586.7, 113.3)
-    show iroha school_uniform mid_left happy at kan_ch01_stand(960) zorder 0
+    show iroha school_uniform mid_left happy at kan_ch01_stand(960) zorder 3
     with dissolve
     voice "audio/voice/01/YUI/01/HA/ha011.ogg"
     hachiman "I thought if we go now, it'd be slightly better than in the Christmas season and it's the weekend, so I bet a lot of families with kids will be there. I just feel like Destiny Sea would be less crowded than Land."
@@ -203,8 +203,8 @@ label ch01_yui_01:
     hachiman "(That's none of your concern, but you have a point, so I can't say anything back.)"
 
     scene bg school_road evening at kan_cam(1.5, 13.33, 113.3)
-    show yukino school_uniform mid_center pout at kan_ch01_stand(960) zorder 0
-    show iroha school_uniform mid_left happy at kan_ch01_stand(1680) zorder 1
+    show yukino school_uniform mid_center pout at kan_ch01_stand(960) zorder 3
+    show iroha school_uniform mid_left happy at kan_ch01_stand(1680) zorder 2
     with dissolve
     show head yukino school_uniform face_center pout
     voice "audio/voice/01/YUI/01/YUK/yuk006.ogg"
@@ -232,7 +232,7 @@ label ch01_yui_01:
     yukino "What would those things be?"
 
     scene bg school_road evening
-    show yui school_uniform mid_center pout at kan_ch01_stand(960) zorder 0
+    show yui school_uniform mid_center pout at kan_ch01_stand(960) zorder 3
     with dissolve
     show head yui school_uniform face_center pout
     voice "audio/voice/01/YUI/01/YUI/yui008.ogg"
@@ -321,7 +321,7 @@ label ch01_yui_01:
     hachiman "Hm?"
 
     scene bg school_road evening
-    show yui school_uniform mid_center happy at kan_ch01_stand(960) zorder 0
+    show yui school_uniform mid_center happy at kan_ch01_stand(960) zorder 3
     with dissolve
     show head yui school_uniform face_center happy
     voice "audio/voice/01/YUI/01/YUI/yui017.ogg"

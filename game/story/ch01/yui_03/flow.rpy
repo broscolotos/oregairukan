@@ -19,9 +19,9 @@ label ch01_yui_03:
 
     play music "audio/bgm/bgm56_yui_reads_the_room_loop.ogg"
     scene bg theme_park_station day
-    show yui coat mid_center vhappy at kan_ch01_stand(960) zorder 0
-    show yukino coat mid_right pout at kan_ch01_stand(426) zorder 1
-    show iroha coat mid_left happy at kan_ch01_stand(1494) zorder 2
+    show yui coat mid_center vhappy at kan_ch01_stand(960) zorder 3
+    show yukino coat mid_right pout at kan_ch01_stand(426) zorder 2
+    show iroha coat mid_left happy at kan_ch01_stand(1494) zorder 1
     with dissolve
     show head yui coat face_center vhappy
     voice "audio/voice/01/YUI/03/YUI/yui001.ogg"
@@ -83,16 +83,16 @@ label ch01_yui_03:
     hide yui
     hide yukino
     hide iroha
-    show yumiko coat mid_center frown at kan_ch01_stand(960) zorder 0
+    show yumiko coat mid_center frown at kan_ch01_stand(960) zorder 3
     with dissolve
     show head yumiko coat face_center frown
     voice "audio/voice/01/YUI/03/MIU/mxu000.ogg"
     yumiko "Ah, you came, Hikio? Finally."
 
     hide yumiko
-    show hayama winter_coat mid_center relieved at kan_ch01_stand(960) zorder 0
-    show tobe coat mid_center vhappy at kan_ch01_stand(300) zorder 1
-    show ebina coat mid_left happy at kan_ch01_stand(1620) zorder 2
+    show hayama winter_coat mid_center relieved at kan_ch01_stand(960) zorder 3
+    show tobe coat mid_center vhappy at kan_ch01_stand(300) zorder 2
+    show ebina coat mid_left happy at kan_ch01_stand(1620) zorder 1
     with dissolve
     show head tobe coat face_center vhappy
     voice "audio/voice/01/YUI/03/TO/to000.ogg"
@@ -125,7 +125,7 @@ label ch01_yui_03:
     hachiman "(So the offender was Irohasu...)"
 
     scene bg theme_park_station day at kan_cam(1.5, 13.33, 326.7)
-    show yui coat mid_center happy at kan_ch01_stand(960) zorder 0
+    show yui coat mid_center happy at kan_ch01_stand(960) zorder 3
     with dissolve
     voice "audio/voice/01/YUI/03/HA/ha008.ogg"
     hachiman "...Sorry, Yuigahama."
@@ -140,7 +140,7 @@ label ch01_yui_03:
     hachiman "(I thought for sure you were the offender, but I was totally wrong. Of course I'd apologize... It's innocent until proven guilty.)"
 
     scene bg theme_park_station day
-    show hayama winter_coat mid_center happy at kan_ch01_stand(960) zorder 0
+    show hayama winter_coat mid_center happy at kan_ch01_stand(960) zorder 3
     with dissolve
     voice "audio/voice/01/YUI/03/HA/ha009.ogg"
     hachiman "So you're here because Isshiki invited you?"
@@ -149,13 +149,13 @@ label ch01_yui_03:
     voice "audio/voice/01/YUI/03/HY/hy001.ogg"
     hayama "Yeah. I told everyone else."
 
-    show yumiko coat mid_left vhappy at kan_ch01_stand(1494) zorder 1
+    show yumiko coat mid_left vhappy at kan_ch01_stand(1494) zorder 2
     with dissolve
     show head yumiko coat face_left vhappy
     voice "audio/voice/01/YUI/03/MIU/mxu001.ogg"
     yumiko "I was curious about the Sea Valentine event, so perfect timing."
 
-    show tobe coat mid_center happy at kan_ch01_stand(426) zorder 2
+    show tobe coat mid_center happy at kan_ch01_stand(426) zorder 1
     with dissolve
     show head tobe coat face_center happy
     voice "audio/voice/01/YUI/03/TO/to001.ogg"
@@ -203,7 +203,7 @@ label ch01_yui_03:
     hayama "And if we find something interesting, we'll tell your group via Yui about it. How does that sound?"
 
     scene bg theme_park_station day at kan_cam(1.5, 13.33, 326.7)
-    show yui coat mid_left vhappy at kan_ch01_stand(960) zorder 0
+    show yui coat mid_left vhappy at kan_ch01_stand(960) zorder 3
     with dissolve
     show head yui coat face_left vhappy
     voice "audio/voice/01/YUI/03/YUI/yui004.ogg"
@@ -227,8 +227,8 @@ label ch01_yui_03:
     voice "audio/voice/01/YUI/03/YUI/yui005.ogg"
     yui "Everyone..."
 
-    show yukino coat mid_center frown at kan_ch01_stand(552) zorder 0
-    show yui coat mid_center vhappy at kan_ch01_stand(1368) zorder 1
+    show yukino coat mid_center frown at kan_ch01_stand(552) zorder 3
+    show yui coat mid_center vhappy at kan_ch01_stand(1368) zorder 2
     with dissolve
     show head yukino coat face_center frown
     voice "audio/voice/01/YUI/03/YUK/yuk005.ogg"
@@ -251,7 +251,7 @@ label ch01_yui_03:
     yui "So you all just hang out and while you're at it, send us a picture or two. Right?"
 
     scene bg theme_park_station day
-    show ebina coat mid_center happy at kan_ch01_stand(960) zorder 0
+    show ebina coat mid_center happy at kan_ch01_stand(960) zorder 3
     with dissolve
     show head ebina coat face_center happy
     voice "audio/voice/01/YUI/03/EB/eb002.ogg"
@@ -261,7 +261,7 @@ label ch01_yui_03:
     hachiman "(I would be really thankful if they kept that in mind while taking them, but... I think that's too much to ask...)"
 
     scene bg theme_park_station day at kan_cam(1.5, 13.33, 326.7)
-    show iroha coat mid_center happy at kan_ch01_stand(960) zorder 0
+    show iroha coat mid_center happy at kan_ch01_stand(960) zorder 3
     with dissolve
     show head iroha coat face_center happy
     voice "audio/voice/01/YUI/03/IR/ir002.ogg"
@@ -299,8 +299,8 @@ label ch01_yui_03:
     iroha "If that's okay with you all, of course..."
 
     scene bg theme_park_station day
-    show tobe coat mid_center happy at kan_ch01_stand(552) zorder 0
-    show ebina coat mid_center happy at kan_ch01_stand(1368) zorder 1
+    show tobe coat mid_center happy at kan_ch01_stand(552) zorder 3
+    show ebina coat mid_center happy at kan_ch01_stand(1368) zorder 2
     with dissolve
     show head tobe coat face_center happy
     voice "audio/voice/01/YUI/03/TO/to003.ogg"
@@ -314,8 +314,8 @@ label ch01_yui_03:
 
     hide tobe
     hide ebina
-    show hayama winter_coat mid_right happy at kan_ch01_stand(552) zorder 0
-    show yumiko coat mid_left frown at kan_ch01_stand(1368) zorder 1
+    show hayama winter_coat mid_right happy at kan_ch01_stand(552) zorder 3
+    show yumiko coat mid_left frown at kan_ch01_stand(1368) zorder 2
     with dissolve
     show head hayama winter_coat face_right happy
     voice "audio/voice/01/YUI/03/HY/hy005.ogg"
@@ -328,7 +328,7 @@ label ch01_yui_03:
     yumiko "Well, tf you're okay with it, Hayato..."
 
     scene bg theme_park_station day at kan_cam(1.5, 13.33, 326.7)
-    show iroha coat mid_right vhappy at kan_ch01_stand(960) zorder 0
+    show iroha coat mid_right vhappy at kan_ch01_stand(960) zorder 3
     with dissolve
     show head iroha coat face_right vhappy
     voice "audio/voice/01/YUI/03/IR/ir006.ogg"
@@ -351,9 +351,9 @@ label ch01_yui_03:
     iroha "Roger! It's decided, so let's go, Hayama-senpai!"
 
     scene bg theme_park_station day
-    show hayama winter_coat mid_center happy at kan_ch01_stand(960) zorder 0
-    show yumiko coat mid_center angry at kan_ch01_stand(1494) zorder 1
-    show iroha coat mid_center vhappy at kan_ch01_stand(426) zorder 2
+    show hayama winter_coat mid_center happy at kan_ch01_stand(960) zorder 3
+    show yumiko coat mid_center angry at kan_ch01_stand(1494) zorder 2
+    show iroha coat mid_center vhappy at kan_ch01_stand(426) zorder 1
     with dissolve
     show head yumiko coat face_center angry
     voice "audio/voice/01/YUI/03/MIU/mxu007.ogg"
@@ -362,8 +362,8 @@ label ch01_yui_03:
     hide hayama
     hide yumiko
     hide iroha
-    show yui coat mid_center happy at kan_ch01_stand(552) zorder 0
-    show ebina coat mid_left happy at kan_ch01_stand(1368) zorder 1
+    show yui coat mid_center happy at kan_ch01_stand(552) zorder 3
+    show ebina coat mid_left happy at kan_ch01_stand(1368) zorder 2
     with dissolve
     show head ebina coat face_left happy
     voice "audio/voice/01/YUI/03/EB/eb004.ogg"
@@ -408,8 +408,8 @@ label ch01_yui_03:
     voice "audio/voice/01/YUI/03/HA/ha016.ogg"
     hachiman "I mean, have fun? We came here to do work..."
 
-    show yukino coat mid_center pout at kan_ch01_stand(552) zorder 0
-    show yui coat mid_center happy at kan_ch01_stand(1368) zorder 1
+    show yukino coat mid_center pout at kan_ch01_stand(552) zorder 3
+    show yui coat mid_center happy at kan_ch01_stand(1368) zorder 2
     with dissolve
     show head yukino coat face_center pout
     voice "audio/voice/01/YUI/03/YUK/yuk008.ogg"

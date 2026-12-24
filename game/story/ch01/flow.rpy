@@ -25,4 +25,13 @@ label ch01_outing_destiny_sea:
     call ch01_yui_01
     call ch01_yui_02
     call ch01_yui_03
+    call ch01_yui_04
+    call ch01_yui_05
+    call ch01_yui_06
+    call ch01_yui_07
+    call ch01_yui_08
+    call ch01_yui_09
+    call ch01_yui_10
+    call ch01_yui_11
+    call ch01_yui_12
     return

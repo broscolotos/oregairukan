@@ -5,8 +5,8 @@ label ch01_common_04:
     "Just as I thought, the meeting ended without issue."
 
     play music "audio/bgm/bgm61_whoever_has_fun_wins_loop.ogg"
-    show tamanawa school_uniform mid_center happy at kan_ch01_stand(552) zorder 0
-    show kaori school_uniform mid_center sad at kan_ch01_stand(1368) zorder 1
+    show tamanawa school_uniform mid_center happy at kan_ch01_stand(552) zorder 3
+    show kaori school_uniform mid_center sad at kan_ch01_stand(1368) zorder 2
     with dissolve
     show head kaori school_uniform face_center sad
     voice "audio/voice/01/CMM/04/KAO/ori000.ogg"
@@ -127,7 +127,7 @@ label ch01_common_04:
     hide head
     hachiman "(Poor guy...)"
 
-    show iroha school_uniform mid_right happy at kan_ch01_stand(960) zorder 0
+    show iroha school_uniform mid_right happy at kan_ch01_stand(960) zorder 3
     with dissolve
     show head iroha school_uniform face_right happy
     voice "audio/voice/01/CMM/04/IR/ir003.ogg"
@@ -157,7 +157,7 @@ label ch01_common_04:
 
     stop sound
     scene bg chamber_of_commerce day
-    show haruno coat mid_center happy at kan_ch01_stand(960) zorder 0
+    show haruno coat mid_center happy at kan_ch01_stand(960) zorder 3
     with dissolve
     hide head
     voice "audio/voice/01/CMM/04/HA/ha005.ogg"
@@ -253,7 +253,7 @@ label ch01_common_04:
 
     stop sound
     scene bg chamber_of_commerce day at kan_cam(1.5, 440, 300)
-    show iroha school_uniform mid_center annoyed at kan_ch01_stand(960) zorder 0
+    show iroha school_uniform mid_center annoyed at kan_ch01_stand(960) zorder 3
     with dissolve
     show head iroha school_uniform face_center annoyed
     voice "audio/voice/01/CMM/04/IR/ir005.ogg"
@@ -275,7 +275,7 @@ label ch01_common_04:
 
     play sound "audio/sfx/interactions/se01_05_straw_sip.ogg"
     scene bg chamber_of_commerce day at kan_cam(2, 905, 340)
-    show iroha school_uniform mid_left sad at kan_ch01_stand(960) zorder 0
+    show iroha school_uniform mid_left sad at kan_ch01_stand(960) zorder 3
     with dissolve
     show head iroha school_uniform face_left sad
     voice "audio/voice/01/CMM/04/IR/ir007.ogg"

@@ -5,7 +5,7 @@
 Ren'Py 8.6 port of the Switch game *Oregairu Kan*. Current phase: assets are ripped and named, the first story scene (`ch00_common_01`) plays end to end, everything else is unfinished.
 
 - `label start` lives in `game/story/flow.rpy` and calls `ch00_common_01` only.
-- `screen memories` does not exist. New Game past that scene and Memories fail by design. That is unfinished work, not a regression.
+- `screen memories` (`game/kan_album.rpy`) is the CG album only; a card unlocks once its CG has been seen. The story is unfinished, so New Game stops early. That is unfinished work, not a regression.
 - Story text is currently being translated to English one to one from a reference YouTube playthrough (OCR output in `.omp/gen/ocr_<scene>.json`). Do not invent lines or jokes. Do not touch `voice`, `scene`, `show` or `play` lines when retranslating.
 
 ## Architecture & Data Flow
@@ -104,7 +104,7 @@ python3 .omp/skills/oregairu-kan-assets/scripts/audit_assets.py   # read-only in
 ## Testing & QA
 
 - No unit tests, no coverage targets. QA = `kan-verify lint` plus Ren'Py `testcase` blocks in `.omp/skills/verify-oregairu-kan/testcases/verify.rpy` (staged into a scratch copy; nothing under `game/` is a test).
-- Cases: `main_menu`, `options`, `continue_load`, `keybinds` should PASS. `memories` and `new_game` fail by design until `screen memories` / a full flow exist (`'memories' is not a screen or a label`).
+- Cases: `main_menu`, `options`, `continue_load`, `keybinds`, `memories` should PASS. `new_game` fails by design until a full flow exists.
 - Trust only the `PASSED <case>` / `RESULT <case>: PASS` line (rc=0), not `Status: PASSED`.
 - Main menu buttons have no ids; tests click by position (x=310, y=211+121·i).
 - Evidence (screenshots 1920×1080, `renpy.out`, `summary.txt`) lands in `.omp/evidence/verify-oregairu-kan/<ts>-<case>/`.

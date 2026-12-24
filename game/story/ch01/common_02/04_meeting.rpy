@@ -1,7 +1,7 @@
 label ch01_common_02_meeting:
     stop music fadeout 0.4
     scene bg chamber_of_commerce day
-    show iroha school_uniform mid_center annoyed at kan_ch01_stand(960) zorder 0
+    show iroha school_uniform mid_center annoyed at kan_ch01_stand(960) zorder 3
     with dissolve
     show head iroha school_uniform face_center annoyed
     voice "audio/voice/01/CMM/02/IR/ir010.ogg"

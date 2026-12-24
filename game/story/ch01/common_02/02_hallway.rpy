@@ -4,7 +4,7 @@ label ch01_common_02_hallway:
     play music "audio/bgm/bgm57_iroha_incalculably_cute_loop.ogg"
     stop sound
     scene bg school_hallway day
-    show iroha school_uniform mid_left vhappy at kan_ch01_stand(960) zorder 0
+    show iroha school_uniform mid_left vhappy at kan_ch01_stand(960) zorder 3
     with dissolve
     show head iroha school_uniform face_left vhappy
     voice "audio/voice/01/CMM/02/IR/ir000.ogg"

@@ -1,15 +1,15 @@
 label ch01_common_08_clubroom:
     play sound "audio/sfx/doors/se04_307_club_door_open.ogg"
     scene bg clubroom day
-    show yui school_uniform mid_right vhappy at kan_ch01_stand(960) zorder 0
+    show yui school_uniform mid_right vhappy at kan_ch01_stand(960) zorder 3
     with dissolve
     show head yui school_uniform face_right vhappy
     voice "audio/voice/01/CMM/08/YUI/yui008.ogg"
     yui "Yahallo! Sorry for the wait, Yukinon!"
 
     hide yui
-    show yukino school_uniform mid_center pout at kan_ch01_stand(552) zorder 0
-    show iroha school_uniform mid_left happy at kan_ch01_stand(1368) zorder 1
+    show yukino school_uniform mid_center pout at kan_ch01_stand(552) zorder 3
+    show iroha school_uniform mid_left happy at kan_ch01_stand(1368) zorder 2
     with dissolve
     show head yukino school_uniform face_center pout
     voice "audio/voice/01/CMM/08/YUK/yuk000.ogg"
@@ -62,8 +62,8 @@ label ch01_common_08_clubroom:
     yukino "I have a proposal then. Are we okay with tackling the pamphlet first?"
 
     scene bg clubroom day at kan_cam(1.5, 13.33, 113.3)
-    show iroha school_uniform mid_center sad at kan_ch01_stand(1368) zorder 0
-    show yui school_uniform mid_center happy at kan_ch01_stand(552) zorder 1
+    show iroha school_uniform mid_center sad at kan_ch01_stand(1368) zorder 3
+    show yui school_uniform mid_center happy at kan_ch01_stand(552) zorder 2
     with dissolve
     show head iroha school_uniform face_center sad
     voice "audio/voice/01/CMM/08/IR/ir002.ogg"
@@ -76,7 +76,7 @@ label ch01_common_08_clubroom:
     yui "Eh? Why?"
 
     scene bg clubroom day
-    show yukino school_uniform mid_center pout at kan_ch01_stand(960) zorder 0
+    show yukino school_uniform mid_center pout at kan_ch01_stand(960) zorder 3
     with dissolve
     show head yukino school_uniform face_center pout
     voice "audio/voice/01/CMM/08/YUK/yuk004.ogg"
@@ -101,7 +101,7 @@ label ch01_common_08_clubroom:
     yukino "Yes. About the ideas for the leaflet... Who's going first?"
 
     scene bg clubroom day at kan_cam(1.5, 13.33, 113.3)
-    show yui school_uniform near_right happy at kan_ch01_stand(960) zorder 0
+    show yui school_uniform near_right happy at kan_ch01_stand(960) zorder 3
     with dissolve
     show head yui school_uniform face_right happy
     voice "audio/voice/01/CMM/08/YUI/yui012.ogg"
@@ -146,7 +146,7 @@ label ch01_common_08_clubroom:
     yui "I thought it was a really good idea, too..."
 
     scene bg clubroom day
-    show yukino school_uniform mid_center annoyed at kan_ch01_stand(960) zorder 0
+    show yukino school_uniform mid_center annoyed at kan_ch01_stand(960) zorder 3
     with dissolve
     hide head
     voice "audio/voice/01/CMM/08/HA/ha014.ogg"
@@ -179,8 +179,8 @@ label ch01_common_08_clubroom:
     yukino "One of the places I'm thinking of is Destiny Land."
 
     scene bg clubroom day at kan_cam(1.5, 13.33, 113.3)
-    show yui school_uniform mid_center vhappy at kan_ch01_stand(552) zorder 0
-    show iroha school_uniform mid_left happy at kan_ch01_stand(1368) zorder 1
+    show yui school_uniform mid_center vhappy at kan_ch01_stand(552) zorder 3
+    show iroha school_uniform mid_left happy at kan_ch01_stand(1368) zorder 2
     with dissolve
     show head yui school_uniform face_center vhappy
     voice "audio/voice/01/CMM/08/YUI/yui016.ogg"
@@ -207,7 +207,7 @@ label ch01_common_08_clubroom:
     hachiman "(Yukinoshita, you're just after Destiny Land... She's becoming a pan-san fangirl who just has to see the new Valentine's day version...)"
 
     hide yui
-    show iroha school_uniform near_center happy at kan_ch01_stand(960) zorder 0
+    show iroha school_uniform near_center happy at kan_ch01_stand(960) zorder 3
     with dissolve
     show head iroha school_uniform face_center happy
     voice "audio/voice/01/CMM/08/IR/ir007.ogg"
@@ -244,8 +244,8 @@ label ch01_common_08_clubroom:
     iroha "Grrr... Fine. Go ahead, senpai."
 
     scene bg clubroom day
-    show yukino school_uniform mid_center pout at kan_ch01_stand(552) zorder 0
-    show yui school_uniform mid_center happy at kan_ch01_stand(1368) zorder 1
+    show yukino school_uniform mid_center pout at kan_ch01_stand(552) zorder 3
+    show yui school_uniform mid_center happy at kan_ch01_stand(1368) zorder 2
     with dissolve
     hide head
     voice "audio/voice/01/CMM/08/HA/ha018.ogg"
@@ -272,7 +272,7 @@ label ch01_common_08_clubroom:
     hachiman "Well I just thought of it. A flash idea."
 
     scene bg clubroom day at kan_cam(1.5, 13.33, 113.3)
-    show iroha school_uniform near_right vhappy at kan_ch01_stand(960) zorder 0
+    show iroha school_uniform near_right vhappy at kan_ch01_stand(960) zorder 3
     with dissolve
     show head iroha school_uniform face_right vhappy
     voice "audio/voice/01/CMM/08/IR/ir011.ogg"
@@ -293,9 +293,9 @@ label ch01_common_08_clubroom:
     hachiman "She's totally bullying me..."
 
     scene bg clubroom day
-    show yukino school_uniform mid_right pout at kan_ch01_stand(960) zorder 0
-    show yui school_uniform mid_center happy at kan_ch01_stand(426) zorder 1
-    show iroha school_uniform mid_center happy at kan_ch01_stand(1494) zorder 2
+    show yukino school_uniform mid_right pout at kan_ch01_stand(960) zorder 3
+    show yui school_uniform mid_center happy at kan_ch01_stand(426) zorder 2
+    show iroha school_uniform mid_center happy at kan_ch01_stand(1494) zorder 1
     with dissolve
     show head yukino school_uniform face_right pout
     voice "audio/voice/01/CMM/08/YUK/yuk014.ogg"
@@ -357,7 +357,7 @@ label ch01_common_08_clubroom:
     hide yukino
     hide yui
     hide iroha
-    show saika athletic mid_center vhappy at kan_ch01_stand(960) zorder 0
+    show saika athletic mid_center vhappy at kan_ch01_stand(960) zorder 3
     with dissolve
     show head saika athletic face_center vhappy
     voice "audio/voice/01/CMM/08/SAI/sai000.ogg"
@@ -375,8 +375,8 @@ label ch01_common_08_clubroom:
 
     play sound "audio/sfx/doors/se04_307_club_door_open.ogg"
     hide saika
-    show yui school_uniform mid_right vhappy at kan_ch01_stand(1368) zorder 0
-    show saki school_uniform mid_center pout at kan_ch01_stand(552) zorder 1
+    show yui school_uniform mid_right vhappy at kan_ch01_stand(1368) zorder 3
+    show saki school_uniform mid_center pout at kan_ch01_stand(552) zorder 2
     with dissolve
     show head yui school_uniform face_right vhappy
     voice "audio/voice/01/CMM/08/YUI/yui021.ogg"
@@ -401,8 +401,8 @@ label ch01_common_08_clubroom:
     play sound "audio/sfx/doors/se04_307_club_door_open.ogg"
     hide yui
     hide saki
-    show iroha school_uniform mid_center happy at kan_ch01_stand(1368) zorder 0
-    show hiratsuka school_uniform mid_center happy at kan_ch01_stand(552) zorder 1
+    show iroha school_uniform mid_center happy at kan_ch01_stand(1368) zorder 3
+    show hiratsuka school_uniform mid_center happy at kan_ch01_stand(552) zorder 2
     with dissolve
     show head iroha school_uniform face_center happy
     voice "audio/voice/01/CMM/08/IR/ir015.ogg"
@@ -428,7 +428,7 @@ label ch01_common_08_clubroom:
     hide head
     hachiman "(With this much people, it'll work out somehow.)"
 
-    show saika athletic mid_right happy at kan_ch01_stand(960) zorder 0
+    show saika athletic mid_right happy at kan_ch01_stand(960) zorder 3
     with dissolve
     show head saika athletic face_right happy
     voice "audio/voice/01/CMM/08/SAI/sai002.ogg"
@@ -445,19 +445,19 @@ label ch01_common_08_clubroom:
     voice "audio/voice/01/CMM/08/HA/ha029.ogg"
     hachiman "Now, where do we start from here... Do any of you have any place you want to suggest?"
 
-    show yukino school_uniform mid_left pout at kan_ch01_stand(960) zorder 0
+    show yukino school_uniform mid_left pout at kan_ch01_stand(960) zorder 3
     with dissolve
     show head yukino school_uniform face_left pout
     voice "audio/voice/01/CMM/08/YUK/yuk018.ogg"
     yukino "Destiny Land it is."
 
-    show yui school_uniform mid_right vhappy at kan_ch01_stand(426) zorder 1
+    show yui school_uniform mid_right vhappy at kan_ch01_stand(426) zorder 2
     with dissolve
     show head yui school_uniform face_right vhappy
     voice "audio/voice/01/CMM/08/YUI/yui022.ogg"
     yui "I'll go with Destiny Sea!"
 
-    show iroha school_uniform mid_center vhappy at kan_ch01_stand(1494) zorder 2
+    show iroha school_uniform mid_center vhappy at kan_ch01_stand(1494) zorder 1
     with dissolve
     show head iroha school_uniform face_center vhappy
     voice "audio/voice/01/CMM/08/IR/ir016.ogg"
@@ -466,19 +466,19 @@ label ch01_common_08_clubroom:
     hide yukino
     hide yui
     hide iroha
-    show saika athletic mid_center happy at kan_ch01_stand(960) zorder 0
+    show saika athletic mid_center happy at kan_ch01_stand(960) zorder 3
     with dissolve
     show head saika athletic face_center happy
     voice "audio/voice/01/CMM/08/SAI/sai003.ogg"
     saika "I'm thinking of a climbing gym. Not a huge one, though..."
 
-    show saki school_uniform mid_center blush at kan_ch01_stand(426) zorder 1
+    show saki school_uniform mid_center blush at kan_ch01_stand(426) zorder 2
     with dissolve
     show head saki school_uniform face_center blush
     voice "audio/voice/01/CMM/08/SAK/sak002.ogg"
     saki "I say the zoo... My... little sister wanted to go..."
 
-    show hiratsuka school_uniform mid_left happy at kan_ch01_stand(1494) zorder 2
+    show hiratsuka school_uniform mid_left happy at kan_ch01_stand(1494) zorder 1
     with dissolve
     show head hiratsuka school_uniform face_left happy
     voice "audio/voice/01/CMM/08/SIZ/siz002.ogg"
@@ -491,9 +491,9 @@ label ch01_common_08_clubroom:
     hachiman "Home sounds good to me."
 
     scene bg clubroom day at kan_cam(1.5, 13.33, 113.3)
-    show yukino school_uniform mid_left frown at kan_ch01_stand(960) zorder 0
-    show yui school_uniform mid_center pout at kan_ch01_stand(426) zorder 1
-    show iroha school_uniform mid_center sad at kan_ch01_stand(1494) zorder 2
+    show yukino school_uniform mid_left frown at kan_ch01_stand(960) zorder 3
+    show yui school_uniform mid_center pout at kan_ch01_stand(426) zorder 2
+    show iroha school_uniform mid_center sad at kan_ch01_stand(1494) zorder 1
     with dissolve
     show head yukino school_uniform face_left frown
     voice "audio/voice/01/CMM/08/YUK/yuk019.ogg"
@@ -524,7 +524,7 @@ label ch01_common_08_clubroom:
     hachiman "R-Right. I mean, I really, honestly can't think of anything this time around."
 
     scene bg clubroom day
-    show hiratsuka school_uniform mid_center happy at kan_ch01_stand(960) zorder 0
+    show hiratsuka school_uniform mid_center happy at kan_ch01_stand(960) zorder 3
     with dissolve
     show head hiratsuka school_uniform face_center happy
     voice "audio/voice/01/CMM/08/SIZ/siz004.ogg"
@@ -562,9 +562,9 @@ label ch01_common_08_clubroom:
     hiratsuka "Of course, if your idea doesn't get picked, don't hold it against him."
 
     scene bg clubroom day at kan_cam(1.5, 13.33, 113.3)
-    show yukino school_uniform mid_left pout at kan_ch01_stand(960) zorder 0
-    show yui school_uniform mid_center happy at kan_ch01_stand(426) zorder 1
-    show iroha school_uniform mid_center happy at kan_ch01_stand(1494) zorder 2
+    show yukino school_uniform mid_left pout at kan_ch01_stand(960) zorder 3
+    show yui school_uniform mid_center happy at kan_ch01_stand(426) zorder 2
+    show iroha school_uniform mid_center happy at kan_ch01_stand(1494) zorder 1
     with dissolve
     show head yukino school_uniform face_left pout
     voice "audio/voice/01/CMM/08/YUK/yuk021.ogg"
@@ -602,7 +602,7 @@ label ch01_common_08_clubroom:
 
 label ch01_common_08_destiny_sea:
     scene bg clubroom day at kan_cam(1.5, 13.33, 113.3)
-    show yui school_uniform mid_center pout at kan_ch01_stand(960) zorder 0
+    show yui school_uniform mid_center pout at kan_ch01_stand(960) zorder 3
     with dissolve
     show head yui school_uniform face_center pout
     voice "audio/voice/01/CMM/08/YUI/yui025.ogg"

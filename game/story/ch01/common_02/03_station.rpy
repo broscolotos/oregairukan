@@ -25,8 +25,8 @@ label ch01_common_02_station:
     voice "audio/voice/01/CMM/02/HA/ha046.ogg"
     hachiman "Oh."
 
-    show keika hoodie_coat mid_center vhappy at kan_ch01_stand(1200) zorder 1
-    show saki coat mid_center annoyed at kan_ch01_stand(720) zorder 0
+    show keika hoodie_coat mid_center vhappy at kan_ch01_stand(1200) zorder 2
+    show saki coat mid_center annoyed at kan_ch01_stand(720) zorder 3
     with dissolve
     show head saki coat face_center annoyed
     voice "audio/voice/01/CMM/02/SAK/sak000.ogg"

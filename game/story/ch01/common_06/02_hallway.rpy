@@ -1,7 +1,7 @@
 label ch01_common_06_hallway:
     play music "audio/bgm/bgm17_unusually_lively_loop.ogg"
     scene bg school_hallway day
-    show meguri school_uniform far_center surprised at kan_ch01_stand(960) zorder 0
+    show meguri school_uniform far_center surprised at kan_ch01_stand(960) zorder 3
     with dissolve
     show head meguri school_uniform face_center surprised
     voice "audio/voice/01/CMM/06/ME/me000.ogg"

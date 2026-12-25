@@ -1148,16 +1148,16 @@ screen history():
                         # if "color" in h.who_args:
                         #    text_color h.who_args["color"]
 
-                        if h.who in ["Hachiman", "Taishi", "Tobe",
-                            "Hayato", "Student Council Vice President",
+                        if h.who in ["Hikigaya", "Taishi", "Tobe", "Zaimokuza", "Tamanawa",
+                            "Hayama", "Student Council Vice President",
                             "Male Staff", "Totsuka", "Announcer", "PE Teacher (Male)"]:
                             text_color "#2cb5fc"
-                        elif h.who in ["Komachi", "Magomachi", "Saki",
-                            "Hostess", "Yukino", "Yui",
-                            "Iroha", "Keika", "Hiratsuka",
+                        elif h.who in ["Komachi", "Magomachi", "Kawasaki",
+                            "Hostess", "Yukinoshita", "Yuigahama",
+                            "Isshiki", "Keika", "Hiratsuka",
                             "Girl", "Girl A", "Girl B", "Girl C",
-                            "Yumiko", "Ebina", "Kaori",
-                            "Meguri", "Haruno", "Female Staff"]:
+                            "Miura", "Yumiko", "Ebina", "Orimoto",
+                            "Shiromeguri", "Haruno", "Female Staff"]:
                             text_color "#dd5481"
                         else:
                             text_color "#999999"

@@ -44,6 +44,8 @@ init -10 python:
 
         REST_AREA = "rest_area"
         CAFE = "cafe"
+        WINDOW_SHOPPING = "window_shopping"
+        SOUVENIR_SHOP = "souvenir_shop"
         TENNIS_COURT = "tennis_court"
         TAIWAN = "taiwan"
         RED_PANDA = "red_panda"
@@ -70,10 +72,16 @@ init -10 python:
 define KAN_ROUTE_RULES = {
     KanChoice.DESTINY_LAND: (KanRoute.YUKINO, KanChoice.CONCERT, KanChoice.REST_AREA),
     KanChoice.DESTINY_SEA: (KanRoute.YUI, KanChoice.CHOCOLATE_CLASS, KanChoice.CAFE),
-    KanChoice.CHIBA_HARBOR: (KanRoute.IROHA, KanChoice.A_CAPPELLA, KanChoice.TENNIS_COURT),
+    KanChoice.CHIBA_HARBOR: (KanRoute.IROHA, KanChoice.A_CAPPELLA, None),
     KanChoice.BOULDERING_GYM: (KanRoute.SAIKA, KanChoice.VALENTINES_HISTORY, KanChoice.TAIWAN),
     KanChoice.GOURMET_SPOT: (KanRoute.HIRATSUKA, KanChoice.CHAMBER_PR, None),
     KanChoice.ZOO: (KanRoute.SAKI, KanChoice.PLAY, None),
+}
+
+# What the clear notice calls each ending.
+define KAN_ENDING_TITLES = {
+    KanRoute.YUI: "Yui end: Thanks for the food!",
+    KanRoute.IROHA: "Iroha End: I Love You",
 }
 
 define KAN_MAIN_ROUTES = frozenset((KanRoute.YUKINO, KanRoute.YUI, KanRoute.IROHA))
@@ -93,7 +101,8 @@ define KAN_ROUTE_VISITS = {
 init python:
     def kan_outing_unlocked(outing, choices, cleared):
         route = KAN_ROUTE_RULES[outing][0]
-        if route in KAN_MAIN_ROUTES:
+        # every route is open in development; builds (developer off) keep the unlock rules
+        if config.developer or route in KAN_MAIN_ROUTES:
             return True
         return len(KAN_MAIN_ROUTES & cleared) >= 2 and all(
             choices.get(prompt) == option

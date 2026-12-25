@@ -12,3 +12,7 @@ project.json
 .omp/
 .vscode/
 save_dump.txt
+
+# Ren'Py launcher build: add_from backups and the update signing key
+*.bak
+update.pem

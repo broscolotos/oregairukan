@@ -87,7 +87,7 @@ label ch01_yui_03:
     with dissolve
     show head yumiko coat face_center frown
     voice "audio/voice/01/YUI/03/MIU/mxu000.ogg"
-    yumiko "Ah, you came, Hikio? Finally."
+    yumiko_first "Ah, you came, Hikio? Finally."
 
     hide yumiko
     show hayama winter_coat mid_center relieved at kan_ch01_stand(960) zorder 3
@@ -153,7 +153,7 @@ label ch01_yui_03:
     with dissolve
     show head yumiko coat face_left vhappy
     voice "audio/voice/01/YUI/03/MIU/mxu001.ogg"
-    yumiko "I was curious about the Sea Valentine event, so perfect timing."
+    yumiko_first "I was curious about the Sea Valentine event, so perfect timing."
 
     show tobe coat mid_center happy at kan_ch01_stand(426) zorder 1
     with dissolve
@@ -177,7 +177,7 @@ label ch01_yui_03:
     with dissolve
     show head yumiko coat face_center happy
     voice "audio/voice/01/YUI/03/MIU/mxu002.ogg"
-    yumiko "Oh? So Yui and Yukino-san are in Hikio's boat."
+    yumiko_first "Oh? So Yui and Yukino-san are in Hikio's boat."
 
     show head yukino coat face_center pout
     voice "audio/voice/01/YUI/03/YUK/yuk003.ogg"
@@ -187,7 +187,7 @@ label ch01_yui_03:
     with dissolve
     show head yumiko coat face_center frown
     voice "audio/voice/01/YUI/03/MIU/mxu003.ogg"
-    yumiko "Oh, yeah? As soon as we don't get in each other's way, I don't care."
+    yumiko_first "Oh, yeah? As soon as we don't get in each other's way, I don't care."
 
     show head yukino coat face_right stare
     voice "audio/voice/01/YUI/03/YUK/yuk004.ogg"
@@ -211,7 +211,7 @@ label ch01_yui_03:
 
     show head yumiko coat face_center vhappy
     voice "audio/voice/01/YUI/03/MIU/mxu004.ogg"
-    yumiko "Don't get the wrong idea, alright? We're just trying to help Yui."
+    yumiko_first "Don't get the wrong idea, alright? We're just trying to help Yui."
 
     show head tobe coat face_center vhappy
     voice "audio/voice/01/YUI/03/TO/to002.ogg"
@@ -272,7 +272,7 @@ label ch01_yui_03:
 
     show head yumiko coat face_center surprised
     voice "audio/voice/01/YUI/03/MIU/mxu005.ogg"
-    yumiko "Eh? You're coming with us?"
+    yumiko_first "Eh? You're coming with us?"
 
     show iroha coat mid_center vhappy
     with dissolve
@@ -325,7 +325,7 @@ label ch01_yui_03:
     with dissolve
     show head yumiko coat face_left sad
     voice "audio/voice/01/YUI/03/MIU/mxu006.ogg"
-    yumiko "Well, tf you're okay with it, Hayato..."
+    yumiko_first "Well, tf you're okay with it, Hayato..."
 
     scene bg theme_park_station day at kan_cam(1.5, 13.33, 326.7)
     show iroha coat mid_right vhappy at kan_ch01_stand(960) zorder 3
@@ -357,7 +357,7 @@ label ch01_yui_03:
     with dissolve
     show head yumiko coat face_center angry
     voice "audio/voice/01/YUI/03/MIU/mxu007.ogg"
-    yumiko "Hey, you! You're getting too close!"
+    yumiko_first "Hey, you! You're getting too close!"
 
     hide hayama
     hide yumiko

@@ -1,5 +1,5 @@
 label ch01_yui_09:
-    call ch01_common_50
+    call ch01_common_50 from _call_ch01_common_50
     window auto hide
     scene ev spa_lounge d
     with dissolve

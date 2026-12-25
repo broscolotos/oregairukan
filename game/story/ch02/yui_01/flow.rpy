@@ -45,7 +45,7 @@ label ch02_yui_01:
     yui "But chocolate is just supposed to be melted and then solidified, so it'll be fine... I think. Maybe. Probably."
 
     hide head
-    hachiman "(Just say it'll be fine even if you have to lie! No, lies aren't good. Well, I guess it just depends on who they come from, teehee.)"
+    hachiman "(Just say it'll be fine even if you have to lie! No, lies aren't good. Well, I guess it just depends on who they come from, tee-hee.)"
 
     show iroha school_uniform mid_left happy at kan_ch01_stand(1494) zorder 1
     with dissolve

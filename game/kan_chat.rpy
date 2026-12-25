@@ -1,4 +1,5 @@
 image kan_chat_yui = Crop((1930, 644, 148, 144), "gui/chips/data01.png")
+image kan_chat_iroha = Crop((2080, 644, 148, 144), "gui/chips/data01.png")
 image kan_chat_hachiman = Crop((2380, 644, 148, 144), "gui/chips/data01.png")
 
 style kan_chat_text:
@@ -7,7 +8,7 @@ style kan_chat_text:
     color "#252522"
 
 # `messages` holds one (sender, avatar y, bubble y, bubble width, bubble height, text) per bubble,
-# measured from the original's phone chat. Yui's bubbles sit on the left, Hachiman's end at x 1376.
+# measured from the original's phone chat. Hachiman's bubbles end at x 1376, everyone else's sit on the left.
 screen kan_chapter_chat(messages, shown):
     modal True
     key "dismiss" action Return()
@@ -17,8 +18,8 @@ screen kan_chapter_chat(messages, shown):
 
     add Solid("#0003")
     for sender, avatar_y, y, w, h, message in messages[:shown]:
-        if sender == "yui":
-            add "kan_chat_yui" pos (380, avatar_y)
+        if sender != "hachiman":
+            add "kan_chat_" + sender pos (380, avatar_y)
             frame:
                 pos (540, y)
                 xysize (w, h)

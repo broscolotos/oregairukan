@@ -436,6 +436,9 @@ label ch02_common_01_clubroom:
     hide head
     voice "audio/voice/02/CMM/01/HA/ha014.ogg"
     hachiman "Then..." (interact=False)
-    $ kan_story_choices[KanPrompt.FESTIVAL.value] = kan_story_cards(KAN_FESTIVAL_CARDS)
+    $ kan_story_choices[KanPrompt.FESTIVAL.value] = kan_story_cards({
+        event: card for event, card in KAN_FESTIVAL_CARDS.items()
+        if (event == KanChoice.CHOCOLATE_CLASS) == (kan_story_choices[KanPrompt.OUTING] == KanChoice.DESTINY_SEA)
+    })
 
     return

@@ -62,20 +62,25 @@ The [Kan route guide](https://docs.google.com/document/d/1Te0fjcjrqvCDPOGIUhgGJt
 - `"Pick all three"` scenes add each completed stop's string ID to `kan_story_visits` after its scene returns. Build the next prompt from `kan_unvisited_route_stops`. Order does not count, and a stop cannot count twice.
 - After the chosen festival event plays, `kan_story_route` matches its ID with the outing. Side outings require two distinct main-route clears. The guide's earlier location choices also gate Shizuka's and Saki's outings.
 - `kan_bad_end_path` identifies the Zoo, Red Panda, A cappella detour before the Classroom choice. `kan_story_ending` checks the final choice and required stops. Café leads to Yui's ending. Window Shopping and Souvenir Corner are separate unlock scenes and do not clear Yui.
+- Iroha's last choice (Tennis Court, Classroom, Hallway) does not change her ending: the original sets no flag on it. Only Classroom has a scene so far.
+- The festival prompt shows only the chocolate class on Yui's outing, and the other four events on every other outing.
 - `game/story/flow.rpy` records a clear in `persistent.kan_cleared_endings` only after its ending label returns. Ending labels are `ending_<route>` and `ending_bad_00`. Choices and visits belong to the current save and roll back with it.
 
 A card stays disabled until its target label exists. To add an outing, implement its dispatcher in `game/story/ch01/flow.rpy`. Put the festival and finale dispatch in `ch02` when those scenes are available.
 
 ## Characters
 
-`game/characters.rpy` defines one character per tag in `docs/character-naming.md`, with its English
-name, `image=<tag>` so the sprite's mouth moves while that character's voice plays, and
+`game/characters.rpy` defines one character per tag in `docs/character-naming.md`, with the name on
+the plate in the English playthrough videos, `image=<tag>` so the sprite's mouth moves while that character's voice plays, and
 `kind=male` or `kind=female` for the blue or pink name plate.
 
 A line spoken under the character's main Japanese name (比企谷八幡) uses the character
 (`hachiman "「…」"`). Speakers with no tag (ふたり, ？？？, 保育士A（女）, ...) and name variants
 (いろは, ☆★ゆい★☆) are written as a plain string, so that name shows: `"ふたり" "「…」"`.
 Plain-string speakers use the default blue nameplate. Narration has no plate.
+
+While a speaker is still `"???"`, show the head as a black shape:
+`show head tobe school_uniform face_center happy at kan_head_silhouette`. `hide head` it before the next head.
 
 ## Drafting a scene
 

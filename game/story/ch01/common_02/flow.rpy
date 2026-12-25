@@ -5,8 +5,8 @@ define KAN_COMMON_02_CARDS = {
 }
 
 label ch01_common_02:
-    call ch01_common_02_clubroom
-    call ch01_common_02_hallway
+    call ch01_common_02_clubroom from _call_ch01_common_02_clubroom
+    call ch01_common_02_hallway from _call_ch01_common_02_hallway
     call expression KAN_COMMON_02_CARDS[kan_story_choices[KanPrompt.COMMON_02]][1] from ch01_common_02_after_visit
-    call ch01_common_02_meeting
+    call ch01_common_02_meeting from _call_ch01_common_02_meeting
     return

@@ -96,6 +96,13 @@ transform kan_head_position:
 
 define config.tag_transform["head"] = kan_head_position
 
+# The head of a speaker whose name is still "???": a black shape.
+#     show head tobe school_uniform face_center happy at kan_head_silhouette
+transform kan_head_silhouette:
+    xalign 0.0
+    yalign 1.0
+    matrixcolor BrightnessMatrix(-1.0)
+
 # One head image per generated character: every layeredimage with a face size.
 init 1 python:
     for _tag in renpy.get_available_image_tags():

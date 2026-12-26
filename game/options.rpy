@@ -213,6 +213,16 @@ init python:
     build.classify('scripts/', None)
     build.classify('**/saves/**', None)
 
+    ## Development files and script sources: the game runs from the compiled
+    ## .rpyc alone. The first matching rule wins, so these stay above the
+    ## archive rules.
+    build.classify('game/**.rpy', None)
+    build.classify('game/tl/**.json', None)
+    build.classify('**.md', None)
+    build.classify('docs/**', None)
+    build.classify('extras/**', None)
+    build.classify('script/**', None)
+
     ## To archive files, classify them as 'archive'.
 
     build.classify('game/audio/bgm/**.ogg', 'bgm')

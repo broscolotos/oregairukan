@@ -11,15 +11,17 @@ init -10 python:
     import bisect
     import json
 
-    # Trial for ch00_common_01: cue times are 50 ms bins measured from the voice files.
-    # Keep all other scenes on their existing lip cycle until they have cue data too.
-    with renpy.file("lip_cues/ch00_common_01.json") as _lip_file:
-        _lip_data = json.load(_lip_file)
-    KAN_VOICE_CUES = {
-        name: ([point[0] for point in cues], [point[1] for point in cues])
-        for name, cues in _lip_data.items()
-    }
-    del _lip_data
+    # Cue times are 25 ms bins measured from the voice files, one json per scene.
+    # Every `lip_cues/*.json` file is loaded, so new scenes use cues as soon as their
+    # json exists. Scenes without one keep the fixed lip cycle as a fallback.
+    KAN_VOICE_CUES = {}
+    for _lip_path in sorted(renpy.list_files()):
+        if not (_lip_path.startswith("lip_cues/") and _lip_path.endswith(".json")):
+            continue
+        with renpy.file(_lip_path) as _lip_file:
+            for name, cues in json.load(_lip_file).items():
+                KAN_VOICE_CUES[name] = ([point[0] for point in cues], [point[1] for point in cues])
+    del _lip_path
     KAN_LIP_HOLD = 0.1
     KAN_LIP_CYCLE = (0, 1, 2, 1)
 
@@ -34,10 +36,10 @@ init -10 python:
             if pos is None:  # Before playback starts, or when voice is muted.
                 return frames[0], 0.05
             times, levels = cues
-            index = bisect.bisect_right(times, int(max(0.0, pos) * 20)) - 1
-            return frames[levels[max(0, index)]], 0.05
+            index = bisect.bisect_right(times, int(max(0.0, pos) * 40)) - 1
+            return frames[levels[max(0, index)]], 0.025
 
-        # Voices outside this trial retain the previous animation.
+        # Voices without a cue track keep the fixed loop.
         n = int(st / KAN_LIP_HOLD)
         return frames[KAN_LIP_CYCLE[n % len(KAN_LIP_CYCLE)]], (n + 1) * KAN_LIP_HOLD - st + 0.001
 
@@ -82,8 +84,8 @@ init -10 python:
             return super(KanHeadImage, self)._choose_attributes(
                 tag, kan_without_view(attributes) + face, optional and list(kan_without_view(optional)))
 
-# Heads live on their own layer, which screen say draws over the textbox. The layer is not drawn on
-# its own, so a head disappears with the textbox (window hide, game menu).
+# The say screen draws this detached layer between the textbox art and dialogue.
+# Drawing it only there keeps the portrait hidden when the textbox is hidden.
 define config.detached_layers += [ "head" ]
 define config.tag_layer["head"] = "head"
 
@@ -93,6 +95,13 @@ transform kan_head_position:
     yalign 1.0
 
 define config.tag_transform["head"] = kan_head_position
+
+# The head of a speaker whose name is still "???": a black shape.
+#     show head tobe school_uniform face_center happy at kan_head_silhouette
+transform kan_head_silhouette:
+    xalign 0.0
+    yalign 1.0
+    matrixcolor BrightnessMatrix(-1.0)
 
 # One head image per generated character: every layeredimage with a face size.
 init 1 python:

@@ -99,8 +99,16 @@ style frame:
 screen say(who, what):
     style_prefix "say"
 
+    # Separate the textbox art from its contents so the portrait can sit between them.
+    window:
+        style "window"
+        null
+
+    add Layer("head")
+
     window:
         id "window"
+        background None
 
         if who is not None:
             window:
@@ -120,9 +128,6 @@ screen say(who, what):
             use say_button("auto", Preference("auto-forward", "toggle"))
             use say_button("skip", Skip())
             use say_button("read", ShowMenu("history"))
-
-    ## The speaker's head (show head <tag> ..., see game/kan_sprites.rpy), over the textbox.
-    add Layer("head")
 
 screen say_button(name, action):
     imagebutton:
@@ -161,6 +166,7 @@ style namebox:
     ypos gui.name_ypos
     ysize gui.namebox_height
     padding gui.namebox_borders.padding
+    background Fixed("gui/namebox_blue.png")
 
 style namebox_label is say_label
 
@@ -173,10 +179,7 @@ style window:
 
     background Image("gui/textbox.png", xalign=0.5, yalign=1.0)
 
-## The name plate colour comes from the character: namebox_style= in game/characters.rpy.
-style namebox_blue is namebox:
-    background Fixed("gui/namebox_blue.png")
-
+## Characters can override the default plate using namebox_style.
 style namebox_pink is namebox:
     background Fixed("gui/namebox_pink.png")
 
@@ -1145,16 +1148,16 @@ screen history():
                         # if "color" in h.who_args:
                         #    text_color h.who_args["color"]
 
-                        if h.who in ["Hachiman", "Taishi", "Tobe",
-                            "Hayato", "Student Council Vice President",
+                        if h.who in ["Hikigaya", "Taishi", "Tobe", "Zaimokuza", "Tamanawa",
+                            "Hayama", "Student Council Vice President",
                             "Male Staff", "Totsuka", "Announcer", "PE Teacher (Male)"]:
                             text_color "#2cb5fc"
-                        elif h.who in ["Komachi", "Magomachi", "Saki",
-                            "Hostess", "Yukino", "Yui",
-                            "Iroha", "Keika", "Hiratsuka",
+                        elif h.who in ["Komachi", "Magomachi", "Kawasaki",
+                            "Hostess", "Yukinoshita", "Yuigahama",
+                            "Isshiki", "Keika", "Hiratsuka",
                             "Girl", "Girl A", "Girl B", "Girl C",
-                            "Yumiko", "Ebina", "Kaori",
-                            "Meguri", "Haruno", "Female Staff"]:
+                            "Miura", "Yumiko", "Ebina", "Orimoto",
+                            "Shiromeguri", "Haruno", "Female Staff"]:
                             text_color "#dd5481"
                         else:
                             text_color "#999999"

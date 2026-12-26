@@ -19,7 +19,8 @@ label ch00_common_01_bedroom:
     window auto hide dissolve
     pause 1
     play music "audio/bgm/bgm61_whoever_has_fun_wins_loop.ogg"
-    show komachi home mid_left with moveinright_dissolve
+    show komachi home mid_left at kan_stand, KanEnterRight(2)
+    with Pause(0.5)
     pause 0.5
 
     hide head

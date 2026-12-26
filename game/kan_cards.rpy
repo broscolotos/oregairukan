@@ -134,7 +134,7 @@ define kan_card_highlight_side = DynamicDisplayable(kan_card_side, kan_card_back
 
 
 style kan_card_text:
-    font gui.interface_text_font
+    font gui.text_font
     size 40
     color "#000"
     text_align 0.5

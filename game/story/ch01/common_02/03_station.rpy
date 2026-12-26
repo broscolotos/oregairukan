@@ -5,9 +5,9 @@ label ch01_common_02_station:
     with dissolve
     hachiman "(I'll just window shop for now and...)"
 
-    show head keika hoodie_coat face_center happy
+    show head keika hoodie_coat face_center happy at kan_head_silhouette
     voice "audio/voice/01/CMM/02/KYO/kyo000.ogg"
-    "???" "Here!"
+    unknown_female "Here!"
 
     play sound "audio/sfx/interactions/se01_13_chair_sit.ogg"
     hide head

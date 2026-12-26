@@ -1,5 +1,16 @@
-define moveinleft_dissolve = ComposeTransition(dissolve, after=moveinleft)
-define moveinright_dissolve = ComposeTransition(dissolve, after=moveinright)
+# A character sprite sliding into its slot. Show it `with Pause(duration)` to wait.
+#     show yui school_uniform mid_center happy at kan_ch01_stand(960), KanEnterRight(0.5, dissolve=False)
+# distance is in half screens: 1 starts half a screen right of the slot, 0.5 a quarter, negative from the left.
+# duration is in seconds, dissolve fades the sprite in while it slides.
+# A later `show` of the sprite (a new face, or the say statement's speaking attribute) runs this
+# transform again. `animation` times it from when the sprite appeared, so that continues the slide
+# instead of replaying it, and a sprite already on screen does not slide at all.
+# Ren'Py's movein transitions cannot be used here: they crash on the say screen's Layer("head").
+transform KanEnterRight(distance=1.0, duration=0.5, dissolve=True):
+    animation
+    xoffset distance * config.screen_width / 2
+    alpha (0.0 if dissolve else 1.0)
+    linear duration xoffset 0 alpha 1.0
 
 # The mask is 768x384; scale it to the game's screen size (gui.init in gui.rpy) so the eye fills the screen.
 define eye_mask = Transform("images/mask/eye.webp", xysize=(config.screen_width, config.screen_height))

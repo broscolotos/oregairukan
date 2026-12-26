@@ -1,7 +1,22 @@
 label ch02:
     call ch02_common_01 from _call_ch02_common_01
     $ kan_route = kan_story_route(kan_story_choices, persistent.kan_cleared_endings)
-    if kan_route == KanRoute.YUI:
+    if kan_route == KanRoute.YUKINO:
+        call ch02_yukino_01 from _call_ch02_yukino_01
+        call ch02_yukino_02 from _call_ch02_yukino_02
+        call ch02_yukino_03 from _call_ch02_yukino_03
+        call ch02_yukino_04 from _call_ch02_yukino_04
+        call ch02_yukino_05 from _call_ch02_yukino_05
+        call ch02_yukino_06 from _call_ch02_yukino_06
+        call ch02_yukino_07 from _call_ch02_yukino_07
+        call ch02_yukino_08 from _call_ch02_yukino_08
+        call ch02_yukino_09 from _call_ch02_yukino_09
+        call ch02_yukino_10 from _call_ch02_yukino_10
+        call ch02_yukino_11 from _call_ch02_yukino_11
+        call ch02_yukino_12 from _call_ch02_yukino_12
+        call ch02_yukino_13 from _call_ch02_yukino_13
+        call ch02_yukino_14 from _call_ch02_yukino_14
+    elif kan_route == KanRoute.YUI:
         call ch02_yui_01 from _call_ch02_yui_01
         call ch02_yui_02 from _call_ch02_yui_02
         call ch02_yui_03 from _call_ch02_yui_03
@@ -20,4 +35,11 @@ label ch02:
         call ch02_iroha_03 from _call_ch02_iroha_03
         call ch02_iroha_04 from _call_ch02_iroha_04
         call ch02_iroha_05 from _call_ch02_iroha_05
+    elif kan_route == KanRoute.HIRATSUKA:
+        call ch02_hiratsuka_01 from _call_ch02_hiratsuka_01
+        call ch02_hiratsuka_02 from _call_ch02_hiratsuka_02
+        call ch02_hiratsuka_03 from _call_ch02_hiratsuka_03
+        call ch02_hiratsuka_04 from _call_ch02_hiratsuka_04
+        call ch02_hiratsuka_05 from _call_ch02_hiratsuka_05
+        call ch02_hiratsuka_06 from _call_ch02_hiratsuka_06
     return

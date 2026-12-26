@@ -141,11 +141,16 @@ label ch02_common_01_clubroom:
     voice "audio/voice/02/CMM/01/IR/ir001.ogg"
     iroha "Right now, Hiratsuka-sensei should be..."
 
-    play sound "audio/sfx/doors/se04_307_club_door_open.ogg"
     hide yui
     hide saki
-    show hiratsuka school_uniform mid_center happy at kan_ch01_stand(960) zorder 3
-    with dissolve
+    hide head
+    window auto hide dissolve
+
+    play sound "audio/sfx/doors/se04_307_club_door_open.ogg"
+    pause 1
+    show hiratsuka school_uniform mid_center happy at kan_ch01_stand(960), KanEnterRight(-1,1,True) zorder 3
+    with Pause(0.5)
+    window auto show dissolve
     show head hiratsuka school_uniform face_center happy
     voice "audio/voice/02/CMM/01/SIZ/siz000.ogg"
     hiratsuka "My bad. The teachers' meeting ran late."
@@ -174,10 +179,13 @@ label ch02_common_01_clubroom:
     voice "audio/voice/02/CMM/01/SIZ/siz003.ogg"
     hiratsuka "Then let's start right away."
 
-    play sound "audio/sfx/interactions/se01_316_pen_click.ogg"
+    window auto hide dissolve
     scene bg clubroom day
-    show hiratsuka school_uniform mid_center annoyed at kan_ch01_stand(960) zorder 3
-    with dissolve
+    show hiratsuka school_uniform mid_center annoyed at kan_ch01_stand(960) zorder 3 
+    with Fade(1.0, 2.3, 0.7)
+    play sound "audio/sfx/interactions/se01_316_pen_click.ogg"
+    pause 1
+
     show head hiratsuka school_uniform face_center annoyed
     voice "audio/voice/02/CMM/01/SIZ/siz004.ogg"
     hiratsuka "Mhm... Well, that should be it."
@@ -436,9 +444,6 @@ label ch02_common_01_clubroom:
     hide head
     voice "audio/voice/02/CMM/01/HA/ha014.ogg"
     hachiman "Then..." (interact=False)
-    $ kan_story_choices[KanPrompt.FESTIVAL.value] = kan_story_cards({
-        event: card for event, card in KAN_FESTIVAL_CARDS.items()
-        if (event == KanChoice.CHOCOLATE_CLASS) == (kan_story_choices[KanPrompt.OUTING] == KanChoice.DESTINY_SEA)
-    })
+    $ kan_story_choices[KanPrompt.FESTIVAL.value] = kan_story_cards(kan_festival_cards(kan_story_choices[KanPrompt.OUTING]))
 
     return

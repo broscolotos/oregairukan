@@ -12,6 +12,7 @@ init -10 python:
         FESTIVAL = "festival"
         FINALE = "finale"
         ZOO_ANIMAL = "zoo_animal"
+        ACTIVITY = "activity"
 
     class KanRoute(StrEnum):
         YUKINO = "yukino"
@@ -46,6 +47,8 @@ init -10 python:
         CAFE = "cafe"
         WINDOW_SHOPPING = "window_shopping"
         SOUVENIR_SHOP = "souvenir_shop"
+        FOOD_STALLS = "food_stalls"
+        STAGE = "stage"
         TENNIS_COURT = "tennis_court"
         TAIWAN = "taiwan"
         RED_PANDA = "red_panda"
@@ -63,6 +66,9 @@ init -10 python:
         SCHOOL_HALLWAY = "school_hallway"
         SCHOOLYARD = "schoolyard"
         SCHOOL_BUILDING_FRONT = "school_building_front"
+        KARAOKE = "karaoke"
+        BOWLING = "bowling"
+        DARTS = "darts"
         YUKINO_IDEA = "yukino_idea"
         YUI_IDEA = "yui_idea"
         HIRATSUKA_IDEA = "hiratsuka_idea"
@@ -80,8 +86,10 @@ define KAN_ROUTE_RULES = {
 
 # What the clear notice calls each ending.
 define KAN_ENDING_TITLES = {
+    KanRoute.YUKINO: "雪乃エンド：ひとつのゴールへと",
     KanRoute.YUI: "Yui end: Thanks for the food!",
     KanRoute.IROHA: "Iroha End: I Love You",
+    KanRoute.HIRATSUKA: "Hiratsuka ending: I hope all normies drop dead!",
 }
 
 define KAN_MAIN_ROUTES = frozenset((KanRoute.YUKINO, KanRoute.YUI, KanRoute.IROHA))

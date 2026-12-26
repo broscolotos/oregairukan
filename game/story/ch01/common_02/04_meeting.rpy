@@ -56,9 +56,9 @@ label ch01_common_02_meeting:
     hachiman "You mean kill time with me, right? Use me to kill time? I'm scared just imagining how that would've went."
 
     stop music fadeout 0.4
-    show head kaori school_uniform face_center happy
+    show head kaori school_uniform face_center happy at kan_head_silhouette
     voice "audio/voice/01/CMM/02/KAO/ori000.ogg"
-    "???" "Oh? Isn't that Hikigaya?"
+    unknown_female "Oh? Isn't that Hikigaya?"
 
     show iroha school_uniform mid_center surprised
     with dissolve

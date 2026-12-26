@@ -427,7 +427,7 @@ label ch02_iroha_05_festival:
 
     show head yui school_uniform face_center happy at kan_head_silhouette
     voice "audio/voice/02/IR/05/YUI/yui010.ogg"
-    "???" "Excuse me. One of these, please."
+    unknown_female "Excuse me. One of these, please."
 
     hide head
     voice "audio/voice/02/IR/05/HA/ha021.ogg"

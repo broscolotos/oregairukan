@@ -20,6 +20,21 @@ label ch01:
     return
 
 
+label ch01_outing_destiny_land:
+    call ch01_common_08_destiny_land from ch01_destiny_land_after_decision
+    call ch01_yukino_01 from _call_ch01_yukino_01
+    call ch01_yukino_02 from _call_ch01_yukino_02
+    call ch01_yukino_03 from _call_ch01_yukino_03
+    call ch01_yukino_04 from _call_ch01_yukino_04
+    call ch01_yukino_05 from _call_ch01_yukino_05
+    call ch01_yukino_06 from _call_ch01_yukino_06
+    call ch01_yukino_07 from _call_ch01_yukino_07
+    call ch01_yukino_08 from _call_ch01_yukino_08
+    call ch01_yukino_09 from _call_ch01_yukino_09
+    call ch01_yukino_10 from _call_ch01_yukino_10
+    return
+
+
 label ch01_outing_destiny_sea:
     call ch01_common_08_destiny_sea from ch01_destiny_sea_after_decision
     call ch01_yui_01 from _call_ch01_yui_01
@@ -45,4 +60,15 @@ label ch01_outing_chiba_harbor:
     call ch01_iroha_04 from _call_ch01_iroha_04
     call ch01_iroha_05 from _call_ch01_iroha_05
     call ch01_iroha_06 from _call_ch01_iroha_06
+    return
+
+
+label ch01_outing_gourmet_spot:
+    call ch01_common_08_gourmet_spot from ch01_gourmet_spot_after_decision
+    call ch01_hiratsuka_01 from _call_ch01_hiratsuka_01
+    call ch01_hiratsuka_02 from _call_ch01_hiratsuka_02
+    call ch01_hiratsuka_03 from _call_ch01_hiratsuka_03
+    call ch01_hiratsuka_04 from _call_ch01_hiratsuka_04
+    call ch01_hiratsuka_05 from _call_ch01_hiratsuka_05
+    call ch01_hiratsuka_06 from _call_ch01_hiratsuka_06
     return

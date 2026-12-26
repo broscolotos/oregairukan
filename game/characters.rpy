@@ -32,3 +32,6 @@ define yumiko_first = Character("Yumiko", kind=female, image="yumiko")
 define ebina = Character("Ebina", kind=female, image="ebina")
 define meguri = Character("Shiromeguri", kind=female, image="meguri")
 define kaori = Character("Orimoto", kind=female, image="kaori")
+
+# A girl or woman the player cannot name yet. Her head is shown with kan_head_silhouette.
+define unknown_female = Character("???", kind=female)

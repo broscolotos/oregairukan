@@ -63,6 +63,7 @@ The [Kan route guide](https://docs.google.com/document/d/1Te0fjcjrqvCDPOGIUhgGJt
 - After the chosen festival event plays, `kan_story_route` matches its ID with the outing. Side outings require two distinct main-route clears. The guide's earlier location choices also gate Shizuka's and Saki's outings.
 - `kan_bad_end_path` identifies the Zoo, Red Panda, A cappella detour before the Classroom choice. `kan_story_ending` checks the final choice and required stops. Café leads to Yui's ending. Window Shopping and Souvenir Corner are separate unlock scenes and do not clear Yui.
 - Iroha's last choice (Tennis Court, Classroom, Hallway) does not change her ending: the original sets no flag on it. Only Classroom has a scene so far.
+- Hiratsuka's activity menu (Karaoke, Bowling, Darts) is stored under `KanPrompt.ACTIVITY` and played by the next scene. Only Bowling has a scene so far. Her walk visits all three places.
 - The festival prompt shows only the chocolate class on Yui's outing, and the other four events on every other outing.
 - `game/story/flow.rpy` records a clear in `persistent.kan_cleared_endings` only after its ending label returns. Ending labels are `ending_<route>` and `ending_bad_00`. Choices and visits belong to the current save and roll back with it.
 
@@ -143,9 +144,10 @@ the same idle artwork but cannot be selected. Plain `menu:` uses `screen choice`
 ## Scene-sprite lip cues
 
 Every scene with voiced lines has a lip track in `game/lip_cues/<scene>.json`. A full
-sprite uses the voice recording's 50 ms mouth cues. Face-size heads do not have animated
-mouth frames. The cues mark silence as closed, speech as mostly half-open, and strong
-starts as briefly open; they do not identify phonemes.
+sprite uses the voice recording's 25 ms mouth cues. Face-size heads do not have animated
+mouth frames. The cues mark silence as closed. During speech the mouth opens when loudness
+rises and closes a step when it dips, holding each shape for at least 100 ms; they do not
+identify phonemes.
 
 `game/kan_sprites.rpy` loads every json in `game/lip_cues/`. A scene without one falls
 back to the fixed four-frame loop.
@@ -157,9 +159,9 @@ python3 extras/scripts/kan_lip_cues.py game/story/ch00/common_01 > game/lip_cues
 ```
 
 For a split scene pass its folder, as shown. The generator reads the voice OGGs through
-ffmpeg but never changes them. Adjust the `quiet` and `loud` thresholds in
-`extras/scripts/kan_lip_cues.py` if the mouth opens too often or not enough, then
-regenerate and reload.
+ffmpeg but never changes them. If the mouth moves too often or not enough, adjust `DIP`,
+`RISE`, `MIN_HOLD` or the `quiet` and `loud` thresholds in
+`extras/scripts/kan_lip_cues.py`, then regenerate and reload.
 
 To compare against the fixed loop, open the Ren'Py developer console with Shift+O and
 enter `kan_use_voice_cues = False`; set it back to `True` to use the cues. Replay a

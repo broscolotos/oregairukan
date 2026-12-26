@@ -269,9 +269,9 @@ label ch01_common_03:
     hachiman "No, I really beg to differ..."
 
     stop music fadeout 0.4
-    show head haruno sweater face_center happy
+    show head haruno sweater face_center happy at kan_head_silhouette
     voice "audio/voice/01/CMM/03/HA/har000.ogg"
-    "???" "Eh, that's Isshiki-chan for sure."
+    unknown_female "Eh, that's Isshiki-chan for sure."
 
     hide iroha
     show haruno coat mid_center vhappy at kan_ch01_stand(960) zorder 3

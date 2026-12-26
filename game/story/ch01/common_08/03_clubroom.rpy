@@ -583,7 +583,7 @@ label ch01_common_08_clubroom:
     iroha "I'm counting on you, senpai."
 
     hide head
-    hachiman "(The pressure I'm getting from everyone is crazy... I hate this, it's so SCary...)"
+    hachiman "(The pressure I'm getting from everyone is crazy... I hate this, it's so Scary...)"
 
     scene bg clubroom day
     with dissolve

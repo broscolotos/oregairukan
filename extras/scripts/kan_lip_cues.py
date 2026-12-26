@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Emit 50 ms mouth cues for the voice files used by a Ren'Py scene.
+"""Emit 25 ms mouth cues for the voice files used by a Ren'Py scene.
 
     python3 extras/scripts/kan_lip_cues.py game/story/ch00/common_01 \
         > game/lip_cues/ch00_common_01.json
 
 The argument is a scene file or a scene folder (every .rpy inside). Requires ffmpeg. Audio files are only read; output is JSON on stdout. Mouth levels:
-0 closed, 1 half-open, 2 open. This is amplitude-based speech gating, not phoneme alignment.
+0 closed, 1 half-open, 2 open. The mouth follows loudness rises and dips, not phonemes.
 """
 
 import array
@@ -18,7 +18,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 SAMPLE_RATE = 8000
-SAMPLES_PER_CUE = 400  # 50 ms
+SAMPLES_PER_CUE = 200  # 25 ms, matches the lookup in game/kan_sprites.rpy
+MIN_HOLD = 4           # cues a mouth shape lasts at least (100 ms)
+MAX_OPEN = 4           # cues the mouth may stay fully open on one syllable (100 ms)
+DIP = 0.75             # loudness under this share of the last peak ends a syllable
+RISE = 1.25            # loudness over this multiple of the last low point starts one
 VOICE = re.compile(r'^\s*voice "(audio/voice/[^"]+\.ogg)"\s*$', re.M)
 
 
@@ -46,15 +50,29 @@ def mouth_cues(path):
     quiet = max(0.012, reference * 0.18)
     loud = max(0.055, reference * 0.65)
     cues = [[0, 0]]
+    rising, peak, valley = True, 0.0, 0.0
+    changed = -MIN_HOLD
     loud_run = 0
     for i, value in enumerate(smooth):
-        if value >= loud:
-            loud_run += 1
-            level = 2 if loud_run <= 2 else 1  # never freeze fully open on a long vowel
+        # Speech rarely drops to silence between syllables, so follow relative dips too.
+        new_syllable = False
+        if rising:
+            peak = max(peak, value)
+            if value < peak * DIP:
+                rising, valley = False, value
         else:
-            loud_run = 0
-            level = 1 if value >= quiet else 0
-        if level != cues[-1][1]:
+            valley = min(valley, value)
+            if value > valley * RISE:
+                rising, peak, new_syllable = True, value, True
+        loud_run = 0 if new_syllable or value < loud else loud_run + 1
+        if value < quiet:
+            level = 0
+        elif value >= loud:
+            level = 2 if rising and loud_run <= MAX_OPEN else 1
+        else:
+            level = 1 if rising else 0
+        if level != cues[-1][1] and i - changed >= MIN_HOLD:
+            changed = i
             if cues[-1][0] == i:
                 cues[-1][1] = level
             else:

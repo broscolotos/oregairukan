@@ -108,7 +108,7 @@ label ch01_iroha_03_pancakes:
 
     show head haruno coat face_center happy at kan_head_silhouette
     voice "audio/voice/01/IRO/03/HAR/har000.ogg"
-    "???" "Oh? It's Yukino-chan!"
+    unknown_female "Oh? It's Yukino-chan!"
 
     show yukino coat mid_center surprised
     show yui coat mid_left surprised

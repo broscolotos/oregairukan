@@ -11,7 +11,7 @@ init -10 python:
     import bisect
     import json
 
-    # Cue times are 50 ms bins measured from the voice files, one json per scene.
+    # Cue times are 25 ms bins measured from the voice files, one json per scene.
     # Every `lip_cues/*.json` file is loaded, so new scenes use cues as soon as their
     # json exists. Scenes without one keep the fixed lip cycle as a fallback.
     KAN_VOICE_CUES = {}
@@ -36,8 +36,8 @@ init -10 python:
             if pos is None:  # Before playback starts, or when voice is muted.
                 return frames[0], 0.05
             times, levels = cues
-            index = bisect.bisect_right(times, int(max(0.0, pos) * 20)) - 1
-            return frames[levels[max(0, index)]], 0.05
+            index = bisect.bisect_right(times, int(max(0.0, pos) * 40)) - 1
+            return frames[levels[max(0, index)]], 0.025
 
         # Voices without a cue track keep the fixed loop.
         n = int(st / KAN_LIP_HOLD)

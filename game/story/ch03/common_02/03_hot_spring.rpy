@@ -119,7 +119,7 @@ label ch03_common_02_hot_spring:
 
     play sound "audio/sfx/interactions/se01_32_surprise_stinger.ogg"
     voice "audio/voice/03/CMM/02/EB/eb000.ogg"
-    "???" "Sakisaki!"
+    unknown_female "Sakisaki!"
 
     voice "audio/voice/03/CMM/02/SAK/sak002.ogg"
     saki "Wait, what're you doing!?"

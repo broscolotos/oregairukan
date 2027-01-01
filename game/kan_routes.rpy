@@ -53,6 +53,8 @@ init -10 python:
         TAIWAN = "taiwan"
         RED_PANDA = "red_panda"
         CLASSROOM = "classroom"
+        CHEETAH = "cheetah"
+        SLOTH = "sloth"
 
         PANSAN_SHOOTING_PARTY = "pansan_shooting_party"
         COFFEE_CUPS = "coffee_cups"
@@ -90,6 +92,7 @@ define KAN_ENDING_TITLES = {
     KanRoute.YUI: "Yui end: Thanks for the food!",
     KanRoute.IROHA: "Iroha End: I Love You",
     KanRoute.HIRATSUKA: "Hiratsuka ending: I hope all normies drop dead!",
+    KanRoute.SAKI: "Kawasaki end: Thanks. I love you.",
 }
 
 define KAN_MAIN_ROUTES = frozenset((KanRoute.YUKINO, KanRoute.YUI, KanRoute.IROHA))

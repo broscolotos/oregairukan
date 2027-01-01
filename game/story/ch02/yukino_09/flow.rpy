@@ -46,6 +46,7 @@ label ch02_yukino_09:
     show haruno coat mid_center angry
     with dissolve
     show head haruno coat face_center angry
+    $ kan_face_at(2.6, "haruno sad")
     voice "audio/voice/02/YUK/09/HAR/har002.ogg"
     show haruno speaking
     haruno "「放っておけるわけないでしょー？ ……そんな顔してる妹を」"
@@ -55,7 +56,8 @@ label ch02_yukino_09:
     voice "audio/voice/02/YUK/09/YUK/yuk005.ogg"
     yukino "「…………」"
 
-    show head haruno coat face_center angry
+    show head haruno coat face_center sad
+    $ kan_face_at(3.6, "haruno happy")
     voice "audio/voice/02/YUK/09/HAR/har003.ogg"
     show haruno speaking
     haruno "「伊達に何年もお姉ちゃんをやっていないってことよ。由比ヶ浜ちゃんはあれ、比企谷くんにチョコを渡しに行ったのかな？」"

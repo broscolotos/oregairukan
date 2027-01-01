@@ -172,6 +172,7 @@ label ch02_yukino_04:
     iroha "「そんなの全然平気ですよ。大抵のことは副会長と書記ちゃんに丸投げて、やっつけ仕事でいけるんで」"
 
     show head yukino school_uniform face_right frown
+    $ kan_face_at(3.1, "yukino pout")
     voice "audio/voice/02/YUK/04/YUK/yuk011.ogg"
     show yukino speaking
     yukino "「それもどうかと思うけれど……でも、そうね。そう言ってもらえるなら、お願いするわ」"
@@ -201,6 +202,8 @@ label ch02_yukino_04:
     voice "audio/voice/02/YUK/04/IR/ir011.ogg"
     iroha "「……雪ノ下先輩ってすごいですよねー」"
 
+    show yukino school_uniform mid_right frown
+    with dissolve
     show head yukino school_uniform face_right frown
     voice "audio/voice/02/YUK/04/YUK/yuk012.ogg"
     yukino "「どうしたの、急に」"
@@ -220,6 +223,7 @@ label ch02_yukino_04:
     iroha "「それはそうかもですけど、わたしにはこんな記事書けないですもん。すごいですよ」"
 
     show head yukino school_uniform face_right stare
+    $ kan_face_at(7.6, "yukino pout")
     voice "audio/voice/02/YUK/04/YUK/yuk014.ogg"
     show yukino speaking
     yukino "「こういうのは《すごいすごくない》ではなくて、《得意不得意》の話でしょうけれどね。とはいえ、褒め言葉は素直に受け取っておくわ。ありがとう」"
@@ -260,6 +264,7 @@ label ch02_yukino_04:
     show yukino school_uniform mid_center unimpressed
     with dissolve
     show head yukino school_uniform face_center unimpressed
+    $ kan_face_at(4.1, "yukino vhappy")
     voice "audio/voice/02/YUK/04/YUK/yuk017.ogg"
     show yukino speaking
     yukino "「ろくでもないことを教える人間がいるものね……。まぁ、だいたい想像はつくけれど」"
@@ -360,6 +365,7 @@ label ch02_yukino_04:
     iroha "「頑張りましょうね、雪乃先輩」"
 
     show head yukino school_uniform face_right stare
+    $ kan_face_at(3.0, "yukino frown")
     voice "audio/voice/02/YUK/04/YUK/yuk024.ogg"
     show yukino speaking
     yukino "「え、ええ……。……？ 今、何か呼び方が……」"

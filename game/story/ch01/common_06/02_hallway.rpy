@@ -68,6 +68,7 @@ label ch01_common_06_hallway:
     show meguri school_uniform mid_center vhappy
     with dissolve
     show head meguri school_uniform face_center vhappy
+    $ kan_face_at(1.8, "meguri happy")
     voice "audio/voice/01/CMM/06/ME/me007.ogg"
     show meguri speaking
     meguri "Perfect! ...I didn't pass, but I think I'm on a good track. It was self-graded, -but I got more points than I thought I would."
@@ -77,7 +78,7 @@ label ch01_common_06_hallway:
     voice "audio/voice/01/CMM/06/HA/ha004.ogg"
     hachiman "Oh? That's amazing..."
 
-    show head meguri school_uniform face_center vhappy
+    show head meguri school_uniform face_center happy
     voice "audio/voice/01/CMM/06/ME/me008.ogg"
     show meguri speaking
     meguri "Well, I have an endorsement, so I didn't really have to take it."
@@ -87,7 +88,7 @@ label ch01_common_06_hallway:
     voice "audio/voice/01/CMM/06/HA/ha005.ogg"
     hachiman "Eh? Then why..."
 
-    show head meguri school_uniform face_center vhappy
+    show head meguri school_uniform face_center happy
     voice "audio/voice/01/CMM/06/ME/me009.ogg"
     show meguri speaking
     meguri "Hm... Commemoration, I guess? I mean look, you only get to take mock \"university exams when you're in high school."
@@ -103,7 +104,7 @@ label ch01_common_06_hallway:
 
     hachiman "(Damn it, why couldn't I have been born a year earlier!?)"
 
-    show head meguri school_uniform face_center vhappy
+    show head meguri school_uniform face_center happy
     voice "audio/voice/01/CMM/06/ME/me010.ogg"
     show meguri speaking
     meguri "By the way, Hikigaya-kun, why're you here?"
@@ -113,6 +114,8 @@ label ch01_common_06_hallway:
     voice "audio/voice/01/CMM/06/HA/ha007.ogg"
     hachiman "Me? I'm strolling around the school to kill time after I ate."
 
+    show meguri school_uniform mid_center vhappy
+    with dissolve
     show head meguri school_uniform face_center vhappy
     voice "audio/voice/01/CMM/06/ME/me011.ogg"
     meguri "Oh, like doing light exercise after eating? That type of thing?"
@@ -136,6 +139,7 @@ label ch01_common_06_hallway:
     show meguri school_uniform mid_center vhappy
     with dissolve
     show head meguri school_uniform face_center vhappy
+    $ kan_face_at(1.9, "meguri happy")
     voice "audio/voice/01/CMM/06/ME/me013.ogg"
     show meguri speaking
     meguri "Oh, I know! I heard from Hiratsuka-sensei!"
@@ -146,6 +150,8 @@ label ch01_common_06_hallway:
 
     hachiman "(Meguri-senpai looked after you a whole lot through your getting elected and even after, so at least ask her for some advice. I'm sure Meguri-senpai would be over the moon if you did!)"
 
+    show meguri school_uniform mid_center vhappy
+    with dissolve
     show head meguri school_uniform face_center vhappy
     voice "audio/voice/01/CMM/06/ME/me014.ogg"
     meguri "Getting directly chosen from non-school organizations is seriously amazing! 'As expected from you and the others, Hikigaya-kun! You guys are so cool!"

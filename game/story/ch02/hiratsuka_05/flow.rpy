@@ -273,6 +273,7 @@ label ch02_hiratsuka_05:
     show hiratsuka school_uniform mid_left vhappy
     with dissolve
     show head hiratsuka school_uniform face_left vhappy
+    $ kan_face_at(5.0, "hiratsuka happy")
     voice "audio/voice/02/SIZ/05/SIZ/siz012.ogg"
     show hiratsuka speaking
     hiratsuka "Come on now. You all go and have fun. Later."

@@ -108,6 +108,7 @@ label ch02_hiratsuka_02_clubroom_return:
     show yui school_uniform mid_center surprised
     with dissolve
     show head yui school_uniform face_center surprised
+    $ kan_face_at(3.5, "yui pout")
     voice "audio/voice/02/SIZ/02/YUI/yui006.ogg"
     show yui speaking
     yui "Eh? No way... Wait a second, okay? Um..."

@@ -122,7 +122,7 @@ label ch03_common_02_sauna:
     scene ev sauna_boys b at kan_cam_bob(1.3, 329, 2, 171, 0.27)
     pause 1.1
     voice "audio/voice/03/CMM/02/SAI/sai003.ogg"
-    saika "「うわあ！」"
+    saika "Waah!"
 
     voice "audio/voice/03/CMM/02/ZA/za005.ogg"
     zaimokuza "The heatwaves! The heatwaves...!"

@@ -89,7 +89,7 @@ label ch03_yui_03_home:
     "She gave me her phone, and a video of my child having fun looking at a picture book played on the screen."
 
     voice "audio/voice/03/YUI/03/HA/ha012.ogg"
-    hachiman "「おぉー」"
+    hachiman "Ohh."
 
     voice "audio/voice/03/YUI/03/YUI/yui012.ogg"
     yui "She's been looking at this picture book daddy bought her all day."

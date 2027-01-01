@@ -72,3 +72,14 @@ label ch01_outing_gourmet_spot:
     call ch01_hiratsuka_05 from _call_ch01_hiratsuka_05
     call ch01_hiratsuka_06 from _call_ch01_hiratsuka_06
     return
+
+
+label ch01_outing_zoo:
+    call ch01_common_08_zoo from ch01_zoo_after_decision
+    call ch01_saki_01 from _call_ch01_saki_01
+    call ch01_saki_02 from _call_ch01_saki_02
+    call ch01_saki_03 from _call_ch01_saki_03
+    call ch01_saki_04 from _call_ch01_saki_04
+    call ch01_saki_05 from _call_ch01_saki_05
+    call ch01_saki_06 from _call_ch01_saki_06
+    return

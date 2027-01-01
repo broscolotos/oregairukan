@@ -216,6 +216,7 @@ label ch03_hiratsuka_01:
     show komachi home mid_left happy
     with dissolve
     show head komachi home face_left happy
+    $ kan_face_at(4.8, "komachi vhappy")
     voice "audio/voice/03/SIZ/01/KO/ko016.ogg"
     show komachi speaking
     komachi "By the way, just wanting to mess with you is an excuse to hide my embarrassment, because I'm actually super worried. Ah, that was high in Komachi points!"

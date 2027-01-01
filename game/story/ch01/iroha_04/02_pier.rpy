@@ -20,9 +20,10 @@ label ch01_iroha_04_pier:
     voice "audio/voice/01/IRO/04/YUK/yuk002.ogg"
     yukino "There's a crowd. Are they holding an event?"
 
-    show iroha coat mid_left surprised
+    show iroha coat mid_left happy
     with dissolve
-    show head iroha coat face_left surprised
+    show head iroha coat face_left happy
+    $ kan_face_at(8.2, "iroha surprised")
     voice "audio/voice/01/IRO/04/IR/ir003.ogg"
     iroha "There's a sign beside the ship. Um... Industrial Night-Time Cruise... Eh? This is a cruise!?"
 

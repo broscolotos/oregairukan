@@ -35,9 +35,10 @@ label ch01_iroha_04_ashore:
     voice "audio/voice/01/IRO/04/HA/ha071.ogg"
     hachiman "You didn't go home ahead of us?"
 
-    show yui coat mid_right pout
+    show yui coat mid_right happy
     with dissolve
-    show head yui coat face_right pout
+    show head yui coat face_right happy
+    $ kan_face_at(10.7, "yui pout")
     voice "audio/voice/01/IRO/04/YUI/yui019.ogg"
     yui "Yeah. It didn't feel right to leave it all to you two, and there was a big park where me and Yukinon went so we gathered a bit of material and... came back..."
 

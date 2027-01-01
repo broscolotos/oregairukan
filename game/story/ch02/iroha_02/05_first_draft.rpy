@@ -91,7 +91,10 @@ label ch02_iroha_02_first_draft:
     hachiman "A guest? Who? Is it an editor? Or is it an editor disguised as a guest? If it's an editor, tell them I'm not here..."
 
     stop sound
-    show head iroha school_uniform face_center happy
+    show iroha school_uniform mid_center sad
+    with dissolve
+    show head iroha school_uniform face_center sad
+    $ kan_face_at(3.8, "iroha happy")
     voice "audio/voice/02/IR/02/IR/ir074.ogg"
     iroha "Did you really just develop a phobia of editors... Yes, come in!"
 

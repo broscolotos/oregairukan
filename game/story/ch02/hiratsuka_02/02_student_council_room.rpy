@@ -113,9 +113,10 @@ label ch02_hiratsuka_02_student_council_room:
     voice "audio/voice/02/SIZ/02/HA/ha026.ogg"
     hachiman "Yeah, I got it."
 
-    show iroha school_uniform mid_left happy
+    show iroha school_uniform mid_left sad
     with dissolve
-    show head iroha school_uniform face_left happy
+    show head iroha school_uniform face_left sad
+    $ kan_face_at(2.2, "iroha happy")
     voice "audio/voice/02/SIZ/02/IR/ir009.ogg"
     show iroha speaking
     iroha "Are you sure? I'm sending the data over then."

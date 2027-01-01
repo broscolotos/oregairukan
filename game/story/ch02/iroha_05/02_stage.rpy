@@ -137,7 +137,7 @@ label ch02_iroha_05_stage:
 
     show head iroha school_uniform face_center surprised
     voice "audio/voice/02/IR/05/IR/ir021.ogg"
-    iroha "「…………っ」"
+    iroha "............!"
 
     voice "audio/voice/02/IR/05/IR/ir022.ogg"
     iroha "W-What are you saying?"
@@ -312,7 +312,7 @@ label ch02_iroha_05_stage:
     "In an instant, there were tears glistening in the corners of Isshiki's eyes."
 
     voice "audio/voice/02/IR/05/IR/ir036.ogg"
-    iroha "「…………っ」"
+    iroha "............!"
 
     "But Isshiki immediately brushed them away with her finger."
 

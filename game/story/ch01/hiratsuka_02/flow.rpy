@@ -18,11 +18,12 @@ label ch01_hiratsuka_02:
     window auto hide Dissolve(0.5)
     pause 1.4
     scene bg hikigaya_kitchen night
-    show komachi home mid_center surprised at kan_ch01_stand(960) zorder 3
+    show komachi home mid_center happy at kan_ch01_stand(960) zorder 3
     with Dissolve(0.3)
-    show head komachi home face_center surprised
+    show head komachi home face_center happy
     pause 0.8
     window auto show Dissolve(0.5)
+    $ kan_face_at(4.2, "komachi surprised")
     voice "audio/voice/01/SIZ/02/KO/ko000.ogg"
     komachi "Onii-chan? I ran out of pencil leads, so can you give me some? Huh? What's with the long face? Are you studying?"
 
@@ -31,7 +32,10 @@ label ch01_hiratsuka_02:
     hachiman "Hm? Oh, I wasn't studying per say..."
 
     play music "audio/bgm/bgm64_escaping_reality_loop.ogg"
-    show head komachi home face_center surprised
+    show komachi home mid_left happy
+    with dissolve
+    show head komachi home face_left happy
+    $ kan_face_at(6.4, "komachi mid_center surprised")
     voice "audio/voice/01/SIZ/02/KO/ko001.ogg"
     komachi "Oh-~? You were looking at your phone pretty serious like. Lemme see... Eh? \"Never bomb a date with an older woman! Restaurant edition\"...?"
 
@@ -68,7 +72,10 @@ label ch01_hiratsuka_02:
     voice "audio/voice/01/SIZ/02/HA/ha004.ogg"
     hachiman "Yeah. She said she'll take me to a fancy spot. But those might come with the annoying dress codes and table manners, right? I just wanted to do my homework and gather info."
 
-    show head komachi home face_center surprised
+    show komachi home mid_center sad
+    with dissolve
+    show head komachi home face_center sad
+    $ kan_face_at(9.3, "komachi surprised")
     voice "audio/voice/01/SIZ/02/KO/ko005.ogg"
     komachi "O... Onii-chan just said words that I never thought would come out of his mouth... Hm? So it's a date!?"
 
@@ -214,9 +221,10 @@ label ch01_hiratsuka_02:
     voice "audio/voice/01/SIZ/02/HA/ha018.ogg"
     hachiman "What's with this girl... She helped me and wants a reward? It's hard to deny her in that case... You're too sly, Onii-chan is put off..."
 
-    show komachi home mid_left vhappy
+    show komachi home mid_left blush
     with dissolve
-    show head komachi home face_left vhappy
+    show head komachi home face_left blush
+    $ kan_face_at(9.5, "komachi vhappy")
     voice "audio/voice/01/SIZ/02/KO/ko018.ogg"
     komachi "{size=-8}No, no, it's just, you know... It's kind of embarrassing how surprisingly straightforward you were about taking my advice, so to hide how embarrassed I am, I started being sassy, like any cute little sister would. Ah, that was high in Komachi points!{/size}"
 

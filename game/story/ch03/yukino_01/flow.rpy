@@ -87,6 +87,7 @@ label ch03_yukino_01:
     yui "「だねだね！ 行こー！」"
 
     show head iroha school_uniform face_center vhappy
+    $ kan_face_at(1.2, "iroha mid_left happy")
     voice "audio/voice/03/YUK/01/IR/ir001.ogg"
     show iroha speaking
     iroha "「ですね！ それじゃお米ちゃん、スケジュールとかいい具合に段取っておいて」"
@@ -95,6 +96,7 @@ label ch03_yukino_01:
     show komachi sobu_uniform mid_center surprised
     with dissolve
     show head komachi sobu_uniform face_center surprised
+    $ kan_face_at(2.0, "komachi angry")
     voice "audio/voice/03/YUK/01/KO/ko002.ogg"
     show komachi speaking
     komachi "「あ、なんかしれっと押し付けられた。あと小町の名前は小町です！」"

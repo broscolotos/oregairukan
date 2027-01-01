@@ -3,6 +3,7 @@
 
   python3 extras/scripts/kan_scx.py walk     <scene|file.scx>   # instruction listing
   python3 extras/scripts/kan_scx.py events   <scene|file.scx>   # play-order bg / mes / choice events
+  python3 extras/scripts/kan_scx.py faces    <scene|file.scx>   # faces that change while a line plays
   python3 extras/scripts/kan_scx.py export   [outdir]           # every scene -> JSON
   python3 extras/scripts/kan_scx.py evidence                    # the three ground-truth scenes
   python3 extras/scripts/kan_scx.py check                       # decode health over all files
@@ -19,8 +20,10 @@ walking all 198 files: label addresses must land on instruction starts).
 import collections
 import json
 import os
+import re
 import struct
 import sys
+import tomllib
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
@@ -28,6 +31,9 @@ FIX = os.path.join(ROOT, '.omp', 'fixtures')
 SCX_DIR = os.path.join(FIX, 'script')
 MSB_DIR = os.path.join(SCX_DIR, 'mes00')
 BG_DIR = os.path.join(FIX, 'bg')
+CHARA_DIR = os.path.join(FIX, 'chara')
+VOICE_DIR = os.path.join(FIX, 'voice', 'ninopus')
+NAMES_DIR = os.path.join(HERE, 'names')
 OUT_DIR = os.path.join(ROOT, '.omp', 'scratch', 'script', 'scx')
 sys.path.insert(0, HERE)
 
@@ -1284,6 +1290,79 @@ def extract(path):
     }
 
 
+# =============================================================== faces that change during a line
+# macrosys label that cross-fades a sprite layer to its preloaded picture -> CHAload layer mask
+FACE_COMMITS = {258: 16, 262: 32, 266: 64}
+SIZES = {'f': 'face', 's': 'far', 'm': 'mid', 'l': 'near'}
+FACINGS = {'c': 'center', 'l': 'left', 'r': 'right'}
+
+
+def sprite_name(cid, charas, tables):
+    """CHAload id -> (tag, outfit, view, expression). The low 16 bits are the index in the sorted
+    chara archive, the high 16 bits are four times the expression index."""
+    code, rig = charas[cid & 0xFFFF].split('.')[0].split('_')[:2]
+    t = tables[code]
+    index = '%02d' % ((cid >> 16) // 4 + 1)
+    expression = t.get('expression_override', {}).get(rig, {}).get(index) or t['expression'][index]
+    return t['tag'], t['outfit'][rig[1]], SIZES[rig[0]] + '_' + FACINGS[rig[2]], expression
+
+
+def faces(path):
+    """Threads a scene starts just before a line to change something while the line plays."""
+    s = Script(path)
+    ins = walk_script(s)[0]
+    at = {i['addr']: n for n, i in enumerate(ins)}
+    line2box, boxes = msb_boxes(s.stem)
+    charas = sorted(os.listdir(CHARA_DIR))
+    voices = sorted(os.listdir(VOICE_DIR))
+    tables = {}
+    for f in sorted(os.listdir(NAMES_DIR)):
+        if f.endswith('.toml') and f != 'bg.toml':
+            with open(os.path.join(NAMES_DIR, f), 'rb') as fh:
+                t = tomllib.load(fh)
+            tables.update((c, t) for c in t.get('codes', ()))
+    loads = collections.defaultdict(list)             # layer mask -> sprite ids, in address order
+    out = []
+    for n, i in enumerate(ins):
+        if i['name'] == 'CHAload':
+            mask, cid = i['args'][1][1].const(), i['args'][2][1].const()
+            if mask is not None and cid is not None:
+                loads[mask].append(cid)
+        if i['name'] != 'CreateThread' or len(i['args']) < 4 or i['args'][2][1].const() != 3:
+            continue
+        seconds, layer = None, None
+        for j in ins[at[s.labels[i['args'][3][1]]]:]:
+            text = fmt(j)
+            frames = re.search(r'T\[47\] = (\d+)', text)          # 60 per second, from the voice start
+            millis = re.search(r'G\[3749\] < ([1-9]\d*)', text)    # position in the voice file
+            if frames:
+                seconds = int(frames[1]) / 60
+            elif millis:
+                seconds = int(millis[1]) / 1000
+            elif j['name'] == 'CallFar' and j['args'][1][1] in FACE_COMMITS:
+                layer = FACE_COMMITS[j['args'][1][1]]
+            elif j['name'] in ('End', 'Return'):
+                break
+        mes = dict(next(j for j in ins[n:] if j['name'] == 'Mes')['args'])
+        box = line2box.get(mes['line'].const())
+        audio = mes['audio'].const() if 'audio' in mes else None
+        out.append({
+            'box': box, 'seconds': seconds, 'voice': voices[audio].split('.')[0] if audio else None,
+            'text': boxes[box].get('text', '') if box is not None else '',
+            'sprites': [sprite_name(c, charas, tables) for c in loads[layer][-2:]] if layer else None})
+    return out
+
+
+def print_faces(rows):
+    for r in rows:
+        when = '%5.2f s' % r['seconds'] if r['seconds'] is not None else '      ?'
+        if r['sprites']:
+            what = ' -> '.join(' '.join(x) for x in r['sprites'])
+        else:
+            what = 'not a face change, see walk'
+        print('box %-4s %s  %-18s %s  %s' % (r['box'], when, r['voice'], what, r['text'][:24]))
+
+
 # =============================================================== CLI
 
 def print_events(r):
@@ -1358,6 +1437,8 @@ def main(argv):
         print_events(r)
         print('mes %d/%d reached, boxes %d, decode failures %d' % (
             r['mes_reached'], r['mes_total'], r['boxes'], r['decode_failures']))
+    elif cmd == 'faces':
+        print_faces(faces(scene_path(argv[2])))
     elif cmd == 'export':
         from kan_names import scene_name
         out = argv[2] if len(argv) > 2 else OUT_DIR

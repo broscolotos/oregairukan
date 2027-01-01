@@ -65,6 +65,7 @@ label ch02_yukino_10:
     show hiratsuka coat mid_center sad
     with dissolve
     show head hiratsuka coat face_center sad
+    $ kan_face_at(1.8, "hiratsuka pout")
     voice "audio/voice/02/YUK/10/SIZ/siz005.ogg"
     show hiratsuka speaking
     hiratsuka "「そ、そうか……今度ラーメン奢ってやるから、あまり過去は振り返るな。な？」"

@@ -94,7 +94,10 @@ label ch02_yui_04_park:
     voice "audio/voice/02/YUI/04/HA/ha013.ogg"
     hachiman "Ouch..."
 
-    show head yui school_uniform face_center happy
+    show yui school_uniform mid_center vhappy
+    with dissolve
+    show head yui school_uniform face_center vhappy
+    $ kan_face_at(2.7, "yui happy")
     voice "audio/voice/02/YUI/04/YUI/yui014.ogg"
     yui "Fufu... Hey, Hikki?"
 
@@ -160,7 +163,7 @@ label ch02_yui_04_park:
 
     hide head
     voice "audio/voice/02/YUI/04/HA/ha018.ogg"
-    hachiman "「……っ」"
+    hachiman "......!"
 
     show yui school_uniform near_center sad
     with dissolve
@@ -220,9 +223,10 @@ label ch02_yui_04_park:
     voice "audio/voice/02/YUI/04/HA/ha022.ogg"
     hachiman "...I'll stay and rest for a bit."
 
-    show yui school_uniform mid_center vhappy
+    show yui school_uniform mid_center happy
     with dissolve
-    show head yui school_uniform face_center vhappy
+    show head yui school_uniform face_center happy
+    $ kan_face_at(4.1, "yui vhappy")
     voice "audio/voice/02/YUI/04/YUI/yui028.ogg"
     yui "Okay. Then... Bye-bye, Hikki. See you tomorrow."
 

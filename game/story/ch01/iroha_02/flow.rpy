@@ -15,6 +15,7 @@ label ch01_iroha_02:
     show komachi home mid_left happy
     with dissolve
     show head komachi home face_left happy
+    $ kan_face_at(9.4, "komachi vhappy")
     voice "audio/voice/01/IRO/02/KO/ko001.ogg"
     show komachi speaking
     komachi "I can concentrate better when I switch places from time to time. Besides, I get to tell you \"welcome home\", right? That was pretty high in Komachi points, doncha think?"

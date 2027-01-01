@@ -142,9 +142,10 @@ label ch01_yui_04:
     voice "audio/voice/01/YUI/04/YUK/yuk007.ogg"
     yukino "Don't be fooled, Yuigahama-san. It might be wrong by Hikigaya-kun's standards, but it means the same thing by dictionary standards."
 
-    show yui coat mid_center annoyed
+    show yui coat mid_center surprised
     with dissolve
-    show head yui coat face_center annoyed
+    show head yui coat face_center surprised
+    $ kan_face_at(1.7, "yui annoyed")
     voice "audio/voice/01/YUI/04/YUI/yui009.ogg"
     yui "Really!? Hikki..."
 
@@ -169,9 +170,10 @@ label ch01_yui_04:
     yukino "Yes."
 
     show yui coat mid_center surprised
-    show yukino coat mid_center surprised
+    show yukino coat mid_center pout
     with dissolve
     show head yui coat face_center surprised
+    $ kan_face_at(1.7, "yukino surprised")
     voice "audio/voice/01/YUI/04/YUI/yui010.ogg"
     yui "Ah, wait--"
 
@@ -202,7 +204,7 @@ label ch01_yui_04:
     with dissolve
     show head yui coat face_right surprised
     voice "audio/voice/01/YUI/04/YUI/yui012.ogg"
-    yui "「あわわわわっ！！」"
+    yui "Awawawawah!!"
 
     show yui coat mid_right pout
     with dissolve

@@ -10,7 +10,7 @@ label ch03_common_02_hot_spring:
     scene ev onsen_group a
     with steam_clear
     voice "audio/voice/03/CMM/02/YUK/yuk005.ogg"
-    yukino "「ふぅ……」"
+    yukino "Phew......"
 
     play music "audio/bgm/bgm57_iroha_incalculably_cute_loop.ogg"
     voice "audio/voice/03/CMM/02/IR/ir001.ogg"
@@ -79,7 +79,7 @@ label ch03_common_02_hot_spring:
     scene ev onsen_group b
     with dissolve
     voice "audio/voice/03/CMM/02/IR/ir007.ogg"
-    iroha "「おぉ〜〜」"
+    iroha "Ohh~~"
 
     voice "audio/voice/03/CMM/02/YUI/yui014.ogg"
     yui "「…………」"
@@ -88,7 +88,7 @@ label ch03_common_02_hot_spring:
     scene ev onsen_group c
     with dissolve
     voice "audio/voice/03/CMM/02/IR/ir008.ogg"
-    iroha "「おぉ〜〜〜〜！」"
+    iroha "Ohhhh~~~~!"
 
     voice "audio/voice/03/CMM/02/YUI/yui015.ogg"
     yui "... Alright! That's it! Stop!"
@@ -104,7 +104,7 @@ label ch03_common_02_hot_spring:
     yui "No!"
 
     voice "audio/voice/03/CMM/02/YUK/yuk010.ogg"
-    yukino "「…………はぁ」"
+    yukino "............Haah."
 
     scene bg sky night
     with dissolve

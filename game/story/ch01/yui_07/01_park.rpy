@@ -168,9 +168,10 @@ label ch01_yui_07_park:
     voice "audio/voice/01/YUI/07/YUI/yui008.ogg"
     yui "Sorry, okay? I was having fun so I might've been too excited leading you around. We should've taken it easier."
 
-    show yukino coat mid_center avoid
+    show yukino coat mid_center blush
     with dissolve
-    show head yukino coat face_center avoid
+    show head yukino coat face_center blush
+    $ kan_face_at(2.4, "yukino avoid")
     voice "audio/voice/01/YUI/07/YUK/yuk010.ogg"
     yukino "You too, Yuigahama-san? You're needlessly concerned."
 

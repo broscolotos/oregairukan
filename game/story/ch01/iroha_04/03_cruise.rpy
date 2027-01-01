@@ -540,7 +540,7 @@ label ch01_iroha_04_cruise:
 
     hide head
     voice "audio/voice/01/IRO/04/HA/ha049.ogg"
-    hachiman "「…………っ」"
+    hachiman "............!"
 
     scene white
     with Dissolve(0.5)
@@ -631,9 +631,10 @@ label ch01_iroha_04_cruise:
     hachiman "What are you thinking of doing?"
 
     play sound "audio/sfx/interactions/se01_12_item_hand_over.ogg"
-    show iroha coat near_center vhappy
+    show iroha coat mid_center happy
     with dissolve
-    show head iroha coat face_center vhappy
+    show head iroha coat face_center happy
+    $ kan_face_at(2.3, "iroha near_center vhappy")
     voice "audio/voice/01/IRO/04/IR/ir077.ogg"
     iroha "About that... There!"
 
@@ -661,7 +662,7 @@ label ch01_iroha_04_cruise:
     iroha "Come on, senpai, you're not in the shot, so come closer."
 
     voice "audio/voice/01/IRO/04/HA/ha059.ogg"
-    hachiman "「ん……」"
+    hachiman "Mm......"
 
     voice "audio/voice/01/IRO/04/IR/ir081.ogg"
     iroha "Drop down. Face closer. And please make a proper smile."

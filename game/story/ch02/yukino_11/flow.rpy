@@ -9,6 +9,7 @@ label ch02_yukino_11:
     show yui school_uniform mid_center annoyed
     with dissolve
     show head yui school_uniform face_center annoyed
+    $ kan_face_at(1.7, "yui pout")
     voice "audio/voice/02/YUK/11/YUI/yui000.ogg"
     show yui speaking
     yui "「そうだよ！ ていうかヒッキーじゃない人に渡すなら、ヒッキーに声かけないし！」"
@@ -72,6 +73,7 @@ label ch02_yukino_11:
     hachiman "「そうか……」"
 
     show head yui school_uniform face_center happy
+    $ kan_face_at(3.5, "yui vhappy")
     voice "audio/voice/02/YUK/11/YUI/yui008.ogg"
     show yui speaking
     yui "「ゆきのんにたくさん手伝ってもらったけどさ……たぶんびっくりするよ。前とは全然違うから！ 最初の手作りクッキーからめっちゃ進化してるよ」"
@@ -81,12 +83,14 @@ label ch02_yukino_11:
     voice "audio/voice/02/YUK/11/HA/ha007.ogg"
     hachiman "「前……。あー……あったな、そんなこと」"
 
-    show head yui school_uniform face_center happy
+    show head yui school_uniform face_center vhappy
     voice "audio/voice/02/YUK/11/YUI/yui009.ogg"
     show yui speaking
     yui "「うん。あれがきっかけでさ、あたしも奉仕部に入ってさ」"
     show yui -speaking
 
+    show yui school_uniform near_center happy
+    with dissolve
     voice "audio/voice/02/YUK/11/YUI/yui010.ogg"
     yui "「……それから、いろいろあったよね」"
 
@@ -304,6 +308,7 @@ label ch02_yukino_11:
     hachiman "「あぁ、だよな……」"
 
     show head yui school_uniform face_center vhappy
+    $ kan_face_at(6.4, "yui sad")
     voice "audio/voice/02/YUK/11/YUI/yui032.ogg"
     show yui speaking
     yui "「そうだよ。ほんと意味わかんない。普通伝わんないから。そんなの、あたしたちしかわかんないよ」"

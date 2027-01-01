@@ -107,6 +107,7 @@ label ch01_yukino_04_after:
     show yukino coat mid_center unimpressed
     with dissolve
     show head yukino coat face_center unimpressed
+    $ kan_face_at(1.6, "yukino frown")
     voice "audio/voice/01/YUK/04/YUK/yuk080.ogg"
     show yukino speaking
     yukino "「たいしたことでもな……え？ こ、怖？ え？」"
@@ -509,6 +510,7 @@ label ch01_yukino_04_after:
     show yui coat mid_center angry
     with dissolve
     show head yui coat face_center angry
+    $ kan_face_at(5.8, "yui surprised")
     voice "audio/voice/01/YUK/04/YUI/yui084.ogg"
     show yui speaking
     yui "「取材場所だよね……えっと、えっと……あっ！」"
@@ -551,6 +553,7 @@ label ch01_yukino_04_after:
     show yui coat mid_center surprised
     with dissolve
     show head yui coat face_center surprised
+    $ kan_face_at(3.0, "yui blush")
     voice "audio/voice/01/YUK/04/YUI/yui087.ogg"
     show yui speaking
     yui "「え。……えっと、き、キススポット……」"
@@ -626,6 +629,7 @@ label ch01_yukino_04_after:
     yukino "「こういうシチュエーションは誰しも憧れるでしょうし……カップルだったら押さえておきたい情報だものね」"
 
     show head yui coat face_left surprised
+    $ kan_face_at(1.6, "yui mid_center vhappy")
     voice "audio/voice/01/YUK/04/YUI/yui092.ogg"
     show yui speaking
     yui "「…………ふふっ」"
@@ -637,7 +641,7 @@ label ch01_yukino_04_after:
     voice "audio/voice/01/YUK/04/YUK/yuk115.ogg"
     yukino "「ど、どうかした？」"
 
-    show head yui coat face_left surprised
+    show head yui coat face_center vhappy
     voice "audio/voice/01/YUK/04/YUI/yui093.ogg"
     yui "「あ、ううん。……なんか、可愛かったから」"
 
@@ -647,7 +651,7 @@ label ch01_yukino_04_after:
     voice "audio/voice/01/YUK/04/YUK/yuk116.ogg"
     yukino "「はい？」"
 
-    show head yui coat face_left surprised
+    show head yui coat face_center vhappy
     voice "audio/voice/01/YUK/04/YUI/yui094.ogg"
     yui "「お土産屋さんでも思ったんだけど……ゆきのんって結構乙女チックっていうか、ロマンチックなところあるじゃん？ それがいいなーって」"
 
@@ -917,6 +921,7 @@ label ch01_yukino_04_after:
     show yukino coat mid_center stare
     with dissolve
     show head yukino coat face_center stare
+    $ kan_face_at(3.8, "yukino mid_left surprised")
     voice "audio/voice/01/YUK/04/YUK/yuk136.ogg"
     show yukino speaking
     yukino "「とにかく並ぶしかないわね。いきましょうか……っ」"
@@ -950,6 +955,7 @@ label ch01_yukino_04_after:
     yukino "「え？ で、でもそれはさすがに……」"
 
     show head yui coat face_left happy
+    $ kan_face_at(2.2, "yui mid_center vhappy")
     voice "audio/voice/01/YUK/04/YUI/yui112.ogg"
     show yui speaking
     yui "「いいからいいから。ヒッキーも、ゆきのんと一緒に行ってきて」"
@@ -972,6 +978,7 @@ label ch01_yukino_04_after:
     show yui coat mid_center surprised
     with dissolve
     show head yui coat face_center surprised
+    $ kan_face_at(3.9, "yui angry")
     voice "audio/voice/01/YUK/04/YUI/yui114.ogg"
     show yui speaking
     yui "「え、えっと……。あ、そう！ ほっとくと、ずっとお店にいそうだし！」"

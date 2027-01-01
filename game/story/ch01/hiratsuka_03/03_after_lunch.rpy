@@ -102,9 +102,10 @@ label ch01_hiratsuka_03_after_lunch:
     voice "audio/voice/01/SIZ/03/HA/ha034.ogg"
     hachiman "I mean, I personally don't mind it at all."
 
-    show hiratsuka home mid_center vhappy
+    show hiratsuka home mid_center surprised
     with dissolve
-    show head hiratsuka home face_center vhappy
+    show head hiratsuka home face_center surprised
+    $ kan_face_at(3.0, "hiratsuka vhappy")
     voice "audio/voice/01/SIZ/03/SIZ/siz036.ogg"
     hiratsuka "I-I see! So women who are excessively well-versed in ramen are passable to society after all!"
 

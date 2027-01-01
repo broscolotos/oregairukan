@@ -117,6 +117,7 @@ label ch02_yukino_06_stalls:
     hachiman "「まぁ……商工会議所から1ステージ分の枠を与えられたから、やっただけなんですけどね……。それに出演したのは合唱部と吹奏楽部ですし」"
 
     show head meguri coat face_center happy
+    $ kan_face_at(4.6, "meguri vhappy")
     voice "audio/voice/02/YUK/06/ME/me007.ogg"
     show meguri speaking
     meguri "「でもでも、小冊子も作って、ステージの企画までやったんでしょう！ 本当にすごいよー！」"
@@ -128,6 +129,8 @@ label ch02_yukino_06_stalls:
 
     hachiman "（あぁ……なんだろう、このポジティブなオーラ。めぐり先輩と話してると、負のオーラが消えていくのがわかる……。つまり俺という存在が消滅してしまう……）"
 
+    show meguri coat mid_center happy
+    with dissolve
     show head meguri coat face_center happy
     voice "audio/voice/02/YUK/06/ME/me008.ogg"
     meguri "「じゃあ私、そろそろ行くね。みんな、本当にお疲れさま！ 卒業してからも、生徒会と奉仕部の活動、応援するからね！」"

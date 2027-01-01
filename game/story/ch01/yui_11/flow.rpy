@@ -40,6 +40,7 @@ label ch01_yui_11:
     show komachi home mid_left surprised
     with dissolve
     show head komachi home face_left surprised
+    $ kan_face_at(2.7, "komachi happy")
     voice "audio/voice/01/YUI/11/KO/ko003.ogg"
     show komachi speaking
     komachi "Woah... You're unusually meek. But I see. If you were able to make good memories, Komachi is happy. Ah, that was high in Komachi points."
@@ -102,9 +103,10 @@ label ch01_yui_11:
     voice "audio/voice/01/YUI/11/KO/ko008.ogg"
     komachi "Yay! Thanks, Onii-chan! Now, what's in here..."
 
-    show komachi home mid_center sad
+    show komachi home mid_center vhappy
     with dissolve
-    show head komachi home face_center sad
+    show head komachi home face_center vhappy
+    $ kan_face_at(5.1, "komachi sad")
     voice "audio/voice/01/YUI/11/KO/ko009.ogg"
     komachi "Yay! Cookies! And... Huh? Wait, Onii-chan, don't tell me... that's all!?"
 

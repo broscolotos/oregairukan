@@ -42,4 +42,20 @@ label ch02:
         call ch02_hiratsuka_04 from _call_ch02_hiratsuka_04
         call ch02_hiratsuka_05 from _call_ch02_hiratsuka_05
         call ch02_hiratsuka_06 from _call_ch02_hiratsuka_06
+    elif kan_route == KanRoute.SAKI:
+        call ch02_saki_01 from _call_ch02_saki_01
+        call ch02_saki_02 from _call_ch02_saki_02
+        call ch02_saki_03 from _call_ch02_saki_03
+        call ch02_saki_04 from _call_ch02_saki_04
+        call ch02_saki_05 from _call_ch02_saki_05
+        call ch02_saki_06 from _call_ch02_saki_06
+        call ch02_saki_07 from _call_ch02_saki_07
+        call ch02_saki_08 from _call_ch02_saki_08
+        call ch02_saki_09 from _call_ch02_saki_09
+        call ch02_saki_09_1 from _call_ch02_saki_09_1
+        call ch02_saki_10 from _call_ch02_saki_10
+        call ch02_saki_11 from _call_ch02_saki_11
+        call ch02_saki_12 from _call_ch02_saki_12
+        call ch02_saki_13 from _call_ch02_saki_13
+        call ch02_saki_14 from _call_ch02_saki_14
     return

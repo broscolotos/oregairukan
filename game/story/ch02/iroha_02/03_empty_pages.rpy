@@ -59,7 +59,10 @@ label ch02_iroha_02_empty_pages:
     voice "audio/voice/02/IR/02/HA/ha023.ogg"
     hachiman "We should let the printing company fill up the missing spaces with ads rather. Then it'll work out without us having to do anything and we might even save on printing costs."
 
-    show head iroha school_uniform face_center sad
+    show iroha school_uniform mid_center happy
+    with dissolve
+    show head iroha school_uniform face_center happy
+    $ kan_face_at(7.0, "iroha sad")
     voice "audio/voice/02/IR/02/IR/ir017.ogg"
     iroha "If someone suddenly sees a \"One-time sale! Super cheap full-color printing! 9800 yen per 500 pages!\" ad in the middle of a Valentine's special leaflet, they'd be depressed, not excited."
 
@@ -197,9 +200,10 @@ label ch02_iroha_02_empty_pages:
     voice "audio/voice/02/IR/02/HA/ha033.ogg"
     hachiman "Yes. So I wanted to ask about your day at the Oceanside Harbor."
 
-    show meguri school_uniform mid_center vhappy
+    show meguri school_uniform mid_center surprised
     with dissolve
-    show head meguri school_uniform face_center vhappy
+    show head meguri school_uniform face_center surprised
+    $ kan_face_at(2.9, "meguri vhappy")
     voice "audio/voice/02/IR/02/ME/me004.ogg"
     meguri "Oh, when I went with Haru-san? Sure! That's totally fine by me! I thought it was really fun, so I'm actually glad someone asked me about it~!"
 
@@ -252,9 +256,10 @@ label ch02_iroha_02_empty_pages:
     voice "audio/voice/02/IR/02/HA/ha038.ogg"
     hachiman "Oh, I see."
 
-    show iroha school_uniform mid_right pout
+    show iroha school_uniform mid_right annoyed
     with dissolve
-    show head iroha school_uniform face_right pout
+    show head iroha school_uniform face_right annoyed
+    $ kan_face_at(8.4, "iroha pout")
     voice "audio/voice/02/IR/02/IR/ir030.ogg"
     iroha "Actually, it's kind of annoying how quickly we solved this. I look like an idiot worrying about leftover pages now, don't I? Excuse me? I'm not an idiot."
 
@@ -264,7 +269,7 @@ label ch02_iroha_02_empty_pages:
 
     show head meguri school_uniform face_center vhappy
     voice "audio/voice/02/IR/02/ME/me007.ogg"
-    meguri "「……ふふふっ」"
+    meguri "......Fufufu."
 
     scene bg student_council_room evening
     show meguri school_uniform mid_center vhappy at kan_ch01_stand(960) zorder 3
@@ -358,9 +363,10 @@ label ch02_iroha_02_empty_pages:
     voice "audio/voice/02/IR/02/IR/ir035.ogg"
     iroha "Right! Say what you have to say and go aw-- I mean, we're sure you're busy, so let's finish quickly!"
 
-    show meguri school_uniform mid_center vhappy
+    show meguri school_uniform mid_center worried
     with dissolve
-    show head meguri school_uniform face_center vhappy
+    show head meguri school_uniform face_center worried
+    $ kan_face_at(1.4, "meguri vhappy")
     voice "audio/voice/02/IR/02/ME/me015.ogg"
     meguri "Oh, right! Sorry, sorry. Um, where should I start..."
 
@@ -528,7 +534,7 @@ label ch02_iroha_02_empty_pages:
     with dissolve
     show head iroha school_uniform face_left sad
     voice "audio/voice/02/IR/02/IR/ir043.ogg"
-    iroha "「はー……」"
+    iroha "Haaah......"
 
     hide head
     hachiman "(Wait, Irohasu. Don't hit me with the long face. You always do this!)"

@@ -173,7 +173,7 @@ label ch01_hiratsuka_03_ramen_shop:
     hachiman "No, I just thought this was the picture of marriageable years being behind you..."
 
     voice "audio/voice/01/SIZ/03/SIZ/siz020.ogg"
-    hiratsuka "「ぐはぁっ！！」"
+    hiratsuka "Guhaah!!"
 
     voice "audio/voice/01/SIZ/03/SIZ/siz021.ogg"
     hiratsuka "... Hey. That attack was effective against me. Stop it..."

@@ -53,6 +53,7 @@ label ch01_yukino_06:
     show yui coat mid_center surprised
     with dissolve
     show head yui coat face_center surprised
+    $ kan_face_at(1.7, "yui happy")
     voice "audio/voice/01/YUK/06/YUI/yui005.ogg"
     show yui speaking
     yui "「そ、そうじゃなくて！ なんてーの？ 気にしてるって言うか、気にかけてるって言うか……」"
@@ -75,6 +76,7 @@ label ch01_yukino_06:
     show yui coat mid_center happy
     with dissolve
     show head yui coat face_center happy
+    $ kan_face_at(1.7, "yui angry")
     voice "audio/voice/01/YUK/06/YUI/yui007.ogg"
     show yui speaking
     yui "「うん。……けど、それだけじゃない気がする」"
@@ -84,6 +86,8 @@ label ch01_yukino_06:
     voice "audio/voice/01/YUK/06/HA/ha006.ogg"
     hachiman "「……ん？ なにどういうこと？」"
 
+    show yui coat mid_center happy
+    with dissolve
     show head yui coat face_center happy
     voice "audio/voice/01/YUK/06/YUI/yui008.ogg"
     yui "「あ、なんでもない！ なんでもない！」"
@@ -275,6 +279,7 @@ label ch01_yukino_06:
     hachiman "「いや、それはそうなんだが……別にそこまでしなくても……」"
 
     show head yui coat face_center angry
+    $ kan_face_at(2.8, "yui blush")
     voice "audio/voice/01/YUK/06/YUI/yui029.ogg"
     show yui speaking
     yui "「い、いいの、これで！ 手を繋ぐのは、さすがに恥ずかしいし……」"
@@ -286,7 +291,7 @@ label ch01_yukino_06:
     voice "audio/voice/01/YUK/06/HA/ha022.ogg"
     hachiman "「あの、お互い離れないように気をつけるじゃダメ？」"
 
-    show head yui coat face_center angry
+    show head yui coat face_center blush
     voice "audio/voice/01/YUK/06/YUI/yui030.ogg"
     show yui speaking
     yui "「……ダメ」"

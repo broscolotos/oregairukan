@@ -36,9 +36,10 @@ label ch02_iroha_01_hallway:
     voice "audio/voice/02/IR/01/HA/ha017.ogg"
     hachiman "It'll save energy, costs, it'll be a cakewalk... If they know we're saying things like that, the volunteer motivation will go into freefall and they might not want to help us anymore."
 
-    show iroha school_uniform mid_left annoyed
+    show iroha school_uniform mid_left happy
     with dissolve
-    show head iroha school_uniform face_left annoyed
+    show head iroha school_uniform face_left happy
+    $ kan_face_at(2.4, "iroha annoyed")
     voice "audio/voice/02/IR/01/IR/ir011.ogg"
     iroha "Oh, that's what you meant... And I already know that much! I know when to be real and when to put a mask on!"
 

@@ -16,6 +16,7 @@ label ch03_hiratsuka_02_ceremony:
     show iroha school_uniform mid_center happy at kan_ch01_stand(960) zorder 3
     with Dissolve(0.6)
     show head iroha school_uniform face_center happy
+    $ kan_face_at(2.1, "iroha vhappy")
     voice "audio/voice/03/SIZ/02/IR/ir000.ogg"
     show iroha speaking
     iroha "One more time... Hiratsuka-sensei, thank you for looking after us and thank you for everything!"

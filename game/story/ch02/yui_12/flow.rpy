@@ -146,7 +146,7 @@ label ch02_yui_12:
     scene ev yui_chocolate_gift d
     with dissolve
     voice "audio/voice/02/YUI/12/YUI/yui012.ogg"
-    yui "「……っ」"
+    yui "......!"
 
     scene bg sky evening
     with dissolve

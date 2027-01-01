@@ -124,7 +124,7 @@ label ch01_hiratsuka_05_restaurant:
     pause 0.2
     window auto show Dissolve(0.5)
     voice "audio/voice/01/SIZ/05/HA/ha010.ogg"
-    hachiman "「あー……。………………あー」"
+    hachiman "Ahh....... ..................Ahh."
 
     voice "audio/voice/01/SIZ/05/SIZ/siz009.ogg"
     hiratsuka "What's wrong, Hikigaya? You're all fidgety. Can't sit still, can you? Is the restaurant's atmosphere bugging you?"

@@ -27,8 +27,9 @@ label ch00_common_01_bedroom:
     voice "audio/voice/00/CMM/01/HA/ha001.ogg"
     hachiman "Sure. What's up, Komachi?"
 
-    show head komachi home face_center annoyed
-    show komachi mid_center annoyed with dissolve
+    show head komachi home face_center happy
+    show komachi mid_center happy with dissolve
+    $ kan_face_at(3.5, "komachi annoyed")
     voice "audio/voice/00/CMM/01/KO/ko001.ogg"
     komachi "I was wondering how your packing was going... And you've gotten nowhere with it. The movers are coming tomorrow, you know?"
 
@@ -68,8 +69,7 @@ label ch00_common_01_bedroom:
     voice "audio/voice/00/CMM/01/KO/ko005.ogg"
     komachi "I'm saying it for your sake, Onii-chan. You're gonna be living on your own from now on, so Komachi won't be there to look after you."
 
-    show head komachi home face_center happy
-    show komachi mid_center happy with dissolve
+    $ kan_face_at(10.1, "komachi happy")
     voice "audio/voice/00/CMM/01/KO/ko006.ogg"
     komachi "Besides, you seem like you'd think cooking is a drag and eat cup ramen all day... I'm worried about you, so I'll come visit from time to time. Ah, that was high in Komachi points!"
 
@@ -99,8 +99,9 @@ label ch00_common_01_bedroom:
     voice "audio/voice/00/CMM/01/HA/ha008.ogg"
     hachiman "Hm? Well, I wouldn't say reading... I was looking at the graduation album."
 
-    show head komachi home face_center pout
-    show komachi mid_center pout with dissolve
+    show head komachi home face_center surprised
+    show komachi mid_center surprised with dissolve
+    $ kan_face_at(5.8, "komachi pout")
     voice "audio/voice/00/CMM/01/KO/ko009.ogg"
     komachi "Eh? The same Onii-chan that once sulked and claimed that school was just a miniature of society!? *Sob* To think humanity finally blossomed in Onii-chan...!"
 

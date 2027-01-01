@@ -94,9 +94,10 @@ label ch02_iroha_02_student_council_room:
     hachiman "More importantly, get back to work. And hand me that."
 
     play sound "audio/sfx/interactions/se01_12_item_hand_over.ogg"
-    show iroha school_uniform mid_center annoyed
+    show iroha school_uniform mid_left annoyed
     with dissolve
-    show head iroha school_uniform face_center annoyed
+    show head iroha school_uniform face_left annoyed
+    $ kan_face_at(6.3, "iroha mid_center")
     voice "audio/voice/02/IR/02/IR/ir007.ogg"
     iroha "Can you not just casually ask me to get \"that\" even though we're not yet dating or have a trusting relationship? Here you go, but pour it yourself, okay?"
 
@@ -108,7 +109,7 @@ label ch02_iroha_02_student_council_room:
     with dissolve
     show head iroha school_uniform face_center surprised
     voice "audio/voice/02/IR/02/IR/ir008.ogg"
-    iroha "「あーー！」"
+    iroha "Ahhh!"
 
     stop sound
     hide head

@@ -44,9 +44,10 @@ label ch02_yui_03:
     voice "audio/voice/02/YUI/03/HA/ha000.ogg"
     hachiman "Right, let's have a look."
 
-    show yukino school_uniform mid_left vhappy
+    show yukino school_uniform mid_left pout
     with dissolve
-    show head yukino school_uniform face_left vhappy
+    show head yukino school_uniform face_left pout
+    $ kan_face_at(3.3, "yukino vhappy")
     voice "audio/voice/02/YUI/03/YUK/yuk002.ogg"
     yukino "Yes... Mhm, that's enough. It's done."
 

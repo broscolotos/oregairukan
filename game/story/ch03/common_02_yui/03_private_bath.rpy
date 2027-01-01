@@ -121,7 +121,7 @@ label ch03_common_02_yui_private_bath:
     scene ev onsen_yui_hachiman c
     with dissolve
     voice "audio/voice/03/CMM/02/YUISUB/YUI/yui041.ogg"
-    yui "「んしょ、んしょ……」"
+    yui "Nnsho, nnsho......"
 
     hachiman "(Oh, this is surprisingly not as bad as I thought... It feels nice actually. Like how a barber would wash your face. They can reach all the itchy places...)"
 

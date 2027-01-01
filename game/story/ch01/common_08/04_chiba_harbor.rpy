@@ -44,7 +44,7 @@ label ch01_common_08_chiba_harbor:
 
     hide head
     voice "audio/voice/01/CMM/08/HA/ha044.ogg"
-    hachiman "「……っ！」"
+    hachiman "......!"
 
     show iroha school_uniform mid_left vhappy
     with dissolve

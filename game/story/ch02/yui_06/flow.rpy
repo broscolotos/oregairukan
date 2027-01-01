@@ -196,6 +196,7 @@ label ch02_yui_06:
     hachiman "What... did you say? So the secret ingredient to that chocolate that gently melted in my mouth... wasn't your love, Komachi!?"
 
     show head komachi home face_left happy
+    $ kan_face_at(3.7, "komachi vhappy")
     voice "audio/voice/02/YUI/06/KO/ko017.ogg"
     show komachi speaking
     komachi "I {i}do{/i} put love in. I just do it after the oil. Oh, that was high in Komachi points."
@@ -205,9 +206,10 @@ label ch02_yui_06:
     voice "audio/voice/02/YUI/06/HA/ha015.ogg"
     hachiman "That's a line that ruins everything if you say it, but you just threw it in there, no exact tea spoon amount needed."
 
-    show komachi home mid_center happy
+    show komachi home mid_center unimpressed
     with dissolve
-    show head komachi home face_center happy
+    show head komachi home face_center unimpressed
+    $ kan_face_at(4.5, "komachi happy")
     voice "audio/voice/02/YUI/06/KO/ko018.ogg"
     komachi "You should be thankful I'm even putting in any (love)... Sorry, can you move, Onii-chan?"
 
@@ -344,9 +346,10 @@ label ch02_yui_06:
     voice "audio/voice/02/YUI/06/HA/ha025.ogg"
     hachiman "Yeah. I'll be negotiating with editorials to spread your word to the future generations. I'm leaving the chocolate to you."
 
-    show komachi home mid_left surprised
+    show komachi home mid_left sad
     with dissolve
-    show head komachi home face_left surprised
+    show head komachi home face_left sad
+    $ kan_face_at(1.5, "komachi surprised")
     voice "audio/voice/02/YUI/06/KO/ko031.ogg"
     komachi "Eh? That's fine and dandy, but... Wait, where are you going, Onii-chan!?"
 

@@ -79,6 +79,7 @@ label ch01_yukino_05:
     hachiman "「まぁ、ここらでちょっと休憩しようぜ。疲れ溜めたまま歩き回るより、1回休んだ方がその後、効率的に動ける」"
 
     show head yui coat face_center happy
+    $ kan_face_at(8.8, "yui mid_left")
     voice "audio/voice/01/YUK/05/YUI/yui004.ogg"
     show yui speaking
     yui "「はえ〜、それっぽい。確かにそんな気もするね。あ、じゃあどっかベンチ探そっか。ゆきのんもいい？」"

@@ -32,6 +32,7 @@ label ch01_common_07:
     show ebina school_uniform mid_center happy
     with dissolve
     show head ebina school_uniform face_center happy
+    $ kan_face_at(1.9, "ebina vhappy")
     voice "audio/voice/01/CMM/07/EB/eb000.ogg"
     show ebina speaking
     ebina "Right? So to know girls' pain, we should have the guys wear skirts, too! How about it!?"
@@ -142,6 +143,7 @@ label ch01_common_07:
     show tobe school_uniform mid_center vhappy
     with dissolve
     show head tobe school_uniform face_center vhappy
+    $ kan_face_at(3.3, "tobe happy")
     voice "audio/voice/01/CMM/07/TO/to005.ogg"
     show tobe speaking
     tobe "Really!? Come on, say so sooner! So, what is it?"
@@ -182,6 +184,7 @@ label ch01_common_07:
     show ebina school_uniform near_left vhappy
     with dissolve
     show head ebina school_uniform face_left vhappy
+    $ kan_face_at(12.3, "ebina worried")
     voice "audio/voice/01/CMM/07/EB/eb007.ogg"
     show ebina speaking
     ebina "Bump shoulders, backs and butts and get hotter and heavier each time they do, gradually growing more conscious of each other until...! Fufufufu, *slurp*"

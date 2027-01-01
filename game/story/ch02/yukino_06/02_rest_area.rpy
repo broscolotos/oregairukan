@@ -19,6 +19,7 @@ label ch02_yukino_06_rest_area:
     iroha "「うわっ、出た屁理屈……。単純に飽きてきただけでしょ、先輩は……」"
 
     show head yui school_uniform face_center pout
+    $ kan_face_at(10.2, "yui mid_left angry")
     voice "audio/voice/02/YUK/06/YUI/yui022.ogg"
     show yui speaking
     yui "「うーん……ま、まぁ仕事でもいろいろと動き回ったし、1回休憩するのもありなのかな。ゆきのんはどう思う？」"

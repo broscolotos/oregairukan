@@ -11,37 +11,38 @@ init -10 python:
     import bisect
     import json
 
-    # Cue times are 25 ms bins measured from the voice files, one json per scene.
-    # Every `lip_cues/*.json` file is loaded, so new scenes use cues as soon as their
-    # json exists. Scenes without one keep the fixed lip cycle as a fallback.
+    # The original game's lip sync: one fixed cycle that starts with the voice, shut while the
+    # voice is silent. The silent parts come from the voice files, one json per scene: the
+    # frames (1/60 s) where the mouth starts and stops moving. Every `lip_cues/*.json` file is
+    # loaded; a voice without cues runs the cycle to its end.
     KAN_VOICE_CUES = {}
     for _lip_path in sorted(renpy.list_files()):
         if not (_lip_path.startswith("lip_cues/") and _lip_path.endswith(".json")):
             continue
         with renpy.file(_lip_path) as _lip_file:
-            for name, cues in json.load(_lip_file).items():
-                KAN_VOICE_CUES[name] = ([point[0] for point in cues], [point[1] for point in cues])
+            KAN_VOICE_CUES.update(json.load(_lip_file))
     del _lip_path
-    KAN_LIP_HOLD = 0.1
-    KAN_LIP_CYCLE = (0, 1, 2, 1)
+    # (mouth, frames): 0 closed, 1 half open, 2 open. 154 frames, measured from gameplay footage.
+    KAN_LIP_CYCLE = tuple(mouth for mouth, frames in (
+        (2, 6), (1, 11), (2, 5), (1, 8), (2, 7), (1, 10), (2, 9), (1, 16), (0, 3), (1, 10),
+        (2, 4), (1, 8), (0, 3), (1, 11), (2, 6), (1, 8), (2, 6), (1, 8), (2, 4), (1, 11),
+    ) for _ in range(frames))
+    KAN_LIP_DELAY = 4  # frames the cycle starts after the voice
 
     def kan_lipflap(st, at, frames):
         playing = renpy.music.get_playing("voice")
         if playing is None:
             return frames[0], 0.05
 
+        pos = renpy.music.get_pos("voice")
+        if pos is None:  # Before playback starts, or when voice is muted.
+            return frames[0], 0.05
+        frame = int(max(0.0, pos) * 60)
         cues = KAN_VOICE_CUES.get(playing)
-        if cues is not None and kan_use_voice_cues:
-            pos = renpy.music.get_pos("voice")
-            if pos is None:  # Before playback starts, or when voice is muted.
-                return frames[0], 0.05
-            times, levels = cues
-            index = bisect.bisect_right(times, int(max(0.0, pos) * 40)) - 1
-            return frames[levels[max(0, index)]], 0.025
-
-        # Voices without a cue track keep the fixed loop.
-        n = int(st / KAN_LIP_HOLD)
-        return frames[KAN_LIP_CYCLE[n % len(KAN_LIP_CYCLE)]], (n + 1) * KAN_LIP_HOLD - st + 0.001
+        silent = cues is not None and kan_use_voice_cues and not bisect.bisect_right(cues, frame) % 2
+        if silent or frame < KAN_LIP_DELAY:
+            return frames[0], 1.0 / 60
+        return frames[KAN_LIP_CYCLE[(frame - KAN_LIP_DELAY) % len(KAN_LIP_CYCLE)]], 1.0 / 60
 
     def KanLips(closed, half, opened):
         # Only the scene sprite's speaking mouth; face-sized heads have no mouth frames.

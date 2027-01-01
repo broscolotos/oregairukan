@@ -311,6 +311,7 @@ label ch02_hiratsuka_04_infirmary:
     voice "audio/voice/02/SIZ/04/YUK/yuk012.ogg"
     yukino "Hikigaya-kun. As long as you don't tell us anything, we can't understand what's happening."
 
+    $ kan_face_at(6.5, "yukino mid_center stare")
     voice "audio/voice/02/SIZ/04/YUK/yuk013.ogg"
     show yukino speaking
     yukino "So I'll just speak the truth based on what I {i}do{/i} know. Hikigaya-kun. You'll fail."
@@ -318,9 +319,9 @@ label ch02_hiratsuka_04_infirmary:
 
     hide head
     voice "audio/voice/02/SIZ/04/HA/ha024.ogg"
-    hachiman "「……っ」"
+    hachiman "......!"
 
-    show head yukino school_uniform face_right stare
+    show head yukino school_uniform face_center stare
     voice "audio/voice/02/SIZ/04/YUK/yuk014.ogg"
     show yukino speaking
     yukino "Even if you continue to push your limits, things won't change for the better."

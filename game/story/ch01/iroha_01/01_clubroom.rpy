@@ -155,9 +155,10 @@ label ch01_iroha_01_clubroom:
     voice "audio/voice/01/IRO/01/IR/ir007.ogg"
     iroha "I won't, don't worry. I'll see you all this weekend, everyone."
 
-    show iroha school_uniform mid_center happy
+    show iroha school_uniform mid_left happy
     with dissolve
-    show head iroha school_uniform face_center happy
+    show head iroha school_uniform face_left happy
+    $ kan_face_at(2.6, "iroha mid_center")
     voice "audio/voice/01/IRO/01/IR/ir008.ogg"
     iroha "Now then, I'll get going-- Ah, right. Do you have a moment, senpai?"
 

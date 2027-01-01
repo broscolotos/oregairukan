@@ -78,9 +78,10 @@ label ch01_yui_05_plushie:
     voice "audio/voice/01/YUI/05/IR/ir007.ogg"
     iroha "Oh, they are?"
 
-    show iroha coat mid_center annoyed
+    show iroha coat mid_left happy
     with dissolve
-    show head iroha coat face_center annoyed
+    show head iroha coat face_left happy
+    $ kan_face_at(5.3, "iroha mid_center annoyed")
     voice "audio/voice/01/YUI/05/IR/ir008.ogg"
     iroha "So? What did you come here to look at that made you separate from them... Plushies? Eh, that's so wrong!"
 

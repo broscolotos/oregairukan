@@ -29,6 +29,7 @@ label ch03_iroha_02_school_road:
     show iroha school_uniform mid_center surprised
     with dissolve
     show head iroha school_uniform face_center surprised
+    $ kan_face_at(0.9, "iroha annoyed")
     voice "audio/voice/03/IR/02/IR/ir015.ogg"
     show iroha speaking
     iroha "Oh! Are you perhaps planning on taking me out at night in the city with the intention of taking a leaping bound in our relationship? That's going too fast for me, so could we take it step by step?"
@@ -41,6 +42,7 @@ label ch03_iroha_02_school_road:
     show iroha school_uniform mid_center sad
     with dissolve
     show head iroha school_uniform face_center sad
+    $ kan_face_at(2.9, "iroha happy")
     voice "audio/voice/03/IR/02/IR/ir016.ogg"
     show iroha speaking
     iroha "I don't think having no nerve is a good thing either... Well, I'm free. And I'm just joking. Thank you for inviting me. I'm looking forward to it."
@@ -183,7 +185,7 @@ label ch03_iroha_02_school_road:
 
     hide head
     voice "audio/voice/03/IR/02/HA/ha021.ogg"
-    hachiman "「……っ」"
+    hachiman "......!"
 
     show iroha school_uniform mid_right vhappy
     with dissolve

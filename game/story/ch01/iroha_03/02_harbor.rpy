@@ -16,7 +16,7 @@ label ch01_iroha_03_harbor:
 
     hide head
     voice "audio/voice/01/IRO/03/HA/ha010.ogg"
-    hachiman "「……へぇ」"
+    hachiman "......Ohh."
 
     scene bg shop_exterior day
     with dissolve
@@ -34,9 +34,10 @@ label ch01_iroha_03_harbor:
     voice "audio/voice/01/IRO/03/YUI/yui005.ogg"
     yui "Yeah, it looks so good! Nice, Iroha-chan!"
 
-    show iroha coat mid_left happy
+    show iroha coat mid_left vhappy
     with dissolve
-    show head iroha coat face_left happy
+    show head iroha coat face_left vhappy
+    $ kan_face_at(1.8, "iroha happy")
     voice "audio/voice/01/IRO/03/IR/ir007.ogg"
     iroha "Thank you! What do you think, senpai?"
 

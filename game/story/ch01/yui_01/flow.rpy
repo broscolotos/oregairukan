@@ -11,7 +11,7 @@ label ch01_yui_01:
     with dissolve
     show head yui school_uniform face_center vhappy
     voice "audio/voice/01/YUI/01/YUI/yui000.ogg"
-    yui "「ふんふふんふーん♪」"
+    yui "Hmm hm-hmm hm-hmm♪"
 
     hide head
     voice "audio/voice/01/YUI/01/HA/ha000.ogg"

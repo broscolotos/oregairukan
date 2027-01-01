@@ -20,7 +20,7 @@ label ch02_yui_05_hallway:
 
     hide head
     voice "audio/voice/02/YUI/05/HA/ha015.ogg"
-    hachiman "「ぶっ」"
+    hachiman "Pff!"
 
     voice "audio/voice/02/YUI/05/HA/ha016.ogg"
     hachiman "Can you not bring up weird stuff when I'm carrying something this heavy?"

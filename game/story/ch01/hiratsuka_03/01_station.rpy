@@ -26,9 +26,10 @@ label ch01_hiratsuka_03_station:
     voice "audio/voice/01/SIZ/03/HA/ha001.ogg"
     hachiman "It's alright. I'm an aspiring fulltime house-husband."
 
-    show hiratsuka home mid_center annoyed
+    show hiratsuka home mid_left pout
     with dissolve
-    show head hiratsuka home face_center annoyed
+    show head hiratsuka home face_left pout
+    $ kan_face_at(4.2, "hiratsuka mid_center annoyed")
     voice "audio/voice/01/SIZ/03/SIZ/siz002.ogg"
     hiratsuka "Always the same with you. Well, never mind that. By the way... Mhm."
 

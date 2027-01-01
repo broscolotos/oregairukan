@@ -388,7 +388,7 @@ label ch03_yui_01:
 
     hide head
     voice "audio/voice/03/YUI/01/HA/ha013.ogg"
-    hachiman "「……っ！」"
+    hachiman "......!"
 
     show head iroha school_uniform face_right annoyed
     voice "audio/voice/03/YUI/01/IR/ir011.ogg"

@@ -196,6 +196,7 @@ label ch01_yukino_07:
     yukino "「…………」"
 
     show head yui coat face_left happy
+    $ kan_face_at(6.4, "yui mid_center")
     voice "audio/voice/01/YUK/07/YUI/yui012.ogg"
     show yui speaking
     yui "「これ見て、ゆきのんも大喜びしてるだろうねー。って、ヒッキーとも話してたの！ ね？」"
@@ -363,6 +364,7 @@ label ch01_yukino_07:
     yumiko "「うん。身体温まるし、隼人が行くならあーしも行く」"
 
     show head ebina coat face_center happy
+    $ kan_face_at(6.7, "ebina worried")
     voice "audio/voice/01/YUK/07/EB/eb002.ogg"
     show ebina speaking
     ebina "「岩盤浴かぁ〜。じゃ、わたしも行こうかな。愚腐腐……、男ふたり、蒸された密室、何事も起きないはずがなく……」"
@@ -430,6 +432,7 @@ label ch01_yukino_07:
     show hayama winter_coat mid_center sad
     with dissolve
     show head hayama winter_coat face_center sad
+    $ kan_face_at(6.5, "hayama mid_right happy")
     voice "audio/voice/01/YUK/07/HY/hy007.ogg"
     show hayama speaking
     hayama "「普通にいるだろ……。そもそもメインはサウナじゃなくて岩盤浴なんだけどな……。あ、雪ノ下さんは？ どうする？」"
@@ -456,6 +459,7 @@ label ch01_yukino_07:
     show yui coat mid_left sad
     with dissolve
     show head yui coat face_left sad
+    $ kan_face_at(1.8, "yui happy")
     voice "audio/voice/01/YUK/07/YUI/yui018.ogg"
     show yui speaking
     yui "「そっか……。あ、やっぱあたしもやめとこっかな！ 確かになんか今日疲れたかもだし」"

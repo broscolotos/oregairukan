@@ -26,9 +26,10 @@ label ch01_common_02_station:
     hachiman "Oh."
 
     show keika hoodie_coat mid_center vhappy at kan_ch01_stand(1200) zorder 2
-    show saki coat mid_center annoyed at kan_ch01_stand(720) zorder 3
+    show saki coat mid_center pout at kan_ch01_stand(720) zorder 3
     with dissolve
-    show head saki coat face_center annoyed
+    show head saki coat face_center pout
+    $ kan_face_at(3.4, "saki annoyed")
     voice "audio/voice/01/CMM/02/SAK/sak000.ogg"
     saki "Kei-chan! I told you not to run off... Hikigaya?"
 

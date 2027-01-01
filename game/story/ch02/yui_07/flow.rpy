@@ -8,7 +8,7 @@ label ch02_yui_07:
     scene bg city_street day
     with Fade(0.5, 1.2, 0.5)
     voice "audio/voice/02/YUI/07/HA/ha000.ogg"
-    hachiman "「はっ、はっ、はっ……！」"
+    hachiman "Hah, hah, hah......!"
 
     stop ambient fadeout 0.5
     play music "audio/bgm/bgm29_service_club_awaits_requests_loop.ogg"
@@ -104,9 +104,10 @@ label ch02_yui_07:
     voice "audio/voice/02/YUI/07/HA/ha007.ogg"
     hachiman "No, not at all... I just got here."
 
-    show yui coat mid_center surprised
+    show yui coat mid_center happy
     with dissolve
-    show head yui coat face_center surprised
+    show head yui coat face_center happy
+    $ kan_face_at(3.7, "yui surprised")
     voice "audio/voice/02/YUI/07/YUI/yui005.ogg"
     yui "You did? That's good then... Wait, where's Yukinon?"
 

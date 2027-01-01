@@ -217,7 +217,7 @@ label ch01_yui_05_after:
     with dissolve
     show head yui coat face_center pout
     voice "audio/voice/01/YUI/05/YUI/yui038.ogg"
-    yui "「あぁ……えっと……」"
+    yui "Ahh...... umm......"
 
     hide head
     voice "audio/voice/01/YUI/05/HA/ha092.ogg"
@@ -316,9 +316,10 @@ label ch01_yui_05_after:
 
     "I don't know why it did. I tried thinking about it, but... I gave up. No matter how much logic I use to explain it, I can't arrive at a decent conclusion. So it's pointless."
 
-    show yui coat near_center vhappy at kan_ch01_stand(960) zorder 3
+    show yui coat near_center angry at kan_ch01_stand(960) zorder 3
     with dissolve
-    show head yui coat face_center vhappy
+    show head yui coat face_center angry
+    $ kan_face_at(2.1, "yui vhappy")
     voice "audio/voice/01/YUI/05/YUI/yui048.ogg"
     yui "...There!"
 
@@ -330,7 +331,7 @@ label ch01_yui_05_after:
 
     show head yui coat face_center vhappy
     voice "audio/voice/01/YUI/05/YUI/yui049.ogg"
-    yui "「えいっ、えいっ、えいえいえい」"
+    yui "Ei, ei, ei-ei-ei!"
 
     hide head
     hachiman "(Depressing, cute, pain in the ass, embarrassing...)"
@@ -434,9 +435,10 @@ label ch01_yui_05_after:
     voice "audio/voice/01/YUI/05/HA/ha106.ogg"
     hachiman "Sorry, I'll go look over there for a bit."
 
-    show yui coat mid_center happy
+    show yui coat mid_left pout
     with dissolve
-    show head yui coat face_center happy
+    show head yui coat face_left pout
+    $ kan_face_at(2.7, "yui mid_center happy")
     voice "audio/voice/01/YUI/05/YUI/yui056.ogg"
     yui "...Alright. Then see you later, Hikki!"
 

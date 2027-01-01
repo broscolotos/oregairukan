@@ -266,9 +266,10 @@ label ch02_yui_02_cooking_room:
     hachiman "I guess. Until Komachi got older, I was in charge of making food. More importantly, I'm aiming to be a househusband, so cooking is an essential skill."
 
     stop sound
-    show yui school_uniform mid_center happy
+    show yui school_uniform mid_right unimpressed
     with dissolve
-    show head yui school_uniform face_center happy
+    show head yui school_uniform face_right unimpressed
+    $ kan_face_at(3.9, "yui mid_center happy")
     voice "audio/voice/02/YUI/02/YUI/yui012.ogg"
     yui "You still haven't scraped that idea... Oh, Hikki. When you're done with that, can you help me mix mine?"
 
@@ -495,9 +496,10 @@ label ch02_yui_02_cooking_room:
     voice "audio/voice/02/YUI/02/YUK/yuk019.ogg"
     yukino "Your technique is better than before. If you follow the recipe, I think you'll definitely make something delicious. So... do your best."
 
-    show yui school_uniform mid_center vhappy
+    show yui school_uniform mid_center surprised
     with dissolve
-    show head yui school_uniform face_center vhappy
+    show head yui school_uniform face_center surprised
+    $ kan_face_at(2.1, "yui vhappy")
     voice "audio/voice/02/YUI/02/YUI/yui030.ogg"
     yui "Yukinon... Okay!"
 
@@ -522,6 +524,7 @@ label ch02_yui_02_cooking_room:
     show yui school_uniform mid_right happy
     with dissolve
     show head yui school_uniform face_right happy
+    $ kan_face_at(3.5, "yui pout")
     voice "audio/voice/02/YUI/02/YUI/yui032.ogg"
     show yui speaking
     yui "First we need the right amount... Wait? A table spoon... I can't see one. Hikki, a table spoon was five tea spoons, right?"

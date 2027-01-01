@@ -130,7 +130,7 @@ label ch01_hiratsuka_04_bowling:
     with Dissolve(0.25)
     window auto
     voice "audio/voice/01/SIZ/04/SIZ/siz033.ogg"
-    hiratsuka "「ふっ……！」"
+    hiratsuka "Hah......!"
 
     hachiman "(There she goes! The ball draws a big arc and... My word, it had too much spin! Down the gutter it goes!)"
 
@@ -140,7 +140,7 @@ label ch01_hiratsuka_04_bowling:
     with Dissolve(0.25)
     window auto
     voice "audio/voice/01/SIZ/04/SIZ/siz034.ogg"
-    hiratsuka "「くっ……」"
+    hiratsuka "Kh......"
 
     voice "audio/voice/01/SIZ/04/SIZ/siz035a.ogg"
     hiratsuka "The pin is still there... The pin... by itself... it's still there..."

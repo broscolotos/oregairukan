@@ -135,6 +135,7 @@ label ch01_yui_02:
     hachiman "Yeah... sure, that's fine. Did you want me to buy you something in particular?"
 
     show head komachi home face_left happy
+    $ kan_face_at(8.1, "komachi vhappy")
     voice "audio/voice/01/YUI/02/KO/ko012.ogg"
     show komachi speaking
     komachi "Um... it'd be nice if it wasn't something too weird. If it's from Onii-chan, Komachi is happy with anything. Ah, that was high in. Komachi points!"

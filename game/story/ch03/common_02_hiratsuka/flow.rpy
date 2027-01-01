@@ -259,9 +259,10 @@ label ch03_common_02_hiratsuka:
     voice "audio/voice/03/CMM/02/SIZSUB/IR/ir012.ogg"
     iroha "Wow, people in their 30s are such a drag."
 
-    show yui school_uniform mid_center happy
+    show yui school_uniform mid_center surprised
     with dissolve
-    show head yui school_uniform face_center happy
+    show head yui school_uniform face_center surprised
+    $ kan_face_at(3.2, "yui happy")
     voice "audio/voice/03/CMM/02/SIZSUB/YUI/yui009.ogg"
     yui "Iroha-chan, watch the phrasing! Say, sensei's beautiful, so I'm sure she can marry whenever she feels like it! Right, sensei!?"
 

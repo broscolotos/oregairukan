@@ -27,9 +27,10 @@ label ch02_iroha_02_gymnasium:
 
     hide iroha
     hide yukino
-    show yui school_uniform mid_right surprised at kan_ch01_stand(960) zorder 3
+    show yui school_uniform mid_right vhappy at kan_ch01_stand(960) zorder 3
     with dissolve
-    show head yui school_uniform face_right surprised
+    show head yui school_uniform face_right vhappy
+    $ kan_face_at(4.5, "yui surprised")
     voice "audio/voice/02/IR/02/YUI/yui000.ogg"
     yui "Hikki, Iroha-chan, yahallo! Yikes, Hikki, what's with the death stare!?"
 
@@ -476,7 +477,7 @@ label ch02_iroha_02_gymnasium:
     "Shiny drops fell from her eyes."
 
     voice "audio/voice/02/IR/02/HA/ha102.ogg"
-    hachiman "「…………っ」"
+    hachiman "............!"
 
     voice "audio/voice/02/IR/02/YUI/yui016.ogg"
     yui "Iroha-chan!?"
@@ -555,7 +556,7 @@ label ch02_iroha_02_gymnasium:
 
     hide head
     voice "audio/voice/02/IR/02/HA/ha106.ogg"
-    hachiman "「…………っ」"
+    hachiman "............!"
 
     "Yukinoshita was only implying that we're work partners."
 

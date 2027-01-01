@@ -76,7 +76,7 @@ label ch02_yui_08_cafe:
     hachiman "It's pointless... You've let the fun get to you, so even if you try to be serious, it's not really convincing..."
 
     voice "audio/voice/02/YUI/08/YUI/yui011.ogg"
-    yui "「うぅっ」"
+    yui "Uuh!"
 
     voice "audio/voice/02/YUI/08/HA/ha011.ogg"
     hachiman "Well, let's forget about work for a while and eat."
@@ -88,10 +88,10 @@ label ch02_yui_08_cafe:
     scene ev yui_cafe d
     with dissolve
     voice "audio/voice/02/YUI/08/YUI/yui013.ogg"
-    yui "「あっ……」"
+    yui "Ah......"
 
     voice "audio/voice/02/YUI/08/HA/ha012.ogg"
-    hachiman "「……ん」"
+    hachiman "......Mm."
 
     stop sound
     voice "audio/voice/02/YUI/08/YUI/yui014.ogg"

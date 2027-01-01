@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Emit 25 ms mouth cues for the voice files used by a Ren'Py scene.
+"""Emit mouth cues for the voice files used by a Ren'Py scene.
 
     python3 extras/scripts/kan_lip_cues.py game/story/ch00/common_01 \
         > game/lip_cues/ch00_common_01.json
 
-The argument is a scene file or a scene folder (every .rpy inside). Requires ffmpeg. Audio files are only read; output is JSON on stdout. Mouth levels:
-0 closed, 1 half-open, 2 open. The mouth follows loudness rises and dips, not phonemes.
+The argument is a scene file or a scene folder (every .rpy inside). Requires ffmpeg. Audio files are only read; output is JSON on stdout: per voice file, the 1/60 s frames at
+which the mouth starts and stops moving. The mouth shapes themselves are one fixed cycle, KAN_LIP_CYCLE in
+game/kan_sprites.rpy, as in the original game.
 """
 
 import array
@@ -17,16 +18,18 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-SAMPLE_RATE = 8000
-SAMPLES_PER_CUE = 200  # 25 ms, matches the lookup in game/kan_sprites.rpy
-MIN_HOLD = 4           # cues a mouth shape lasts at least (100 ms)
-MAX_OPEN = 4           # cues the mouth may stay fully open on one syllable (100 ms)
-DIP = 0.75             # loudness under this share of the last peak ends a syllable
-RISE = 1.25            # loudness over this multiple of the last low point starts one
+SAMPLE_RATE = 12000
+SAMPLES_PER_FRAME = 200  # 1/60 s, matches the lookup in game/kan_sprites.rpy
+# Fitted to the original game's mouths in gameplay footage.
+SILENCE = 0.12           # silent: under this share of the clip's loud level (90th percentile)
+LEAD = 8                 # frames the mouth starts ahead of a sound
+TRAIL = 2                # frames it keeps moving after one
+MIN_PAUSE = 9            # shorter pauses do not close it
 VOICE = re.compile(r'^\s*voice "(audio/voice/[^"]+\.ogg)"\s*$', re.M)
 
 
 def mouth_cues(path):
+    """[start, stop, start, stop, ...]: the frames between which the mouth moves."""
     pcm = subprocess.run(
         ['ffmpeg', '-nostdin', '-v', 'error', '-i', str(path),
          '-ac', '1', '-ar', str(SAMPLE_RATE), '-f', 's16le', '-'],
@@ -36,50 +39,25 @@ def mouth_cues(path):
     samples.frombytes(pcm)
     if sys.byteorder != 'little':
         samples.byteswap()
-    energy = [math.sqrt(sum(v * v for v in samples[i:i + SAMPLES_PER_CUE]) /
-                        min(SAMPLES_PER_CUE, len(samples) - i)) / 32768
-              for i in range(0, len(samples), SAMPLES_PER_CUE)]
-    if not energy:
-        return [[0, 0]]
+    half = SAMPLES_PER_FRAME // 2
+    power = [sum(v * v for v in samples[i:i + half]) for i in range(0, len(samples), half)]
+    frames = (len(samples) + SAMPLES_PER_FRAME - 1) // SAMPLES_PER_FRAME
+    # Loudness over two frames, centred on each one.
+    loudness = [math.sqrt(sum(power[max(0, 2 * i - 1):2 * i + 3]) / (2 * SAMPLES_PER_FRAME)) for i in range(frames)]
+    if not loudness:
+        return []
+    threshold = sorted(loudness)[int((frames - 1) * 0.9)] * SILENCE
 
-    # Smooth across adjacent windows. Per-clip 90th percentile adapts to recording level;
-    # absolute floors keep codec noise from opening the mouth during pauses.
-    smooth = [(energy[max(0, i - 1)] + 2 * x + energy[min(len(energy) - 1, i + 1)]) / 4
-              for i, x in enumerate(energy)]
-    reference = sorted(smooth)[int((len(smooth) - 1) * 0.9)]
-    quiet = max(0.012, reference * 0.18)
-    loud = max(0.055, reference * 0.65)
-    cues = [[0, 0]]
-    rising, peak, valley = True, 0.0, 0.0
-    changed = -MIN_HOLD
-    loud_run = 0
-    for i, value in enumerate(smooth):
-        # Speech rarely drops to silence between syllables, so follow relative dips too.
-        new_syllable = False
-        if rising:
-            peak = max(peak, value)
-            if value < peak * DIP:
-                rising, valley = False, value
+    spans = []
+    for i, value in enumerate(loudness):
+        if value <= threshold:
+            continue
+        start, stop = max(0, i - LEAD), min(frames, max(0, i + TRAIL + 1))
+        if spans and start - spans[-1] < MIN_PAUSE:
+            spans[-1] = max(spans[-1], stop)
         else:
-            valley = min(valley, value)
-            if value > valley * RISE:
-                rising, peak, new_syllable = True, value, True
-        loud_run = 0 if new_syllable or value < loud else loud_run + 1
-        if value < quiet:
-            level = 0
-        elif value >= loud:
-            level = 2 if rising and loud_run <= MAX_OPEN else 1
-        else:
-            level = 1 if rising else 0
-        if level != cues[-1][1] and i - changed >= MIN_HOLD:
-            changed = i
-            if cues[-1][0] == i:
-                cues[-1][1] = level
-            else:
-                cues.append([i, level])
-    if cues[-1][1]:
-        cues.append([len(smooth), 0])
-    return cues
+            spans += [start, stop]
+    return spans
 
 
 def scene_cues(scene):

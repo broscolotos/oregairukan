@@ -111,7 +111,7 @@ label ch02_yui_08_plaza:
     scene ev yui_valentine d
     with dissolve
     voice "audio/voice/02/YUI/08/YUI/yui076.ogg"
-    yui "「……っ」"
+    yui "......!"
 
     voice "audio/voice/02/YUI/08/HA/ha071.ogg"
     hachiman "Yuigahama, I get what you're saying. I even know that you're right about this."

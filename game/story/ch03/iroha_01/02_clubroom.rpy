@@ -87,6 +87,7 @@ label ch03_iroha_01_clubroom:
     show iroha school_uniform mid_right happy at kan_ch01_stand(960) zorder 3
     with dissolve
     show head iroha school_uniform face_right happy
+    $ kan_face_at(4.4, "iroha vhappy")
     voice "audio/voice/03/IR/01/IR/ir000.ogg"
     show iroha speaking
     iroha "Eh? You're far from being ripped to shreds. It's alright senpai, you're tough, so you still have a ways to go. This is the time for enduring. Fight o~n!"
@@ -621,6 +622,7 @@ label ch03_iroha_01_clubroom:
     yui "Well, there's that, but the point is, we love both Hikki and Iroha-chan. I don't think that will change."
 
     show head komachi sobu_uniform face_center surprised
+    $ kan_face_at(1.5, "komachi vhappy")
     voice "audio/voice/03/IR/01/KO/ko030.ogg"
     show komachi speaking
     komachi "...You two are wonderful! This is exactly why you're Komachi's official onee-chans!"

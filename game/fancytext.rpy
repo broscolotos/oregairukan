@@ -399,6 +399,8 @@ python early:
                 if redraw is not None:
                     renpy.display.render.redraw(self, redraw)
                 else:
+                    # Ren'Py calls slow_done (and shows the ctc) only once slow is off.
+                    self.slow = False
                     renpy.display.interface.timeout(0)
             
             elif self.always_effect:

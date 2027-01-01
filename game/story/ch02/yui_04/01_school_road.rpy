@@ -11,6 +11,7 @@ label ch02_yui_04_school_road:
     show yui school_uniform mid_left vhappy
     with dissolve
     show head yui school_uniform face_left vhappy
+    $ kan_face_at(3.2, "yui happy")
     voice "audio/voice/02/YUI/04/YUI/yui000.ogg"
     show yui speaking
     yui "Ehehe... That was just me following the recipe though."
@@ -22,7 +23,7 @@ label ch02_yui_04_school_road:
     voice "audio/voice/02/YUI/04/YUK/yuk000.ogg"
     yukino "Being able to follow a recipe is plenty of progress. It was really good."
 
-    show head yui school_uniform face_left vhappy
+    show head yui school_uniform face_left happy
     voice "audio/voice/02/YUI/04/YUI/yui001.ogg"
     yui "T-Thanks. I feel confident when I hear you say that."
 

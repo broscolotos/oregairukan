@@ -180,6 +180,7 @@ label ch03_hiratsuka_03_station:
     show hiratsuka coat mid_left happy
     with dissolve
     show head hiratsuka coat face_left happy at kan_head_position, Transform(matrixcolor=TintMatrix("#c6cdd0"))
+    $ kan_face_at(5.0, "hiratsuka surprised")
     voice "audio/voice/03/SIZ/03/SIZ/siz028.ogg"
     show hiratsuka speaking
     hiratsuka "I'm just joking. Well, I guess I should get serious soon and... what?"
@@ -189,7 +190,7 @@ label ch03_hiratsuka_03_station:
     voice "audio/voice/03/SIZ/03/HA/ha029.ogg"
     hachiman "Like I said, I'm totally opting in as candidate groom. If you're okay with me that is, sensei."
 
-    show head hiratsuka coat face_left happy at kan_head_position, Transform(matrixcolor=TintMatrix("#c6cdd0"))
+    show head hiratsuka coat face_left surprised at kan_head_position, Transform(matrixcolor=TintMatrix("#c6cdd0"))
     voice "audio/voice/03/SIZ/03/SIZ/siz029.ogg"
     show hiratsuka speaking
     hiratsuka "Eh!?"
@@ -203,7 +204,7 @@ label ch03_hiratsuka_03_station:
     with dissolve
     show head hiratsuka coat face_center surprised at kan_head_position, Transform(matrixcolor=TintMatrix("#c6cdd0"))
     voice "audio/voice/03/SIZ/03/SIZ/siz030.ogg"
-    hiratsuka "「ふぁっ！？！？」"
+    hiratsuka "Fwah!?!?"
 
     hide head
     voice "audio/voice/03/SIZ/03/HA/ha031.ogg"
@@ -211,7 +212,7 @@ label ch03_hiratsuka_03_station:
 
     show head hiratsuka coat face_center surprised at kan_head_position, Transform(matrixcolor=TintMatrix("#c6cdd0"))
     voice "audio/voice/03/SIZ/03/SIZ/siz031.ogg"
-    hiratsuka "「ふ、ふぇぇ〜…………」"
+    hiratsuka "Wh-Whaaa~............"
 
     show hiratsuka coat mid_center blush
     with dissolve

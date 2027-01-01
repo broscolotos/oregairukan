@@ -118,6 +118,7 @@ label ch02_iroha_05_festival:
     show haruno coat mid_center happy
     with dissolve
     show head haruno coat face_center happy
+    $ kan_face_at(2.0, "haruno angry")
     voice "audio/voice/02/IR/05/HAR/har002.ogg"
     show haruno speaking
     haruno "Who're you talking about? Hikigaya-kun, you shouldn't embarrass Yukino-chan."
@@ -127,6 +128,8 @@ label ch02_iroha_05_festival:
     voice "audio/voice/02/IR/05/HA/ha002.ogg"
     hachiman "I haven't said anything... She's talking about you."
 
+    show haruno coat mid_center happy
+    with dissolve
     show head haruno coat face_center happy
     voice "audio/voice/02/IR/05/HAR/har003.ogg"
     haruno "And you just brush me off like that. You're a boy, so you would've been a lot cuter if you showed some kind of excitement for today."
@@ -390,6 +393,7 @@ label ch02_iroha_05_festival:
     show haruno coat mid_left happy
     with dissolve
     show head haruno coat face_left happy
+    $ kan_face_at(3.0, "haruno near_left vhappy")
     voice "audio/voice/02/IR/05/HAR/har018.ogg"
     show haruno speaking
     haruno "Oh, you've said it now. You little punk~"
@@ -568,6 +572,7 @@ label ch02_iroha_05_festival:
     show yui school_uniform mid_center vhappy
     with dissolve
     show head yui school_uniform face_center vhappy
+    $ kan_face_at(3.1, "yui happy")
     voice "audio/voice/02/IR/05/YUI/yui024.ogg"
     show yui speaking
     yui "Ahaha, maybe. But, that's why, I think? That I can't leave her alone."

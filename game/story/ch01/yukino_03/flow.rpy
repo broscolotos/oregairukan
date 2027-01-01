@@ -125,6 +125,7 @@ label ch01_yukino_03:
     show hayama winter_coat mid_center relieved at kan_ch01_stand(960) zorder 3
     with dissolve
     show head hayama winter_coat face_center relieved
+    $ kan_face_at(6.9, "hayama mid_right sad")
     voice "audio/voice/01/YUK/03/HY/hy001.ogg"
     show hayama speaking
     hayama "「悪い、比企谷。君の邪魔する気はないんだが、話が盛り上がっちゃってな……。まぁ、ご覧の通りだ」"
@@ -160,6 +161,7 @@ label ch01_yukino_03:
     show yumiko coat far_left unimpressed at kan_ch01_stand(960) zorder 3
     with dissolve
     show head yumiko coat face_left unimpressed
+    $ kan_face_at(3.3, "yumiko far_center angry")
     voice "audio/voice/01/YUK/03/MIU/mxu001.ogg"
     show yumiko speaking
     yumiko "「海老名、鼻血。つか擬態しろし。あと、戸部。るっさい」"
@@ -343,6 +345,7 @@ label ch01_yukino_03:
     show iroha coat far_center surprised
     with dissolve
     show head iroha coat face_center surprised
+    $ kan_face_at(2.2, "iroha vhappy")
     voice "audio/voice/01/YUK/03/IR/ir009.ogg"
     show iroha speaking
     iroha "「え……いいんですか！？ 行きます行きます！ 行きたいですー！」"
@@ -372,6 +375,7 @@ label ch01_yukino_03:
     yui "「…………。そっか。うん、優美子、ありがと」"
 
     show head iroha coat face_left annoyed
+    $ kan_face_at(1.8, "iroha far_center vhappy")
     voice "audio/voice/01/YUK/03/IR/ir010.ogg"
     show iroha speaking
     iroha "「《これ》ってなんですか……。まぁでもやったー！ ぜひぜひ葉山先輩たちとご一緒させてくださーい！」"

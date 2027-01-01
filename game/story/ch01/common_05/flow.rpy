@@ -335,9 +335,10 @@ label ch01_common_05:
     hachiman "(But Onii-chan won't approve of marriage! I won't give the cutest little sister in the world to just anyone! Ever!)"
 
     scene bg hikigaya_kitchen night
-    show komachi home mid_left surprised at kan_ch01_stand(960) zorder 3
+    show komachi home mid_left happy at kan_ch01_stand(960) zorder 3
     with dissolve
-    show head komachi home face_left surprised
+    show head komachi home face_left happy
+    $ kan_face_at(3.1, "komachi surprised")
     voice "audio/voice/01/CMM/05/KO/ko014.ogg"
     komachi "So? Who was it? Oh! Was it Yukino-san? Or maybe Yui-san!?"
 

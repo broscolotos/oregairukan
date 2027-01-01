@@ -113,9 +113,10 @@ label ch02_iroha_01_clubroom:
     hide saki
     hide yui
     hide saika
-    show iroha school_uniform mid_right vhappy at kan_ch01_stand(960) zorder 3
+    show iroha school_uniform mid_right happy at kan_ch01_stand(960) zorder 3
     with dissolve
-    show head iroha school_uniform face_right vhappy
+    show head iroha school_uniform face_right happy
+    $ kan_face_at(1.8, "iroha vhappy")
     voice "audio/voice/02/IR/01/IR/ir003.ogg"
     iroha "Then it's decided. We did it, senpai!"
 

@@ -353,7 +353,7 @@ label ch01_common_01_clubroom:
     with dissolve
     show head yui school_uniform face_center unimpressed
     voice "audio/voice/01/CMM/01/YUI/yui014.ogg"
-    yui "「うぅ〜……」"
+    yui "Uuu~......"
 
     scene bg clubroom evening at kan_cam(1.5, 13.33, 113.3)
     show hiratsuka home mid_center happy at kan_ch01_stand(960) zorder 3

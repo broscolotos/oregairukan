@@ -5,6 +5,7 @@ label ch02_yukino_05:
     show yui school_uniform mid_right vhappy at kan_ch01_stand(960) zorder 3
     with dissolve
     show head yui school_uniform face_right vhappy
+    $ kan_face_at(4.0, "yui mid_center happy")
     voice "audio/voice/02/YUK/05/YUI/yui000.ogg"
     show yui speaking
     yui "「んーっ、今日の作業はおしまい！ ヒッキーはどう？」"
@@ -14,7 +15,7 @@ label ch02_yukino_05:
     voice "audio/voice/02/YUK/05/HA/ha000.ogg"
     hachiman "「ん？ ……あぁ、今ちょうど終わったところだ」"
 
-    show head yui school_uniform face_right vhappy
+    show head yui school_uniform face_center happy
     voice "audio/voice/02/YUK/05/YUI/yui001.ogg"
     show yui speaking
     yui "「そっか。お疲れさま。最近はすぐに終わっちゃうね」"
@@ -24,7 +25,8 @@ label ch02_yukino_05:
     voice "audio/voice/02/YUK/05/HA/ha001.ogg"
     hachiman "「まぁ、早めに動けるところは早めに動いたからな……。この進捗なら、明日には事前準備まで全部終われそうだ」"
 
-    show head yui school_uniform face_right vhappy
+    show head yui school_uniform face_center happy
+    $ kan_face_at(2.2, "yui pout")
     voice "audio/voice/02/YUK/05/YUI/yui002.ogg"
     show yui speaking
     yui "「……そっか。……でも、なんかスムーズにいくと、逆にめっちゃ不安なんだけど」"
@@ -34,7 +36,7 @@ label ch02_yukino_05:
     voice "audio/voice/02/YUK/05/HA/ha002.ogg"
     hachiman "「やるべきことはあらかじめリストアップしたし、大丈夫だろ」"
 
-    show head yui school_uniform face_right vhappy
+    show head yui school_uniform face_center pout
     voice "audio/voice/02/YUK/05/YUI/yui003.ogg"
     show yui speaking
     yui "「ならいいんだけど。ほら、あたしたちっていつも直前にドタバタすることが多いじゃん？ だからなんか落ち着かないっていうか……」"

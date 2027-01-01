@@ -2,9 +2,10 @@ label ch02_yui_11:
     window auto hide
     play music "audio/bgm/bgm42_miracles_are_rare_loop.ogg"
     scene bg event_stage day
-    show yui school_uniform mid_center happy at kan_ch01_stand(960) zorder 3
+    show yui school_uniform mid_center vhappy at kan_ch01_stand(960) zorder 3
     with dissolve
-    show head yui school_uniform face_center happy
+    show head yui school_uniform face_center vhappy
+    $ kan_face_at(6.9, "yui happy")
     voice "audio/voice/02/YUI/11/YUK/yui000.ogg"
     yui "Yukinon, thank you... Really, thank you! I'll... go now!"
 

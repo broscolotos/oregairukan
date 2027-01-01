@@ -20,6 +20,7 @@ label ch02_hiratsuka_01:
     show yui school_uniform mid_center happy
     with dissolve
     show head yui school_uniform face_center happy
+    $ kan_face_at(2.9, "yui mid_right unimpressed")
     voice "audio/voice/02/SIZ/01/YUI/yui001.ogg"
     show yui speaking
     yui "Oh, really? Wait, it's not like I wanted to know what that word means! I was asking what exactly we'll be doing!"
@@ -237,6 +238,7 @@ label ch02_hiratsuka_01:
     show head saika athletic face_center unimpressed
     pause 0.9
     window auto show Dissolve(0.4)
+    $ kan_face_at(1.4, "saika happy")
     voice "audio/voice/02/SIZ/01/SAI/sai002.ogg"
     show saika speaking
     saika "Haha... I think it sounds good too."

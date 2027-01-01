@@ -71,6 +71,7 @@ label ch03_yukino_02:
     show yukino school_uniform near_right surprised
     with dissolve
     show head yukino school_uniform face_right surprised
+    $ kan_face_at(1.6, "yukino near_center avoid")
     voice "audio/voice/03/YUK/02/YUK/yuk005.ogg"
     show yukino speaking
     yukino "「……っ！ ……そ、そう」"
@@ -223,6 +224,7 @@ label ch03_yukino_02:
     hachiman "「元々、俺は負けてばっかの人生だからな。黒星だけですでにプラネタリウムができるレベル。今さら星ひとつ増えたところで、なんの問題もない」"
 
     show head yukino school_uniform face_right surprised
+    $ kan_face_at(1.8, "yukino vhappy")
     voice "audio/voice/03/YUK/02/YUK/yuk021.ogg"
     show yukino speaking
     yukino "「…………。……ふふっ」"

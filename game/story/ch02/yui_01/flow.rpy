@@ -212,9 +212,10 @@ label ch02_yui_01:
     voice "audio/voice/02/YUI/01/HA/ha012.ogg"
     hachiman "Well, she's been doing her best cooking recently, so I think it'll be fine if we don't do any weird stuff. I get she wants to do something nice since an opportunity like this doesn't come around often."
 
-    show yui school_uniform mid_center happy
+    show yui school_uniform mid_center vhappy
     with dissolve
-    show head yui school_uniform face_center happy
+    show head yui school_uniform face_center vhappy
+    $ kan_face_at(3.4, "yui happy")
     voice "audio/voice/02/YUI/01/YUI/yui016.ogg"
     yui "H-Hikki...! Yeah! I'll do my best and make delicious chocolate!"
 
@@ -288,6 +289,7 @@ label ch02_yui_01:
     show yui school_uniform mid_center vhappy
     with dissolve
     show head yui school_uniform face_center vhappy
+    $ kan_face_at(2.5, "yui happy")
     voice "audio/voice/02/YUI/01/YUI/yui019.ogg"
     show yui speaking
     yui "A-Ahaha... I-I see... Then that's fine..."

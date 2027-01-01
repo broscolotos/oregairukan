@@ -50,7 +50,7 @@ label ch01_hiratsuka_01:
     with dissolve
     show head hiratsuka school_uniform face_center surprised
     voice "audio/voice/01/SIZ/01/SIZ/siz004.ogg"
-    hiratsuka "「ぐはぁっ！」"
+    hiratsuka "Guhaah!"
 
     show head yui school_uniform face_center surprised
     voice "audio/voice/01/SIZ/01/YUI/yui001.ogg"

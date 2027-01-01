@@ -22,9 +22,10 @@ label ch03_yui_02_school_road:
     voice "audio/voice/03/YUI/02/HA/ha008.ogg"
     hachiman "Eh? Why bring this up suddenly... I mean, I can't really wear it all that much..."
 
-    show yui school_uniform mid_center frown
+    show yui school_uniform mid_center surprised
     with dissolve
-    show head yui school_uniform face_center frown
+    show head yui school_uniform face_center surprised
+    $ kan_face_at(4.2, "yui frown")
     voice "audio/voice/03/YUI/02/YUI/yui011.ogg"
     yui "Eh!? But it's a pair of rings for couples! And I wear it all the time!"
 

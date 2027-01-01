@@ -129,6 +129,10 @@ screen say(who, what):
             use say_button("skip", Skip())
             use say_button("read", ShowMenu("history"))
 
+    for seconds, name in kan_face_cues:
+        timer seconds action Function(kan_face_change, name)
+        timer seconds + KAN_FACE_FADE action Function(kan_face_change_head, name)
+
 screen say_button(name, action):
     imagebutton:
         idle "gui/mes/%s.png" % name
@@ -708,7 +712,8 @@ screen ctc(arg=None):
 
     zorder 100
 
-    add "ctc_blink" xalign 0.92 yalign 0.97
+    ## Left of the READ button, where the original draws it.
+    add "ctc_blink" pos (1738, 1009)
 
 ## About screen ################################################################
 ##

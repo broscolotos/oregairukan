@@ -10,7 +10,7 @@ label ch02_hiratsuka_06:
     hachiman "(The people that came to the festival also seem pretty satisfied. There's no need to worry anymore.)"
 
     voice "audio/voice/02/SIZ/06/HA/ha000.ogg"
-    hachiman "「ふ、ぁぁ……」"
+    hachiman "Fu, aaah......"
 
     hachiman "(I somehow feel really tired now that there's this weight off my shoulders. I think I'll just relax on a bench somewhere...)"
 
@@ -86,6 +86,7 @@ label ch02_hiratsuka_06:
     show hiratsuka school_uniform mid_left vhappy
     with dissolve
     show head hiratsuka school_uniform face_left vhappy
+    $ kan_face_at(1.8, "hiratsuka happy")
     voice "audio/voice/02/SIZ/06/SIZ/siz007.ogg"
     show hiratsuka speaking
     hiratsuka "I see. Because you were together..."

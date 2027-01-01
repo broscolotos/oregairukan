@@ -33,7 +33,7 @@ label ch03_iroha_03:
     scene bg apartment_bedroom day at kan_cam(2, 940, 200)
     with dissolve
     voice "audio/voice/03/IR/03/HA/ha001.ogg"
-    hachiman "「……んぁ」"
+    hachiman "......Nnah."
 
     voice "audio/voice/03/IR/03/HA/ha002.ogg"
     hachiman "Damn, I overslept... It's already past noon."
@@ -41,7 +41,7 @@ label ch03_iroha_03:
     hachiman "(I stayed up all night writing a report. Wasn't liberal art students' life all about social circles and parties? I wouldn't actually know since I haven't been invited to any, nor do I feel like going.)"
 
     play sound "audio/sfx/doors/se04_300_doorbell_ring.ogg"
-    hachiman "（ん……）"
+    hachiman "(Mm......)"
 
     play sound "audio/sfx/doors/se04_301_doorbell_spam.ogg"
     voice "audio/voice/03/IR/03/HA/ha003.ogg"

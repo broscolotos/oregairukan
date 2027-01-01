@@ -137,7 +137,7 @@ label ch02_iroha_03_rooftop:
 
     hide head
     voice "audio/voice/02/IR/03/HA/ha016.ogg"
-    hachiman "「…………っ」"
+    hachiman "............!"
 
     show iroha school_uniform mid_center happy
     with dissolve

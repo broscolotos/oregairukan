@@ -95,7 +95,7 @@ label ch01_yui_05_candy:
 
     show head hayama winter_coat face_right happy
     voice "audio/voice/01/YUI/05/HY/hy009.ogg"
-    hayama "「そうか」"
+    hayama "I see."
 
     hide head
     voice "audio/voice/01/YUI/05/HA/ha070.ogg"

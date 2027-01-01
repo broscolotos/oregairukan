@@ -28,6 +28,7 @@ label ch02_hiratsuka_02_school_entrance:
     show haruno coat mid_left happy
     with dissolve
     show head haruno coat face_left happy
+    $ kan_face_at(3.0, "haruno vhappy")
     voice "audio/voice/02/SIZ/02/HAR/har002.ogg"
     show haruno speaking
     haruno "If you're not satisfied with that, how about a spouse? Nice, Hikigaya-kun! Your dream of becoming a stay-at-home husband is coming true!"
@@ -117,6 +118,7 @@ label ch02_hiratsuka_02_school_entrance:
     show haruno coat mid_center sly
     with dissolve
     show head haruno coat face_center sly
+    $ kan_face_at(2.5, "haruno happy")
     voice "audio/voice/02/SIZ/02/HAR/har011.ogg"
     show haruno speaking
     haruno "What a nasty dream... But that's a shame. I know a few of the higher ups from these companies and they all seem to have a pretty high opinion of you."

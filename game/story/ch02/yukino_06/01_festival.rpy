@@ -302,6 +302,7 @@ label ch02_yukino_06_festival:
     show yui school_uniform mid_center frown
     with dissolve
     show head yui school_uniform face_center frown
+    $ kan_face_at(2.2, "yui happy")
     voice "audio/voice/02/YUK/06/YUI/yui019.ogg"
     show yui speaking
     yui "「行ーくーの！ ほらほら、どこ行く？」"

@@ -142,6 +142,7 @@ label ch01_iroha_03_salon:
     show hiratsuka coat mid_left happy at kan_ch01_stand(960) zorder 3
     with dissolve
     show head hiratsuka coat face_left happy
+    $ kan_face_at(2.0, "hiratsuka surprised")
     voice "audio/voice/01/IRO/03/SIZ/siz000.ogg"
     show hiratsuka speaking
     hiratsuka "No, I'm sorry... Wait, it's you lot."

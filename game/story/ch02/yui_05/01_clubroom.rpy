@@ -47,6 +47,7 @@ label ch02_yui_05_clubroom:
     show yui school_uniform mid_center pout
     with dissolve
     show head yui school_uniform face_center pout
+    $ kan_face_at(1.1, "yui happy")
     voice "audio/voice/02/YUI/05/YUI/yui002.ogg"
     show yui speaking
     yui "Ah... You too, Hikki. Yahallo."
@@ -130,6 +131,7 @@ label ch02_yui_05_clubroom:
     show iroha school_uniform mid_center sad
     with dissolve
     show head iroha school_uniform face_center sad
+    $ kan_face_at(2.6, "iroha happy")
     voice "audio/voice/02/YUI/05/IR/ir002.ogg"
     show iroha speaking
     iroha "Yeah, bad is right... So? Where did you leave it?"

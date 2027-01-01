@@ -178,6 +178,7 @@ label ch02_hiratsuka_02_clubroom:
     show saki school_uniform mid_left worried
     with dissolve
     show head saki school_uniform face_left worried
+    $ kan_face_at(5.5, "saki annoyed")
     voice "audio/voice/02/SIZ/02/SAK/sak006.ogg"
     show saki speaking
     saki "I know. And I'm asking if you're properly sleeping at home. Hah... Here."

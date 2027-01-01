@@ -377,7 +377,7 @@ label ch01_iroha_06_clubroom:
     with dissolve
     show head yukino school_uniform face_center unimpressed
     voice "audio/voice/01/IRO/06/YUK/yuk011.ogg"
-    yukino "「……んんっ！」"
+    yukino "......Ahem!"
 
     hide head
     voice "audio/voice/01/IRO/06/HA/ha029.ogg"

@@ -11,7 +11,7 @@ label ch02_iroha_02_hallway:
     iroha "「…………」"
 
     voice "audio/voice/02/IR/02/IR/ir066.ogg"
-    iroha "「ハァ……」"
+    iroha "Haah......"
 
     hide head
     "In the empty hallway, a small sigh left my mouth and disappeared."
@@ -45,7 +45,7 @@ label ch02_iroha_02_hallway:
     with Dissolve(0.5)
     show head iroha school_uniform face_left sad
     voice "audio/voice/02/IR/02/IR/ir068.ogg"
-    iroha "「〜〜〜っ」"
+    iroha "~~~Nngh!"
 
     hide head
     "I've been acting weird lately."

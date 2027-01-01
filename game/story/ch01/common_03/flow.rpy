@@ -278,7 +278,7 @@ label ch01_common_03:
     with dissolve
     hide head
     voice "audio/voice/01/CMM/03/HA/ha011.ogg"
-    hachiman "「うおっ！？」"
+    hachiman "Whoa!?"
 
     play music "audio/bgm/bgm35_haruno_watches_over_them_loop.ogg"
     "I suddenly hear a voice call out from behind me and I quickly jump to the side."

@@ -49,7 +49,7 @@ label ch01_common_50:
     hachiman "(More importantly...)"
 
     voice "audio/voice/01/YUK/08/SAI/sai000.ogg"
-    saika "「ふぅ……」"
+    saika "Phew......"
 
     play music "audio/bgm/bgm58_saika_simply_cute_loop.ogg"
     hachiman "(Can you believe we happened to run into Totsuka?)"
@@ -103,7 +103,7 @@ label ch01_common_50:
     saika "Hachiman?"
 
     voice "audio/voice/01/SAK/06/HA/ha008.ogg"
-    hachiman "「う……」"
+    hachiman "Ugh......"
 
     hachiman "(I mean, I am hiding something! I'm hiding the fact just catching a sight of you has my heart pounding out of my chest! That's why I can't look at you! Damn it! I love you, Totsuka!!!)"
 
@@ -114,7 +114,7 @@ label ch01_common_50:
     saika "So look at me and say that."
 
     voice "audio/voice/01/SAK/06/HA/ha010.ogg"
-    hachiman "「！ ぐ、ぬぬ……っ」"
+    hachiman "! Gh, nngh......!"
 
     hachiman "(He's wearing a towel, but I still feel like my reasoning will go out the window if I look at him directly...!)"
 

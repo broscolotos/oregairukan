@@ -111,6 +111,7 @@ label ch02_yukino_13:
     hachiman "「まぁ、そうだが……。それでも、お前にしか頼めないことなんだ」"
 
     show head iroha school_uniform face_right sad
+    $ kan_face_at(9.8, "iroha mid_center frown")
     voice "audio/voice/02/YUK/13/IR/ir005.ogg"
     show iroha speaking
     iroha "「……。はぁ、めんどくさいけどしょうがないですね……。断るともっとめんどくさいことになりそうだし……。いいですよ、なんですか？」"

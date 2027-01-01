@@ -116,6 +116,7 @@ label ch01_yui_08:
     show iroha coat mid_center vhappy
     with dissolve
     show head iroha coat face_center vhappy
+    $ kan_face_at(3.0, "iroha happy")
     voice "audio/voice/01/YUI/08/IR/ir001.ogg"
     show iroha speaking
     iroha "Oh! We had so much fun! ...I mean, we got so much intel!"
@@ -210,9 +211,10 @@ label ch01_yui_08:
     voice "audio/voice/01/YUI/08/HA/ha009.ogg"
     hachiman "I mean, the sun's set already. We don't want it to get too late."
 
-    show iroha coat mid_left sad
+    show iroha coat mid_left annoyed
     with dissolve
-    show head iroha coat face_left sad
+    show head iroha coat face_left annoyed
+    $ kan_face_at(1.9, "iroha sad")
     voice "audio/voice/01/YUI/08/IR/ir004.ogg"
     iroha "But... A-Achoo~"
 
@@ -357,9 +359,10 @@ label ch01_yui_08:
     voice "audio/voice/01/YUI/08/HA/ha018.ogg"
     hachiman "Well, you could say that."
 
-    show yui coat mid_center vhappy
+    show yui coat mid_center happy
     with dissolve
-    show head yui coat face_center vhappy
+    show head yui coat face_center happy
+    $ kan_face_at(4.5, "yui vhappy")
     voice "audio/voice/01/YUI/08/YUI/yui016.ogg"
     yui "I see... Then... that's good. Ehehe."
 

@@ -121,9 +121,10 @@ label ch01_common_08_clubroom:
     voice "audio/voice/01/CMM/08/HA/ha012.ogg"
     hachiman "Do you even know what we're talking about? It's couple oriented. If it's only sweets, it's just girl oriented."
 
-    show yui school_uniform near_left happy
+    show yui school_uniform near_left pout
     with dissolve
-    show head yui school_uniform face_left happy
+    show head yui school_uniform face_left pout
+    $ kan_face_at(2.3, "yui happy")
     voice "audio/voice/01/CMM/08/YUI/yui014.ogg"
     yui "I-I know! Not just sweets, we'll put all the shops in Chiba that do special Valentine's day ones!"
 
@@ -328,7 +329,7 @@ label ch01_common_08_clubroom:
 
     show head iroha school_uniform face_left sad
     voice "audio/voice/01/CMM/08/IR/ir014.ogg"
-    iroha "「ですねぇ……」"
+    iroha "Riiight......"
 
     hide head
     voice "audio/voice/01/CMM/08/HA/ha024.ogg"
@@ -602,9 +603,10 @@ label ch01_common_08_clubroom:
 
 label ch01_common_08_destiny_sea:
     scene bg clubroom day at kan_cam(1.5, 13.33, 113.3)
-    show yui school_uniform mid_center pout at kan_ch01_stand(960) zorder 3
+    show yui school_uniform mid_center vhappy at kan_ch01_stand(960) zorder 3
     with dissolve
-    show head yui school_uniform face_center pout
+    show head yui school_uniform face_center vhappy
+    $ kan_face_at(1.6, "yui pout")
     voice "audio/voice/01/CMM/08/YUI/yui025.ogg"
     yui "Yay! Eh? But, is that really okay?"
 
@@ -635,7 +637,7 @@ label ch01_common_08_destiny_sea:
     with dissolve
     show head yui school_uniform face_right vhappy
     voice "audio/voice/01/CMM/08/YUI/yui028.ogg"
-    yui "「……えへへ」"
+    yui "......Ehehe."
 
     show head hiratsuka school_uniform face_center vhappy
     voice "audio/voice/01/CMM/08/SIZ/siz010.ogg"

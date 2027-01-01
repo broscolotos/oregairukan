@@ -51,3 +51,14 @@ label ending_iroha:
     scene black
     with Dissolve(2.0)
     return
+
+
+label ending_saki:
+    call ch03_common_02_saki from _call_ch03_common_02_saki
+    call ch03_saki_01 from _call_ch03_saki_01
+    call ch03_saki_02 from _call_ch03_saki_02
+    # the rest of the file is the rip group's own credits
+    $ renpy.movie_cutscene("movies/movie_ed_sak.webm", delay=87.4)
+    scene black
+    with Dissolve(2.0)
+    return

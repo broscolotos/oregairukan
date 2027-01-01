@@ -397,9 +397,10 @@ label ch02_common_01_clubroom:
     voice "audio/voice/02/CMM/01/YUK/yuk007.ogg"
     yukino "Then I'm for holding a concert."
 
-    show yui school_uniform mid_center vhappy
+    show yui school_uniform mid_center pout
     with dissolve
-    show head yui school_uniform face_center vhappy
+    show head yui school_uniform face_center pout
+    $ kan_face_at(7.0, "yui vhappy")
     voice "audio/voice/02/CMM/01/YUI/yui008.ogg"
     yui "Me? I... Um, what should we do... Oh, we should hold a class on making chocolate!"
 

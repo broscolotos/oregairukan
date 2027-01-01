@@ -271,15 +271,13 @@ init python:
 # define build.itch_project = "renpytom/test-project"
 
 init -2:
-    # ---------- CTC blinking arrow -------------------
+    # Click-to-continue bubble, cut from the original mes_chip sheet. Steps slower than the
+    # original's 1/3 s.
     image ctc_blink:
-        xpos 1020
-        ypos 763 # This actually doesn't matter, but it doesn't work right without it. Go figure...?
-        alpha 1.0 # visible
-        "gui/ctc/ctc1.png"
-        0.5
-        "gui/ctc/ctc2.png"
-        0.5
-        "gui/ctc/ctc3.png"
-        0.5
+        "gui/mes/ctc1.png"
+        0.7
+        "gui/mes/ctc2.png"
+        0.7
+        "gui/mes/ctc3.png"
+        0.7
         repeat

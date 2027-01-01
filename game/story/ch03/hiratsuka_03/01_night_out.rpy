@@ -91,6 +91,7 @@ label ch03_hiratsuka_03_night_out:
     show hiratsuka coat mid_left vhappy
     with dissolve
     show head hiratsuka coat face_left vhappy
+    $ kan_face_at(2.2, "hiratsuka happy")
     voice "audio/voice/03/SIZ/03/SIZ/siz005.ogg"
     show hiratsuka speaking
     hiratsuka "That's hilarious. I can relate from A to Z. If it's come to this, it means this was the right choice of career for you after all."
@@ -138,6 +139,7 @@ label ch03_hiratsuka_03_night_out:
     show hiratsuka coat mid_center vhappy
     with dissolve
     show head hiratsuka coat face_center vhappy
+    $ kan_face_at(3.6, "hiratsuka happy")
     voice "audio/voice/03/SIZ/03/SIZ/siz008.ogg"
     show hiratsuka speaking
     hiratsuka "Well, that's true... It's moving, Hikigaya. The same boy that got called and lectured in the staff room now steps into that same room as a teacher despite knowing he'll have to leave someday."
@@ -188,7 +190,7 @@ label ch03_hiratsuka_03_night_out:
 
     hide head
     voice "audio/voice/03/SIZ/03/HA/ha016.ogg"
-    hachiman "「…………。あぁ〜」"
+    hachiman "............. Ahh~"
 
     show hiratsuka coat mid_left frown
     with dissolve
